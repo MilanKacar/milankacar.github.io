@@ -47,6 +47,8 @@ Most posts are about software development, and I expect that to stay true. We'll
     <p>
       <span class="chip">Python</span>
       <span class="chip">C / C++</span>
+      <span class="chip">Rust</span>
+      <span class="chip">Go</span>
       <span class="chip">JavaScript</span>
       <span class="chip">R</span>
       <span class="chip">PostgreSQL</span>

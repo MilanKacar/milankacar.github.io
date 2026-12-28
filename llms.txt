@@ -51,6 +51,8 @@ He has an academic background in geodesy and geomatics engineering from Graz Uni
 
 * Python
 * C / C++
+* Rust
+* Go
 * Java
 * Scala
 * JavaScript
