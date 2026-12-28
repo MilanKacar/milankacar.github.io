@@ -36,18 +36,27 @@ layout: default
   }
 </style>
 
+<div class="feature feature-slim">
+  <div>
+    <span class="feature-tag">Free online book</span>
+    <strong>Statistics for AI</strong>
+    <span class="feature-sub">The maths behind modern AI, with interactive diagrams, quizzes and 828 practice problems.</span>
+  </div>
+  <a class="button primary" href="https://milankacar.github.io/ai-statistics/">Read the book</a>
+</div>
+
 <div class="posts">
   {% for post in site.posts %}
     <article class="post">
 
       <h1>
         <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
-       </h1>
+</h1>
         {% if post.categories %}
           {% for category in post.categories %}
             <a class="category-tag" href="{{site.baseurl}}/categories/#category/{{category | slugify}}">
               {{category}}
-            </a>
+</a>
             {% unless forloop.last %}{% endunless %}
           {% endfor %}
         {% endif %}

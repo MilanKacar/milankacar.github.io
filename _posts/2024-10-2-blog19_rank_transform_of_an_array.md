@@ -1,14 +1,14 @@
 ---
 layout: post  
-title: "#19 1331. Rank Transform of an Array 🚀"
+title: "#19 1331. Rank Transform of an Array"
 categories: [LeetCode, Programming]
 difficulty: Easy
 tags: [Array, HashTable, Sorting]
 ---
 
-Hey there, coding enthusiasts! 👋 Today, we’re going to tackle a simple yet interesting problem: ranking the elements of an array based on their values. Sounds fun, right? Let's dive in! 🚀
+Hey there, coding enthusiasts! Today, we’re going to tackle a simple yet interesting problem: ranking the elements of an array based on their values. Sounds fun, right? Let's dive in!
 
-### Problem Statement 📋
+### Problem Statement
 
 Given an array of integers `arr`, replace each element with its **rank**. The rank follows these rules:
 
@@ -17,7 +17,7 @@ Given an array of integers `arr`, replace each element with its **rank**. The ra
 3. If two elements are equal, their rank must be the same.
 4. **Rank** should be as small as possible.
 
-### Example 🧐
+### Example
 
 - **Example 1**:
   ```plaintext
@@ -43,7 +43,7 @@ Given an array of integers `arr`, replace each element with its **rank**. The ra
   Output: [5, 3, 4, 2, 8, 6, 7, 1, 3]
   ```
 
-### 🛠️ Optimized Solution
+### Optimized Solution
 
 Let’s walk through the efficient solution step-by-step.
 
@@ -70,25 +70,25 @@ def arrayRankTransform(arr):
     return [rank_map[num] for num in arr]
 ```
 
-### Explanation 🧑‍🏫
+### Explanation
 
 - **Step 1**: We create a sorted list of unique elements from the array, as the rank depends on the order of distinct values.
 - **Step 2**: Using `enumerate()`, we assign a rank (starting from 1) to each unique value and store this in a dictionary.
 - **Step 3**: We replace each element in the original array with its corresponding rank from the dictionary.
 
-### Time Complexity ⏳
+### Time Complexity
 
 - **Time Complexity**: The solution runs in **O(n log n)**, where `n` is the length of the array. This is due to sorting.
 - **Space Complexity**: **O(n)** for storing the rank map and the unique sorted elements.
 
-### Conclusion 🎯
+### Conclusion
 
-In this problem, we solved the task by sorting the unique elements and mapping them to their ranks. This efficient solution works well within the constraints and handles edge cases like duplicates smoothly. 🎉
+In this problem, we solved the task by sorting the unique elements and mapping them to their ranks. This efficient solution works well within the constraints and handles edge cases like duplicates smoothly.
 
-### Key Takeaways 📝
+### Key Takeaways
 
 - **Sorting** is the key technique to rank elements.
 - We use a dictionary to map unique elements to their ranks for quick lookup.
 - The time complexity is **O(n log n)**, which is optimal for this problem.
 
-That’s it! I hope this explanation helps you understand the **Rank Transform of an Array** problem. Keep practicing and coding! 💻🔥
+That’s it! I hope this explanation helps you understand the **Rank Transform of an Array** problem. Keep practicing and coding!

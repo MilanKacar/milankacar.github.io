@@ -185,3 +185,7 @@ Academic background in Geodesy / Geomatics Engineering and Computer Science.
 ## Canonical CV
 
 https://milankacar.github.io/CV/
+
+## Free book
+
+* Statistics for AI, an open online book on the statistics behind modern AI, with interactive diagrams, quizzes and 828 practice problems: https://milankacar.github.io/ai-statistics/

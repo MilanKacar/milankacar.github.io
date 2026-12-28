@@ -1,18 +1,18 @@
 ---
 layout: post  
-title: "#105 🌳 3203. Find Minimum Diameter After Merging Two Trees 🚀🧠"
+title: "#105 3203. Find Minimum Diameter After Merging Two Trees"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Tree, Breadth-First Search, Depth-First Tree, Graph]
 ---
 
-Imagine you have two trees 🛠️ and need to merge them by connecting one node from each tree with a single edge. Your goal? Minimize the diameter of the resulting tree! 🌟  
+Imagine you have two trees and need to merge them by connecting one node from each tree with a single edge. Your goal? Minimize the diameter of the resulting tree!  
 
 This problem is not just about finding the longest path (diameter) but strategically combining two structures to optimize the result. Let’s explore the logic behind this fascinating problem step by step.
 
 ---
 
-### 📜 Problem Statement  
+### Problem Statement  
 
 You are given two trees represented as edge lists:  
 - `edges1` for Tree 1  
@@ -24,7 +24,7 @@ The diameter of a tree is the **longest path** between any two nodes.
 
 ---
 
-### 🖋️ Examples  
+### Examples  
 
 #### Example 1:  
 **Input:**  
@@ -56,7 +56,7 @@ Connecting the centers of the diameters of both trees minimizes the resulting tr
 
 ---
 
-### 🧠 Intuition  
+### Intuition  
 
 To solve this problem, we must focus on a tree's **diameter**, the longest path between any two nodes. When merging two trees, the resulting diameter is influenced by:  
 1. The **diameter of Tree 1** (let's call it `d1`).  
@@ -246,7 +246,7 @@ The approach is efficient because:
 ---
 
 
-### 🏎️ Solution and Python Code  
+### Solution and Python Code  
 
 Here’s the complete solution with comments:
 
@@ -298,7 +298,7 @@ class Solution:
 
 ---
 
-### 🌟 Example Walkthrough  
+### Example Walkthrough  
 
 #### Example Input:  
 ```python
@@ -326,7 +326,7 @@ edges2 = [[0,1],[0,2],[0,3],[2,4],[2,5],[3,6],[2,7]]
 
 ---
 
-### 🔍 Edge Cases  
+### Edge Cases  
 
 1. **Single-Node Trees:**  
    If one tree has only one node, the diameter of the merged tree equals the diameter of the other tree.  
@@ -336,7 +336,7 @@ edges2 = [[0,1],[0,2],[0,3],[2,4],[2,5],[3,6],[2,7]]
 
 ---
 
-### ⏱️ Time Complexity  
+### Time Complexity  
 
 - **Tree Diameter Calculation:**  
   Each DFS traversal takes $$O(N + M)$$, where $$N$$ and $$M$$ are the number of nodes in the respective trees.  
@@ -345,6 +345,6 @@ edges2 = [[0,1],[0,2],[0,3],[2,4],[2,5],[3,6],[2,7]]
 
 ---
 
-### ✨ Conclusion  
+### Conclusion  
 
-This problem is an excellent example of combining graph theory and optimization. By strategically selecting the connection points between two trees, we achieve the minimum diameter efficiently. Whether you're tackling coding interviews or sharpening your graph traversal skills, this problem is a must-try! 🚀
+This problem is an excellent example of combining graph theory and optimization. By strategically selecting the connection points between two trees, we achieve the minimum diameter efficiently. Whether you're tackling coding interviews or sharpening your graph traversal skills, this problem is a must-try!

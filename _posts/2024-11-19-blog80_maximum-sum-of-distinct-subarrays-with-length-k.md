@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#80 📏🧮 2461. Maximum Sum of Distinct Subarrays With Length K 🧠🚀"     
+title: "#80 2461. Maximum Sum of Distinct Subarrays With Length K "     
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, HashTable, Sliding Window]
 ---
 
-When we think about finding **maximum subarray sums**, things can get tricky when there's a twist: **all elements in the subarray must be distinct**! 🤯 This problem brings an exciting challenge, combining sliding window techniques and a hint of hash magic 🪄 to create a solution that's efficient and clean.
+When we think about finding **maximum subarray sums**, things can get tricky when there's a twist: **all elements in the subarray must be distinct**! This problem brings an exciting challenge, combining sliding window techniques and a hint of hash magic to create a solution that's efficient and clean.
 
 ---
 
-### 💡 Problem Statement
+### Problem Statement
 
 You are given an integer array `nums` and an integer `k`. Find the **maximum subarray sum** of all the subarrays of `nums` that meet the following conditions:
 
@@ -19,7 +19,7 @@ You are given an integer array `nums` and an integer `k`. Find the **maximum sub
 
 If no subarray meets the conditions, return `0`.
 
-#### ✍️ Definitions
+#### Definitions
 
 - A **subarray** is a contiguous, non-empty sequence of elements within an array.  
 - A subarray must have exactly `k` elements to be considered valid.  
@@ -27,7 +27,7 @@ If no subarray meets the conditions, return `0`.
 
 ---
 
-### 🌟 Examples  
+### Examples  
 
 #### Example 1  
 
@@ -40,7 +40,7 @@ Output: 15
 The subarrays of `nums` with length `k` are:  
 - `[1, 5, 4]` → Valid, sum = `10`  
 - `[5, 4, 2]` → Valid, sum = `11`  
-- `[4, 2, 9]` → Valid, sum = `15` (maximum sum 🎉)  
+- `[4, 2, 9]` → Valid, sum = `15` (maximum sum )  
 - `[2, 9, 9]` → Invalid (element `9` repeats)  
 - `[9, 9, 9]` → Invalid (element `9` repeats)  
 
@@ -62,24 +62,24 @@ The only subarray of length `k` is `[4, 4, 4]`, which is invalid because element
 
 ---
 
-### 🔎 Constraints  
+### Constraints  
 
 - `1 <= k <= nums.length <= 10⁵`  
 - `1 <= nums[i] <= 10⁵`  
 
 ---
 
-### 🚶 Step-by-Step Plan  
+### Step-by-Step Plan  
 
 This problem is best solved using the **sliding window** technique with a **hash set** or **hash map** to efficiently track the distinct elements in the current window.
 
 ---
 
-## 🛠️ Solution with Python (Optimized Single Solution)  
+## Solution with Python (Optimized Single Solution)  
 
 Since both the base and optimized solutions share the same time complexity, we’ll focus on the **optimized sliding window approach**.
 
-### 📝 Algorithm  
+### Algorithm  
 
 1. **Initialize a sliding window** with size `k` and maintain:  
    - A `current_sum` for the current window’s sum.  
@@ -97,7 +97,7 @@ Since both the base and optimized solutions share the same time complexity, we�
 
 ---
 
-### 🐍 Python Implementation  
+### Python Implementation  
 
 ```python
 def maximumSubarraySum(nums, k):
@@ -132,13 +132,13 @@ def maximumSubarraySum(nums, k):
 
 ---
 
-### ⏱️ Time Complexity  
+### Time Complexity  
 
 - **Sliding Window Operations:** Each element is added/removed from the `frequency_map` exactly once.  
   Complexity = \(O(n)\), where \(n\) is the length of `nums`.  
 - **Overall:** \(O(n)\).
 
-### 🧵 Space Complexity  
+### Space Complexity  
 
 - **Space for the `frequency_map`:** At most \(O(k)\), where \(k\) is the window size.  
 - **Overall:** \(O(k)\).
@@ -147,7 +147,7 @@ def maximumSubarraySum(nums, k):
 
 ---
 
-### 🔍 Walkthrough of Example  
+### Walkthrough of Example  
 
 #### Input: `nums = [1, 5, 4, 2, 9, 9, 9], k = 3`
 
@@ -177,7 +177,7 @@ def maximumSubarraySum(nums, k):
 
 ---
 
-### ⚙️ Edge Cases  
+### Edge Cases  
 
 1. **Single Element Array:**  
    ```plaintext
@@ -205,8 +205,8 @@ def maximumSubarraySum(nums, k):
 
 ---
 
-### 🏁 Conclusion  
+### Conclusion  
 
-This problem beautifully demonstrates the power of the **sliding window technique**! 🪟 By efficiently tracking distinct elements, we solved the problem in \(O(n)\) time complexity, handling edge cases gracefully.  
+This problem beautifully demonstrates the power of the **sliding window technique**! By efficiently tracking distinct elements, we solved the problem in \(O(n)\) time complexity, handling edge cases gracefully.  
 
-Happy Coding! 🚀
+Happy Coding!

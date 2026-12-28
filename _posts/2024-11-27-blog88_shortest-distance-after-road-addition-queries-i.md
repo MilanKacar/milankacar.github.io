@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#88 🛣️🚗 3243. Shortest Distance After Road Addition Queries I 🚀🧠"
+title: "#88 3243. Shortest Distance After Road Addition Queries I"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Breadth-First Search, Graph]
 ---
 
-Finding the shortest path in a graph is one of the foundational problems in computer science, especially in applications like routing, logistics, and network optimization. Today, we’ll explore an intriguing variation of the shortest path problem where the graph evolves over time, and we compute the shortest path **dynamically**! This problem is a medium-difficulty gem from LeetCode: **Shortest Distance After Road Addition Queries.** Buckle up! 🚀
+Finding the shortest path in a graph is one of the foundational problems in computer science, especially in applications like routing, logistics, and network optimization. Today, we’ll explore an intriguing variation of the shortest path problem where the graph evolves over time, and we compute the shortest path **dynamically**! This problem is a medium-difficulty gem from LeetCode: **Shortest Distance After Road Addition Queries.** Buckle up!
 
 ---
 
-## Problem Statement 🧾
+## Problem Statement
 
 We are given:  
 - An integer `n`, representing the number of cities (`0` to `n-1`).
@@ -60,7 +60,7 @@ queries = [[0, 3], [0, 2]]
 
 ---
 
-### Constraints ⛓️
+### Constraints
 - $$3 \leq n \leq 500$$
 - $$1 \leq \text{queries.length} \leq 500$$
 - $$0 \leq u_i < v_i < n$$
@@ -69,7 +69,7 @@ queries = [[0, 3], [0, 2]]
 
 ---
 
-### 💡 Intuition and Approach
+### Intuition and Approach
 
 When tackling a problem like this, where we need to handle **dynamic changes in a graph** and compute the shortest path repeatedly, it’s essential to break the problem into smaller, manageable parts. Let’s dissect the key challenges and the thought process behind solving them:
 
@@ -182,12 +182,12 @@ With the above insights, the approach boils down to:
 2. **Incremental Updates:** For each query, update the graph structure and run a shortest-path algorithm.
 3. **Shortest Path Calculation:** Use BFS for simplicity or Dijkstra’s for scalability.
 
-By understanding the structure and dynamics of the problem, we ensure that our solution is not only correct but also efficient! 🚀
+By understanding the structure and dynamics of the problem, we ensure that our solution is not only correct but also efficient!
 ---
 
-## 📝 Solution
+## Solution
 
-### **Basic Solution: Breadth-First Search (BFS)** 🌳
+### **Basic Solution: Breadth-First Search (BFS)**
 
 BFS is a simple yet effective algorithm for finding the shortest path in an unweighted graph. Here's the plan:
 
@@ -195,7 +195,7 @@ BFS is a simple yet effective algorithm for finding the shortest path in an unwe
 2. Keep track of the shortest path to each city.
 3. For each query, add the new road to the graph and run BFS again.
 
-#### Implementation in Python 🐍
+#### Implementation in Python
 ```python
 from collections import deque
 
@@ -231,19 +231,19 @@ def shortestPathQueries(n, queries):
 
 ---
 
-### Time Complexity ⏳
+### Time Complexity
 
 1. **Graph Construction:** Each query adds a new edge, which takes $$O(1)$$.
 2. **BFS Execution:** BFS takes $$O(V + E)$$, where $$V$$ is the number of cities, and $$E$$ is the number of edges.
    - In the worst case, $$E = n - 1 + q$$, where $$q$$ is the number of queries.
 3. **Total Complexity:** For $$q$$ queries, the total complexity is $$O(q \cdot (V + E))$$.  
 
-### Space Complexity 🧠
+### Space Complexity
 The adjacency list and distance array take $$O(V + E)$$.
 
 ---
 
-### **Optimized Solution: Dijkstra’s Algorithm** 🚀
+### **Optimized Solution: Dijkstra’s Algorithm**
 
 For graphs with weighted edges, Dijkstra's Algorithm is a powerful method for finding the shortest path. In this problem, even though the graph is unweighted, we can adapt Dijkstra’s approach to maintain efficiency.
 
@@ -251,11 +251,11 @@ For graphs with weighted edges, Dijkstra's Algorithm is a powerful method for fi
 
 (continued)
 
-### Optimized Solution Implementation 🚀
+### Optimized Solution Implementation
 
 Using Dijkstra's algorithm ensures we efficiently compute the shortest path by dynamically prioritizing the nearest nodes. Here's how it works for our problem:
 
-#### Implementation in Python 🐍
+#### Implementation in Python
 ```python
 import heapq
 
@@ -296,7 +296,7 @@ def shortestPathQueriesOptimized(n, queries):
 
 ---
 
-### Time Complexity ⏳
+### Time Complexity
 
 1. **Graph Update:** Adding a new edge for each query takes $$O(1)$$.  
 2. **Dijkstra's Execution:** Each query runs Dijkstra's algorithm, which is $$O((V + E) \cdot \log(V))$$.  
@@ -304,13 +304,13 @@ def shortestPathQueriesOptimized(n, queries):
    - $$E = n - 1 + q$$, the total number of edges after processing all queries.  
 3. **Total Complexity:** For $$q$$ queries, the complexity is $$O(q \cdot (n + q) \cdot \log(n))$$.
 
-### Space Complexity 🧠
+### Space Complexity
 
 The adjacency list and priority queue take $$O(V + E)$$, which simplifies to $$O(n + q)$$.
 
 ---
 
-## 🔍 Example Walkthrough: Using Higher Numbers 🎯
+## Example Walkthrough: Using Higher Numbers
 
 ### Input:
 ```
@@ -395,7 +395,7 @@ Path = `0 → 6`
 
 ---
 
-## 🌟 Edge Cases to Consider
+## Edge Cases to Consider
 
 1. **Small Graphs:**  
    - $$n = 3$$ (smallest valid graph).  
@@ -409,7 +409,7 @@ Path = `0 → 6`
 
 ---
 
-## 🏁 Conclusion
+## Conclusion
 
 In this post, we tackled the dynamic shortest path problem using both **BFS** and **Dijkstra’s Algorithm**. While BFS works well for small graphs, Dijkstra's algorithm provides an optimized solution for larger graphs with many queries.  
 
@@ -418,4 +418,4 @@ In this post, we tackled the dynamic shortest path problem using both **BFS** an
 - **Edge Cases** should be considered to ensure correctness.  
 - Real-world problems like routing systems can benefit from these graph-based solutions.  
 
-Happy coding! 💻✨
+Happy coding!

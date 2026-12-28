@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#69 0️⃣0️⃣1️⃣0️⃣ 3133. Minimum Array End 🧠🚀" 
+title: "#69 00103133. Minimum Array End " 
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Bit Manipulation]
 ---
 
-Today, we’ll dive into an interesting problem where we have to construct a **strictly increasing array** with a given length `n`, ensuring that a bitwise `AND` operation across all elements results in a specific number `x`. Our goal? To keep the last element of this array—the largest one—as **small as possible**! 🚀 Let’s break down the problem, understand the logic, and see how Python code helps us solve it efficiently! 🐍💡
+Today, we’ll dive into an interesting problem where we have to construct a **strictly increasing array** with a given length `n`, ensuring that a bitwise `AND` operation across all elements results in a specific number `x`. Our goal? To keep the last element of this array—the largest one—as **small as possible**! Let’s break down the problem, understand the logic, and see how Python code helps us solve it efficiently!
 
 ---
 
-### 📝 Problem Statement 📝
+### Problem Statement
 
 You are given:
 - **Two integers**, `n` and `x`.
@@ -24,7 +24,7 @@ Your task:
 
 ---
 
-### 🔍 Examples 🔍
+### Examples
 
 Let’s explore a few examples to see the problem in action!
 
@@ -46,14 +46,14 @@ Let’s explore a few examples to see the problem in action!
 
 ---
 
-### 🚀 Solution Overview 🚀
+### Solution Overview
 
 To tackle this problem, we need to understand:
 1. **Bitwise AND** and how it restricts our choices.
 2. How to keep the last element of `nums` **as small as possible** while respecting the `AND` requirement.
 3. The key insight: We can construct each element of the array by **merging** `x` with different numbers, ensuring the AND operation holds.
 
-### 💡 Key Insights 💡
+### Key Insights
 
 1. **Bitwise AND Behavior**: For a bitwise AND to yield `x`, the array elements must have the **same bits set** as in `x`. However, extra bits can be added without impacting the AND result.
 2. **Constructing Elements**: To ensure `nums[i + 1] > nums[i]` and retain the AND behavior, each `nums[i]` can be seen as a **bitwise merge** of `x` with another integer. Each additional bit allows us to create strictly increasing elements.
@@ -61,7 +61,7 @@ To tackle this problem, we need to understand:
 
 ---
 
-### 🧑‍💻 Code Explanation 🧑‍💻
+### Code Explanation
 
 Here’s the Python code for the optimized solution:
 
@@ -80,13 +80,13 @@ class Solution:
 
 ---
 
-### 📊 Time Complexity Analysis 📊
+### Time Complexity Analysis
 
 The code has a **time complexity of O(1)**. Since the solution involves bitwise operations over a fixed number of bits (31 in this case), the time complexity does not grow with the input size. Instead, it remains constant.
 
 ---
 
-### 🕵️ Walkthrough with a Higher Number Example 🕵️
+### Walkthrough with a Higher Number Example
 
 Let’s break down the solution step-by-step with `n = 4` and `x = 9`. Here’s how each part of the process unfolds:
 
@@ -104,11 +104,11 @@ Let’s break down the solution step-by-step with `n = 4` and `x = 9`. Here’s 
 3. **Final Adjustment**:
    - After the loop, any leftover bits in `n` are merged by shifting to the 31st position.
 
-After running through the solution, you’ll get `ans` as the minimum possible last element. 🎉
+After running through the solution, you’ll get `ans` as the minimum possible last element.
 
 ---
 
-### 📌 Edge Cases to Consider 📌
+### Edge Cases to Consider
 
 1. **Small Values of `n`**: When `n = 1`, `nums` contains only `x`.
 2. **Small Values of `x`**: When `x = 1`, the smallest bit is set, limiting our choices for merging.
@@ -116,6 +116,6 @@ After running through the solution, you’ll get `ans` as the minimum possible l
 
 ---
 
-### 🔍 Conclusion 🔍
+### Conclusion
 
 Through this problem, we learned the power of **bitwise operations** in creating optimized solutions. Using bitwise manipulation allowed us to minimize the last element while ensuring the AND result. This approach provides an efficient solution, meeting both the **strictly increasing** and **bitwise constraints** with minimal code!

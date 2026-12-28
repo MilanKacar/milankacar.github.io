@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#38 632. Smallest Range Covering Elements from K Lists 🧠🚀"
+title: "#38 632. Smallest Range Covering Elements from K Lists"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Array, HashTable, Greedy, Sliding Window, Sorting, Heap (Priority Queue)]
@@ -10,7 +10,7 @@ In this post, we'll tackle a hard problem from LeetCode: **Smallest Range Coveri
 
 ---
 
-### Problem Statement 📝
+### Problem Statement
 
 You are given `k` lists of sorted integers in non-decreasing order. Your goal is to find the smallest range [a, b] that includes at least one number from each of the `k` lists.
 
@@ -39,7 +39,7 @@ We define the range [a, b] as smaller than range [c, d] if:
 
 ---
 
-### Optimized Solution 1: Using `heapq` 💡
+### Optimized Solution 1: Using `heapq`
 
 This problem can be solved efficiently with a **min-heap** (priority queue). The idea is to maintain a heap of the smallest elements from each list, while also keeping track of the current maximum element. This allows us to continually find the smallest range by pushing the next element from the list that contains the current minimum value.
 
@@ -80,7 +80,7 @@ def smallestRange(nums):
 
 ---
 
-### Walkthrough of Heap-based Solution 🔍
+### Walkthrough of Heap-based Solution
 
 Let’s walk through **Example 1** using this approach:
 
@@ -120,7 +120,7 @@ We continue this process until we find the optimal range `[20, 24]`.
 
 ---
 
-### Optimized Solution 2: Without Using `heapq` 💡
+### Optimized Solution 2: Without Using `heapq`
 
 Instead of using a heap, we can solve the problem with a **pointers-based approach**. In this method, we manually track pointers for each list, updating the current minimum and maximum values by iterating through the lists.
 
@@ -156,7 +156,7 @@ def smallestRange(nums):
 
 ---
 
-### Walkthrough of Pointers-based Solution 🔍
+### Walkthrough of Pointers-based Solution
 
 Let’s walk through **Example 1** using this approach:
 
@@ -195,7 +195,7 @@ The process continues until we find the range `[20, 24]`.
 
 ---
 
-### Time Complexity ⏳
+### Time Complexity
 
 Both solutions have similar time complexity:
 - **Heap-based solution**: **O(n \* log k)**, where `n` is the total number of elements across all lists, and `k` is the number of lists. The heap operations take logarithmic time.
@@ -203,8 +203,8 @@ Both solutions have similar time complexity:
 
 ---
 
-### Conclusion ✅
+### Conclusion
 
 This problem can be tackled using either a **min-heap** or a **pointers-based approach**. Both methods aim to maintain the current minimum and maximum values across all lists to find the smallest range. While the heap-based solution offers faster updates, the pointers-based solution provides a simpler implementation with comparable time complexity.
 
-Let me know which approach you find more intuitive or if you have any further questions! 😊
+Let me know which approach you find more intuitive or if you have any further questions!

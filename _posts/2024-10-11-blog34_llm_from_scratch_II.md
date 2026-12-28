@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "#34 Understanding ChatGPT and Building Language Models from Scratch - Part II 🌐🤖"
+title: "#34 Understanding ChatGPT and Building Language Models from Scratch - Part II"
 categories: [AI, LLM]
 difficulty: Hard
 ---
@@ -16,15 +16,15 @@ Now, it's time to take a **deep dive** into building and training a **Transforme
 5. **Generating text** from the trained model.
 6. **Exploring optimization techniques** to improve performance.
 
-This is going to be an extensive read, but by the end, you'll not only have a working language model, but you'll also understand the full pipeline behind training **state-of-the-art NLP models**. Let's get started! 🚀
+This is going to be an extensive read, but by the end, you'll not only have a working language model, but you'll also understand the full pipeline behind training **state-of-the-art NLP models**. Let's get started!
 
 ---
 
-### **The Core Transformer Architecture** 🧠⚡
+### **The Core Transformer Architecture**
 
 In [Part 1](https://milankacar.github.io/ai/llm/blog33_llm_from_scratch_I/), we briefly touched on the **Transformer architecture**, but let's now take a more **in-depth look** at the individual components that make this model so revolutionary. The key innovation of Transformers is the use of **self-attention** mechanisms, which allow the model to weigh the importance of different words in a sentence, enabling better understanding of **context** and **relationships** within the input.
 
-#### **Why Are Transformers Revolutionary?** 💡
+#### **Why Are Transformers Revolutionary?**
 
 Before we dive into the code, it's essential to understand **why the Transformer model** outperforms older architectures like RNNs and LSTMs:
 
@@ -34,7 +34,7 @@ Before we dive into the code, it's essential to understand **why the Transformer
 
 - **Self-Attention**: This mechanism allows the model to assign **importance scores** to different words in the sequence, which helps the model focus on the most relevant parts of the input when making predictions.
 
-#### **The Components of a Transformer Decoder** 🔧
+#### **The Components of a Transformer Decoder**
 
 In building a **generative model** like GPT (Generative Pretrained Transformer), we focus on the **decoder** side of the Transformer. Here's a breakdown of the critical components we will implement:
 
@@ -52,7 +52,7 @@ These components are **stacked in layers**, with each layer building a deeper un
 
 ---
 
-### **Step 1: Building the Transformer Model** 🛠️
+### **Step 1: Building the Transformer Model**
 
 Let’s now start coding! First, we’ll implement the core Transformer model using **PyTorch**. This will include the **embedding**, **positional encoding**, **self-attention**, and **feedforward** components, along with the necessary normalizations.
 
@@ -111,7 +111,7 @@ class PositionalEncoding(nn.Module):
         return self.dropout(x)
 ```
 
-### **Explanation of the Code** 📘
+### **Explanation of the Code**
 
 1. **Embedding Layer**: The `nn.Embedding` layer converts input tokens (which are numerical representations of characters) into dense vectors. Each character is mapped to a vector of size `embed_size`, which represents its **semantic meaning**.
 
@@ -125,7 +125,7 @@ class PositionalEncoding(nn.Module):
 
 ---
 
-### **Step 2: Preparing the Data for Training** 📚
+### **Step 2: Preparing the Data for Training**
 
 To train our model, we need to prepare the dataset in a format that the model can process. In [Part 1](https://milankacar.github.io/ai/llm/blog33_llm_from_scratch_I/), we tokenized the **Tiny Shakespeare** dataset, converting each character into a corresponding numerical representation. Now, we need to **batch** the data and format it into sequences of input and target tokens.
 
@@ -166,7 +166,7 @@ dataset = ShakespeareDataset(data, seq_length)
 dataloader = DataLoader(dataset, batch_size=64, shuffle=True)
 ```
 
-### **Explanation of the Code** 📝
+### **Explanation of the Code**
 
 1. **Custom Dataset**: The `ShakespeareDataset` class is a custom dataset that takes in the tokenized text and splits it into **input and target sequences**. For each input sequence, the target sequence is the next character in the text.
    
@@ -176,7 +176,7 @@ dataloader = DataLoader(dataset, batch_size=64, shuffle=True)
 
 ---
 
-### **Step 3: Defining the Training Loop** 🔄
+### **Step 3: Defining the Training Loop**
 
 Now that we have the model and the data, it’s time to set up the **training loop**. The goal of training is to minimize the **loss function**, which measures how well the model’s predictions match the actual target values.
 
@@ -220,7 +220,7 @@ for epoch in range(num_epochs):
     print(f'Epoch {epoch+1}/{num_epochs}, Loss: {epoch_loss/len(dataloader):.4f}')
 ```
 
-### **Explanation of the Code** 📝
+### **Explanation of the Code**
 
 1. **CrossEntropyLoss**: The loss function computes the difference between the predicted output and the actual target sequence. It tells the model how far off its predictions are from the correct characters.
    
@@ -236,7 +236,7 @@ After each epoch, we print out the **average loss** to track how well the model 
 
 ---
 
-### **Step 4: Generating Text with the Trained Model** ✍️✨
+### **Step 4: Generating Text with the Trained Model**
 
 Once the model has been trained, it’s time to have some fun and generate text! To do this, we’ll give the model a **starting sequence** (called a **prompt**) and have it predict the next characters based on what it’s learned.
 
@@ -263,7 +263,7 @@ def generate_text(model, start_sequence, length=100):
 print(generate_text(model, "O Romeo", length=500))
 ```
 
-### **Explanation of the Code** 📝
+### **Explanation of the Code**
 
 1. **Evaluation Mode**: We set the model to **evaluation mode** using `model.eval()`. This turns off dropout and other training-specific features.
    
@@ -271,7 +271,7 @@ print(generate_text(model, "O Romeo", length=500))
    
 3. **Argmax**: We use `torch.argmax` to pick the character with the highest probability from the model’s predictions.
 
-### **Sample Output** 🎭
+### **Sample Output**
 
 After running the text generation code, you might get something like this:
 
@@ -283,7 +283,7 @@ This text is generated character by character based on what the model has learne
 
 ---
 
-### **Step 5: Fine-Tuning the Model** 🔧
+### **Step 5: Fine-Tuning the Model**
 
 Now that we’ve built and trained the model, there are several ways we can **fine-tune** it to improve performance:
 
@@ -295,17 +295,17 @@ Now that we’ve built and trained the model, there are several ways we can **fi
 
 ---
 
-### **Attention Mechanisms: A Closer Look** 🔍
+### **Attention Mechanisms: A Closer Look**
 
 In Transformer models, **self-attention** is the key mechanism that enables the model to focus on different parts of the input sequence. Let’s take a closer look at how attention works and why it’s so powerful.
 
-#### **What Is Self-Attention?** 🤔
+#### **What Is Self-Attention?**
 
 Self-attention allows the model to **weigh the importance** of each token in the input sequence relative to every other token. For example, when processing the sentence "The cat sat on the mat," self-attention helps the model focus on the relationships between "cat" and "sat" or "mat" and "on."
 
 This ability to look at the whole sequence at once enables Transformers to capture **long-range dependencies** much better than older models like RNNs or LSTMs.
 
-#### **How Does Self-Attention Work?** ⚙️
+#### **How Does Self-Attention Work?**
 
 Self-attention is computed using **three matrices**:
 
@@ -321,7 +321,7 @@ The self-attention mechanism is applied in **multiple layers**, with each layer 
 
 ---
 
-### **Optimizing Transformers for Real-World Tasks** 🌍
+### **Optimizing Transformers for Real-World Tasks**
 
 While our Tiny Shakespeare model is a great starting point, Transformer models can be applied to a wide range of real-world tasks, including:
 
@@ -339,10 +339,10 @@ By fine-tuning the model on specific datasets, you can adapt the Transformer arc
 
 ---
 
-### **Conclusion: You've Built a Transformer!** 🎉
+### **Conclusion: You've Built a Transformer!**
 
-Congratulations! 🎉 In this part, we took a deep dive into the **Transformer architecture**, built a complete **language model**, trained it on the **Tiny Shakespeare** dataset, and generated **Shakespearean text** from scratch. You now have the knowledge to build more complex models and apply them to real-world tasks.
+Congratulations! In this part, we took a deep dive into the **Transformer architecture**, built a complete **language model**, trained it on the **Tiny Shakespeare** dataset, and generated **Shakespearean text** from scratch. You now have the knowledge to build more complex models and apply them to real-world tasks.
 
 In [Part 3](https://milankacar.github.io/ai/llm/blog35_llm_from_scratch_III/), we’ll explore **advanced optimization techniques**, fine-tune the model further, and dive into the practical applications of Transformer models in modern NLP systems.
 
-This concludes [Part 2](https://milankacar.github.io/ai/llm/blog34_llm_from_scratch_II/) of the series. In the next part, we’ll explore **advanced optimization techniques**, such as adjusting the learning rate dynamically, applying **gradient clipping**, and implementing **batch normalization**. Stay tuned! 🌟
+This concludes [Part 2](https://milankacar.github.io/ai/llm/blog34_llm_from_scratch_II/) of the series. In the next part, we’ll explore **advanced optimization techniques**, such as adjusting the learning rate dynamically, applying **gradient clipping**, and implementing **batch normalization**. Stay tuned!

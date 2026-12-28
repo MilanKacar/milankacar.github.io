@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#74 🚚📦 2064. Minimized Maximum of Products Distributed to Any Store 🧠🚀"  
+title: "#74 2064. Minimized Maximum of Products Distributed to Any Store "  
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Binary Search]
@@ -9,7 +9,7 @@ tags: [Array, Binary Search]
 
 _Distributing products to stores efficiently is no easy task, especially when aiming to keep each store's load as balanced as possible! In this problem, we’re challenged with minimizing the maximum products any one store gets. By carefully using a combination of binary search and validation techniques, we can solve this seemingly complex problem with ease!_
 
-### Problem Statement 📝
+### Problem Statement
 
 You have `n` specialty retail stores and `m` types of products, each with a specific quantity. Given an array `quantities` where `quantities[i]` represents the number of products of the ith type, your task is to distribute all products to the retail stores, following these rules:
 
@@ -48,7 +48,7 @@ The output is the smallest possible value of `x`.
 
 ---
 
-### Edge Cases 🚧
+### Edge Cases
 
 1. **Single Store** (`n = 1`): If there’s only one store and large quantities, the output should match the largest quantity value.
 2. **Single Product Type** (`m = 1`): Distribute all quantities to `n` stores evenly.
@@ -57,7 +57,7 @@ The output is the smallest possible value of `x`.
 
 ---
 
-### Solution Outline 🛠️
+### Solution Outline
 
 The core of this solution revolves around **binary search** combined with a validation helper function. Let’s break it down step-by-step.
 
@@ -68,7 +68,7 @@ The core of this solution revolves around **binary search** combined with a vali
 2. **Validation Function (`canDistribute`)**:
    - For a given `x`, determine if all products can be distributed without any store holding more than `x` items.
 
-#### Basic Solution 💡
+#### Basic Solution
 
 Using binary search to find the minimized maximum load `x` requires `O(m * log(max(quantities)))` time, where:
 - `m` is the length of `quantities`.
@@ -76,7 +76,7 @@ Using binary search to find the minimized maximum load `x` requires `O(m * log(m
 
 ---
 
-### Optimized Solution 🚀
+### Optimized Solution
 
 The binary search approach already serves as the optimized solution since it combines binary search with the `canDistribute` helper function. This function efficiently checks if a given maximum load `x` can handle the product distribution across stores.
 
@@ -107,7 +107,7 @@ def minimized_maximum(n, quantities):
 
 ---
 
-### Explanation 🔍
+### Explanation
 
 1. **Binary Search Setup**: Start with `left = 1` (smallest possible load) and `right = max(quantities)` (highest possible load if only one store).
 2. **Middle Point Evaluation**: For each midpoint `mid`, use `can_distribute(mid)` to check if it’s possible to distribute all products such that no store holds more than `mid` items.
@@ -119,14 +119,14 @@ def minimized_maximum(n, quantities):
 
 ---
 
-### Complexity Analysis 📊
+### Complexity Analysis
 
 - **Time Complexity**: `O(m * log(max(quantities)))`, where `m` is the number of product types. This results from binary search (`log(max(quantities))`) with each validation check (`m`).
 - **Space Complexity**: `O(1)`, since we use constant space outside of input data.
 
 This solution efficiently finds the smallest possible `x` while meeting all conditions for distributing products to stores! Let me know if you’d like more examples or additional details on any part.
 
-### Example Walkthrough 🔍
+### Example Walkthrough
 
 #### Example 2: `n = 7`, `quantities = [15, 10, 10]`
 
@@ -169,7 +169,7 @@ This solution efficiently finds the smallest possible `x` while meeting all cond
      - Total stores required: `3 + 2 + 2 = 7`, matching `n = 7`.
    - **Result**: We can distribute with `x = 5`, so adjust `right = 5`.
 
-### Conclusion 🎯
+### Conclusion
 
 With binary search and a helper function, we efficiently find the minimized maximum `x` for distributing products. This approach reduces complex distributions into manageable steps, providing an elegant solution to a challenging problem!
 

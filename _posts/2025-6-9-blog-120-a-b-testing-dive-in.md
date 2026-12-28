@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#120 A/B Test - Deep dive 🚀🧠"
+title: "#120 A/B Test - Deep dive"
 categories: [Data Science]
 difficulty: Medium
 tags: [A/B Test]
@@ -10,17 +10,17 @@ date: 2025-06-09
 
 In data science, **A/B testing** is a controlled experiment method for comparing two (or more) variants of a product to see which performs better. Typically, a **control (A)** and one or more **variations (B, C, …)** are served at random to users, and their key metrics (e.g. click-through or conversion rates) are recorded. By using statistical tests on these results, we can decide which version delivers a meaningful improvement. In this post, we’ll dive deep into A/B test **design and analysis**. We’ll cover hypothesis formulation, randomization, sample size and power, statistical significance, and common pitfalls – with references from recent industry and academic sources. The goal is a **rigorous, reproducible approach** to experimentation that experienced data scientists can adopt.
 
-## 🎯 Formulate a Clear Hypothesis and Metrics
+## Formulate a Clear Hypothesis and Metrics
 
 A/B testing starts with a **hypothesis** and a defined metric. In practice, data teams should articulate a *concrete* hypothesis about how a change will affect a metric. For example, instead of vaguely “this will improve engagement,” state a testable effect, e.g. *“Adding social proof (user testimonials) on the homepage will increase conversion rate by 10%”*. This hypothesis should come from prior research (analytics, user studies, etc.) and specify both the change and the expected direction/size of effect. A well-scoped hypothesis ensures that the test stays focused on one change and one goal.
 
-* 🎯 **Hypothesis:** Always start with a specific, falsifiable prediction for the outcome. For example: “Changing the sign-up button color to red will increase clicks by 7%.”
-* ⚙️ **Single-variable test:**  Test *only one variable* or element at a time. Changing multiple elements (a multivariate test) requires much more data and makes interpretation hard. If you want to test multiple factors, either run separate A/B tests or use a full multivariate design – but be aware this multiplies data needs.
-* 🔄 **Consistency:** Keep the experiment conditions constant except for the planned change. For instance, don’t alter the button copy one week and the layout the next. As Segment advises, the tested variable should remain consistent throughout the experiment. Any unplanned change can invalidate your results.
+* **Hypothesis:** Always start with a specific, falsifiable prediction for the outcome. For example: “Changing the sign-up button color to red will increase clicks by 7%.”
+* **Single-variable test:**  Test *only one variable* or element at a time. Changing multiple elements (a multivariate test) requires much more data and makes interpretation hard. If you want to test multiple factors, either run separate A/B tests or use a full multivariate design – but be aware this multiplies data needs.
+* **Consistency:** Keep the experiment conditions constant except for the planned change. For instance, don’t alter the button copy one week and the layout the next. As Segment advises, the tested variable should remain consistent throughout the experiment. Any unplanned change can invalidate your results.
 
 In short, **define upfront** what you’re testing and how you’ll measure success. A clear hypothesis and primary metric (e.g. “click-through rate on button X”) guide the analysis and reduce the chance of data dredging.
 
-## 📊 Determining Sample Size and Power
+## Determining Sample Size and Power
 
 Before launching the test, calculate how many users (samples) you need. This ensures the test can **detect real effects** and avoids wasting time on inconclusive results. Use power analysis to fix a *pre-determined sample size* (a “fixed horizon” test). The sample size depends on three key inputs:
 
@@ -39,7 +39,7 @@ Key points:
 
 In summary: **Always compute and respect your needed sample size.** Never peek early just because the result “looks good” – define the number of users in advance. As the Invesp guide stresses, *“fixed horizon testing… ensures you don’t end \[the test] prematurely or drag it on unnecessarily”*.
 
-## 🛠️ Implementation and Randomization
+## Implementation and Randomization
 
 With the plan set, implement the experiment carefully. Key implementation practices include:
 
@@ -48,7 +48,7 @@ With the plan set, implement the experiment carefully. Key implementation practi
 * **Sanity Checks (A/A tests):** Optionally, run an A/A test (where both groups are identical). In theory, one group should not outperform the other. In practice, about 5% of such A/A tests will appear “significant” at α=0.05 purely by chance. ABTasty notes that to really validate your setup, you’d need *many* A/A runs – roughly 20 – and expect \~1 failure due to randomness. A single “failed” A/A (significant) is not proof of a broken system, but a pattern of failures is. A/A tests can help check your analytics and splitting logic, but don’t over-interpret one run.
 * **Logistics:** Turn off any manual overrides during the test. Maintain consistent user experience aside from the test variable. (E.g., don’t change colors or messages not under test.) Use cookies or user IDs to keep each user in the same variant. Document exactly what code or content was changed for traceability.
 
-## 📈 Analyzing Results and Statistics
+## Analyzing Results and Statistics
 
 Once data collection is complete, perform statistical analysis. For a typical binary outcome (like conversion or click), you might use a **two-sample proportion test** (a z-test) or a chi-squared test. For continuous metrics, a t-test or non-parametric test may be appropriate. In Python, packages like `statsmodels` or `scipy.stats` provide these tests. For example, to compare two conversion counts:
 
@@ -136,7 +136,7 @@ Finally, consider the **practical effect size** (lift). A result might be statis
 
 In practice, a bar chart with error bars can help interpret A/B results. If the bar for Variant B is higher than A’s and their confidence intervals don’t overlap, we infer a significant positive effect. In contrast, heavy overlap means the result is inconclusive. These visualizations, combined with the table of p-values and CIs, help translate numbers into actionable decisions. Tools like Python’s matplotlib or Seaborn can generate such charts; even simple spreadsheets or dashboards serve the purpose.
 
-## 🧐 Validating and Checking for Bias
+## Validating and Checking for Bias
 
 After analysis, it’s crucial to **double-check everything** to validate your conclusions. Here are best practices for validation and error-checking:
 
@@ -150,7 +150,7 @@ After analysis, it’s crucial to **double-check everything** to validate your c
 
 By rigorously validating, you avoid costly mistakes. As the Netflix tech blog emphasizes, there’s always uncertainty – but by *designing* your test to control false positives and negatives, and by carefully *checking* the data, you quantify and manage that uncertainty.
 
-## 🚀 Best Practices and Takeaways
+## Best Practices and Takeaways
 
 To summarize, here are the best practices for robust A/B testing:
 

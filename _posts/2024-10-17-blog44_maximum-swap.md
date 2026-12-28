@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#44 670. Maximum Swap 🧠🚀"
+title: "#44 670. Maximum Swap"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Math, Greedy]
@@ -31,12 +31,12 @@ You are given an integer `num`. You can swap two digits at most once to get the 
 
 ---
 
-### Short Introduction 💡
+### Short Introduction
 In this problem, we are tasked with maximizing a number by swapping any two digits, but we are limited to a **single swap**. The challenge lies in finding the optimal swap that gives the highest value. To solve it efficiently, we must ensure that the swap improves the value while minimizing unnecessary steps.
 
 ---
 
-### Basic Solution 💡
+### Basic Solution
 The brute-force approach is to generate all possible numbers by swapping every pair of digits and then picking the maximum number. This works but is inefficient since it involves a lot of unnecessary swaps. Let's break down the brute-force approach.
 
 #### Approach:
@@ -44,7 +44,7 @@ The brute-force approach is to generate all possible numbers by swapping every p
 2. For every digit, try swapping it with every other digit and calculate the resulting number.
 3. Keep track of the maximum number obtained from all possible swaps.
 
-#### Python Code 💻
+#### Python Code
 
 ```python
 def maximumSwapBruteForce(num: int) -> int:
@@ -65,12 +65,12 @@ def maximumSwapBruteForce(num: int) -> int:
     return max_num
 ```
 
-#### Time Complexity ⏳
+#### Time Complexity
 - This brute-force solution has a time complexity of **O(n²)**, where `n` is the number of digits. This is because we are swapping every possible pair of digits, which results in a quadratic number of operations.
 
 ---
 
-### Optimized Solution ⚡
+### Optimized Solution
 Now, let's optimize this. Instead of trying every possible swap, we can narrow down the decision to one clever swap by observing the digits and their positions. The idea is to:
 1. Traverse the digits and keep track of the **last occurrence** of each digit (from `0` to `9`).
 2. For each digit, look for a larger digit to the right that can be swapped to maximize the number.
@@ -82,7 +82,7 @@ Now, let's optimize this. Instead of trying every possible swap, we can narrow d
 - For each digit, check if there is a larger digit that appears later in the number.
 - Perform the swap if it improves the value of the number, and return the result.
 
-#### Python Code 💻
+#### Python Code
 
 ```python
 def maximumSwap(num: int) -> int:
@@ -101,12 +101,12 @@ def maximumSwap(num: int) -> int:
     return num  # If no swap was made, return the original number
 ```
 
-#### Time Complexity ⏳
+#### Time Complexity
 - The time complexity of this solution is **O(n)**, where `n` is the number of digits in the number. We perform a single scan of the digits to build the `last` dictionary, and another scan to determine if and where to swap. Thus, it’s linear in time and much faster than the brute-force solution.
 
 ---
 
-### Example Walkthrough 🧩
+### Example Walkthrough
 
 Let’s walk through an example step by step to understand how the optimized solution works.
 
@@ -122,7 +122,7 @@ Let’s walk through an example step by step to understand how the optimized sol
 
 ---
 
-### Conclusion 📝
+### Conclusion
 
 In summary, the brute-force approach to this problem is simple but inefficient with a time complexity of **O(n²)**. The optimized approach, by using a dictionary to track the last occurrence of digits, reduces the time complexity to **O(n)**. This ensures that we solve the problem efficiently, even for larger numbers, while still finding the maximum possible value with just one swap.
 

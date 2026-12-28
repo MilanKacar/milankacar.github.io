@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#104 🌳 2471. Minimum Number of Operations to Sort a Binary Tree by Level 🚀🧠"
+title: "#104 2471. Minimum Number of Operations to Sort a Binary Tree by Level"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Tree, Breadth-First Search, Binary Tree]
@@ -10,7 +10,7 @@ Sorting a binary tree by level values can be tricky, but with a few clever swaps
 
 ---
 
-#### Problem Statement 🌐
+#### Problem Statement
 
 You are given the root of a binary tree with **unique values**. In one operation, you can **swap values of any two nodes** at the same level.
 
@@ -20,7 +20,7 @@ The number of edges between the node and the root defines each node's level.
 
 ---
 
-#### Examples 🌟
+#### Examples
 
 **Example 1**:
 
@@ -61,9 +61,9 @@ Explanation: Each level is already sorted, so no swaps are required.
 
 ---
 
-#### Approach Overview 🎩
+#### Approach Overview
 
-#### 1. Group Values by Levels 🌱
+#### 1. Group Values by Levels
 The first step involves traversing the binary tree level by level to group node values. This is done using a **Breadth-First Search (BFS)**. Here's how:
 
 - Use a queue to traverse the tree, starting from the root.
@@ -82,12 +82,12 @@ For the tree `root = [1, 4, 3, 7, 6, 8, 5]`:
 
 ---
 
-#### 2. Sort Each Level's Values 🌟
+#### 2. Sort Each Level's Values
 For each level, the goal is to sort the values in **increasing order**. However, instead of directly swapping elements, we focus on identifying **how many swaps are required** to transform the array into its sorted form.
 
 ---
 
-#### 3. Minimum Swaps to Sort an Array 🔄
+#### 3. Minimum Swaps to Sort an Array
 To calculate the minimum swaps needed:
 
 1. Create a mapping of the **value to its index** in the sorted array.
@@ -113,13 +113,13 @@ Cycles represent the minimal set of swaps needed to move elements into their cor
 
 ---
 
-#### 4. Sum Up Swaps 🌐
+#### 4. Sum Up Swaps
 After calculating the swaps required for each level, sum them up to get the total number of operations.
 
 
 ---
 
-#### Basic Solution 🎨
+#### Basic Solution
 
 ##### Steps:
 1. Perform a BFS to collect node values grouped by their levels.
@@ -180,22 +180,22 @@ class Solution:
         return total_swaps
 ```
 
-##### Time Complexity 🕰:
+##### Time Complexity :
 - **BFS Traversal**: $$O(n)$$, where $$n$$ is the total number of nodes.
 - **Sorting Each Level**: $$O(k \log k)$$ per level, where $$k$$ is the number of nodes at that level.
 - Total Complexity: $$O(n + L \cdot k \log k)$$, where $$L$$ is the number of levels.
 
-##### Space Complexity 🕰:
+##### Space Complexity :
 - $$O(n)$$ for the queue and level arrays.
 
 ---
 
-#### Optimized Solution 🔄
+#### Optimized Solution
 The basic solution already incorporates key optimizations, such as BFS for level grouping and cycle detection for minimum swaps. Hence, there isn't a significant improvement for time complexity beyond the current approach.
 
 ---
 
-#### Example Walkthrough 🔍
+#### Example Walkthrough
 
 Let’s go through **Example 1** in detail:
 
@@ -221,7 +221,7 @@ Let’s go through **Example 1** in detail:
 
 ---
 
-#### Edge Cases 🔎
+#### Edge Cases
 1. **Single Node**: 
    - Input: `[1]`
    - Output: `0` (no swaps required).
@@ -235,8 +235,8 @@ Let’s go through **Example 1** in detail:
 
 ---
 
-#### Conclusion 📝
+#### Conclusion
 In this problem, we combined **tree traversal** and **array sorting** techniques to achieve the minimum swaps for level-wise sorting. By focusing on cycles in permutations, we reduced unnecessary operations and ensured efficiency. 
 
-This problem emphasizes the importance of breaking down complex operations into smaller, independent tasks—a valuable skill for any software engineer! 🚀
+This problem emphasizes the importance of breaking down complex operations into smaller, independent tasks—a valuable skill for any software engineer!
 

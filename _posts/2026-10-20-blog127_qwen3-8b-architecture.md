@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "#127 The Anatomy of Qwen3-8B: Every Tensor, Matrix and Dimension, Explorable 🔬"
+title: "#127 The Anatomy of Qwen3-8B: Every Tensor, Matrix and Dimension, Explorable"
 categories: [AI, Software Engineering]
 tags: [LLM, Qwen3, Transformer, Architecture, Tensors, Visualization]
 difficulty: Medium

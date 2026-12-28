@@ -1,17 +1,17 @@
 ---
 layout: post  
-title: "#107 1014. Best Sightseeing Pair 🚀🧠"
+title: "#107 1014. Best Sightseeing Pair"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Dynamic Programming]
 ---
 
 
-Ever planned a sightseeing tour and wondered which two spots would maximize your experience? While real-life planning can be tricky, solving this problem algorithmically is super fun and insightful! Today, we'll dive deep into a fascinating problem where we aim to find the *best sightseeing pair*. Get ready for a journey full of numbers, logic, and, of course, some fun examples! 🚀
+Ever planned a sightseeing tour and wondered which two spots would maximize your experience? While real-life planning can be tricky, solving this problem algorithmically is super fun and insightful! Today, we'll dive deep into a fascinating problem where we aim to find the *best sightseeing pair*. Get ready for a journey full of numbers, logic, and, of course, some fun examples!
 
 ---
 
-## 🧩 **Problem Statement**  
+## **Problem Statement**  
 We are given an array `values`, where each `values[i]` represents the "value" of the `i`-th sightseeing spot. A pair of sightseeing spots `(i, j)` has a **score** defined as:  
 
 $$
@@ -30,7 +30,7 @@ Here, the term $$i - j$$ represents the **distance penalty** for selecting sight
 
 ---
 
-## ✍️ **Example**  
+## **Example**  
 
 ### Example 1:  
 **Input**:  
@@ -63,7 +63,7 @@ values = [1, 2]
 ---
 
 
-### 🌟 **Solution Approach: A Deeper Dive**  
+### **Solution Approach: A Deeper Dive**  
 
 Understanding how to approach the solution is key to mastering this problem. Let’s dissect the process step by step, exploring both the brute force and optimized strategies in greater detail. We'll also highlight how mathematical insights lead to efficient problem-solving.
 
@@ -93,7 +93,7 @@ Before diving into solutions, it’s essential to note a few key observations ab
 
 ---
 
-### 💡 **Brute-Force Solution**  
+### **Brute-Force Solution**  
 
 The brute-force solution involves two nested loops to iterate over all possible pairs $$(i, j)$$, where $$i < j$$. For each pair, we calculate the score and update the maximum score if the current pair’s score is greater.  
 
@@ -128,7 +128,7 @@ class Solution:
 
 ---
 
-### 🚀 **Optimized Solution: Key Idea**  
+### **Optimized Solution: Key Idea**  
 
 The optimized solution leverages the separation of terms in the score formula:  
 $$
@@ -189,7 +189,7 @@ This approach uses a single loop, making it **O(n)**. It is much more efficient 
 ---
 
 
-### 🔢 Example Walkthrough
+### Example Walkthrough
 
 #### Input:
 `values = [8, 1, 5, 2, 6]`
@@ -294,13 +294,13 @@ This approach uses a single loop, making it **O(n)**. It is much more efficient 
 
 ---
 
-## 📚 **Conclusion**  
+## **Conclusion**  
 
 - The **basic solution** provides a simple approach but is computationally expensive with $$O(n^2)$$ complexity.  
 - The **optimized solution** achieves $$O(n)$$ complexity by leveraging a running maximum for the first term and iterating through the array efficiently.  
 
-With the optimized approach, this problem becomes solvable even for large input sizes. 🎉  
+With the optimized approach, this problem becomes solvable even for large input sizes.  
 
-Try implementing this yourself and see how smoothly it works! 🚀  
+Try implementing this yourself and see how smoothly it works!  
 
 

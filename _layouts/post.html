@@ -196,7 +196,7 @@ function switchTab(tabName, targetId = null) {
     Difficulty:
     <a class="category-tag" href="{{ site.baseurl }}/categories/#difficulty/difficulty-{{ page.difficulty | slugify }}">
       {{ page.difficulty | capitalize }}
-    </a>
+</a>
   </section>
 {% endif %}
 
@@ -206,7 +206,7 @@ function switchTab(tabName, targetId = null) {
     {% for tag in page.tags %}
       <a class="category-tag" href="{{ site.baseurl }}/categories/#tag/tag-{{ tag | slugify }}">
         {{ tag }}
-      </a>
+</a>
     {% endfor %}
   </section>
 {% endif %}

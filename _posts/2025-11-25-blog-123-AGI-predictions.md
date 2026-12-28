@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#123 Why This Is the Decade of Agents (Not the Year) 🧠🚀"
+title: "#123 Why This Is the Decade of Agents (Not the Year)"
 categories: [AI, LLMs, Agents]
 difficulty: Easy
 tags: [AI, Agents, LLMs, Education]
@@ -8,7 +8,7 @@ date: 2025-11-25
 ---
 
 
-We keep hearing that *this* is “the year of AI agents.” I don’t buy it. If you look a bit closer at where we actually are, it feels much more honest to say: **this will be the decade of agents**. They’re already useful and impressive—but they’re also obviously incomplete. In this post I’ll unpack why, what’s missing, how we got here, and what it means if you’re building with (or around) agents today. 🧠🤖
+We keep hearing that *this* is “the year of AI agents.” I don’t buy it. If you look a bit closer at where we actually are, it feels much more honest to say: **this will be the decade of agents**. They’re already useful and impressive—but they’re also obviously incomplete. In this post I’ll unpack why, what’s missing, how we got here, and what it means if you’re building with (or around) agents today.
 
 ---
 
@@ -379,7 +379,7 @@ Design around that:
   * Suggest
   * Execute repetitive stuff
 
-### 2. Build infra, not just a flashy demo ✨
+### 2. Build infra, not just a flashy demo
 
 Longer-term value will be in:
 
@@ -407,7 +407,7 @@ So:
 
 ---
 
-## The human side: agents and the future of learning 🎓
+## The human side: agents and the future of learning
 
 One more crucial angle: **agents change what education should look like.**
 
@@ -483,7 +483,7 @@ We could have:
 
 If that happens, education turns into:
 
-> The cognitive equivalent of fitness culture. 🏋️‍♀️🧠
+> The cognitive equivalent of fitness culture.
 > Not required—but deeply rewarding.
 
 That’s a future worth steering toward.
@@ -527,4 +527,4 @@ If we do it right, the decade of agents won’t just be about armies of bots cli
 * Better tools
 * Better learning
 * Better collaboration
-* And, hopefully, better humans on the other side of all that automation. ✨
+* And, hopefully, better humans on the other side of all that automation.

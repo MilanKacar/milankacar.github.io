@@ -1,17 +1,17 @@
 ---
 layout: post  
-title: "#50 🔍🌳 2641. Cousins in Binary Tree II 🧠🚀"
+title: "#50 2641. Cousins in Binary Tree II"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [HashTable, Tree, Depth-First Search, Breadth-First Search, Binary Tree]
 ---
 
 
-In this problem, we’re tasked with modifying a binary tree 🌲 by replacing the value of each node with the sum of all its cousins' values. Two nodes are considered cousins if they are at the same level but have different parents. This problem requires us to explore tree traversal techniques and depth-based operations, making it an exciting challenge for those familiar with binary trees and recursive algorithms! 😎✨
+In this problem, we’re tasked with modifying a binary tree by replacing the value of each node with the sum of all its cousins' values. Two nodes are considered cousins if they are at the same level but have different parents. This problem requires us to explore tree traversal techniques and depth-based operations, making it an exciting challenge for those familiar with binary trees and recursive algorithms!
 
 ---
 
-### Problem Statement 📝
+### Problem Statement
 
 Given the root of a binary tree, we must replace the value of each node with the sum of all its cousins' values. Cousins in a binary tree are nodes that:
 1. Are located at the same depth (i.e., have the same distance from the root).
@@ -26,7 +26,7 @@ Our task is to return the modified tree, where every node's value is the sum of 
 
 ---
 
-### Example Walkthroughs 🧩
+### Example Walkthroughs
 
 #### Example 1:
 
@@ -85,11 +85,11 @@ The tree after modification:
 
 ---
 
-### Tree Traversal and Cousin Relationships 🌳🤔
+### Tree Traversal and Cousin Relationships
 
 To understand this problem, it’s crucial to revisit the concept of **binary tree traversal**. A **binary tree** is a hierarchical structure in which each node has a value, and each node may have up to two children: a left and a right child. To solve this problem, we need to traverse the tree in two passes, using **Depth-First Search (DFS)**.
 
-### Depth-First Search (DFS) 🌲🔍
+### Depth-First Search (DFS)
 
 DFS is a traversal technique where we explore as far as possible along each branch before backtracking. In this problem, we’ll use DFS to accomplish two things:
 1. **First pass**: Calculate the sum of node values at each depth.
@@ -97,9 +97,9 @@ DFS is a traversal technique where we explore as far as possible along each bran
 
 ---
 
-### Step-by-Step Breakdown of the Solution 🚶‍♂️🔧
+### Step-by-Step Breakdown of the Solution
 
-#### Basic Solution Approach 💡
+#### Basic Solution Approach
 
 ##### Step 1: Calculate the Sum of Nodes at Each Depth
 
@@ -143,7 +143,7 @@ For node `7`:
 
 ---
 
-### Full Python Solution 🐍
+### Full Python Solution
 
 Let's implement the solution using Python:
 
@@ -188,7 +188,7 @@ def replaceValueInTree(root: TreeNode) -> TreeNode:
     return root
 ```
 
-### Walkthrough Example 🌟
+### Walkthrough Example
 
 Let's walk through a larger example to understand the solution in action.
 
@@ -240,7 +240,7 @@ Let's walk through a larger example to understand the solution in action.
 
 ---
 
-### Time Complexity Analysis ⏳
+### Time Complexity Analysis
 
 #### Basic Solution
 The time complexity for this approach is **O(N)**, where `N` is the number of nodes in the tree. This is because:
@@ -252,6 +252,6 @@ This solution is already optimal in terms of time complexity. We traverse the tr
 
 ---
 
-### Conclusion 🎯
+### Conclusion
 
-The **Cousins in Binary Tree II** problem offers a great opportunity to work with tree traversal techniques like DFS and understand how to manipulate tree structures based on relative node positions. By replacing node values with the sum of their cousins, we explore dynamic relationships in the tree. This is a solid exercise for anyone looking to deepen their understanding of binary trees! 🌟🌲
+The **Cousins in Binary Tree II** problem offers a great opportunity to work with tree traversal techniques like DFS and understand how to manipulate tree structures based on relative node positions. By replacing node values with the sum of their cousins, we explore dynamic relationships in the tree. This is a solid exercise for anyone looking to deepen their understanding of binary trees!

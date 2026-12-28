@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#21 1590. 🧮 Make Sum Divisible by P Using the Smallest Subarray Removal 🚀"
+title: "#21 1590. Make Sum Divisible by P Using the Smallest Subarray Removal"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, HashTable, Prefix Sum]
@@ -8,11 +8,11 @@ tags: [Array, HashTable, Prefix Sum]
 
 In this blog post, we’ll solve an interesting problem where the goal is to remove the smallest subarray from a list of integers such that the remaining sum is divisible by a given number, `p`. We'll explore both the problem and its optimized solution using a hash map.
 
-Let’s break it down step by step! 🚀
+Let’s break it down step by step!
 
 ---
 
-## 📝 Problem Statement
+## Problem Statement
 
 We are given an array of positive integers `nums` and an integer `p`. Our task is to **remove the smallest subarray** (possibly empty) such that the sum of the remaining elements is divisible by `p`. 
 
@@ -48,11 +48,11 @@ Here's the basic solution, which solves the problem in a straightforward but ine
 
 ---
 
-## 📝 Basic Solution: Brute Force Approach
+## Basic Solution: Brute Force Approach
 
 The basic idea is to iterate over every possible subarray, remove it, and check if the remaining sum is divisible by `p`. This approach works for small inputs but is inefficient for larger arrays due to its time complexity.
 
-### 🐍 Basic Python Code:
+### Basic Python Code:
 
 ```python
 class Solution:
@@ -78,25 +78,25 @@ class Solution:
         return min_len if min_len < n else -1
 ```
 
-### 🔍 Explanation of the Code:
+### Explanation of the Code:
 1. **Calculate Total Sum**: First, we calculate the total sum of the array and check its remainder when divided by `p`.
 2. **Early Exit**: If the total sum is divisible by `p`, we return `0` since no subarray needs to be removed.
 3. **Brute Force Subarray Removal**: We iterate through every possible subarray `(i, j)`. For each subarray, we calculate its sum and check if removing it makes the remaining sum divisible by `p`.
 4. **Track Minimum Length**: We track the length of the smallest subarray that can be removed and update the result accordingly.
 5. **Final Check**: If no subarray can make the remaining sum divisible by `p`, we return `-1`.
 
-### 🕒 Time Complexity:
+### Time Complexity:
 - **O(n³)** because we calculate the sum of every possible subarray in a nested loop, making this approach very inefficient for larger arrays.
 
 ---
 
-Feel free to experiment with both solutions and compare their performance! 😊
+Feel free to experiment with both solutions and compare their performance!
 ### Time Complexity:
 - The brute force solution would involve checking all subarrays, leading to a **time complexity of O(n²)**, which can be inefficient when `n` (length of `nums`) is large.
 
 ---
 
-## ⚡ Optimized Solution (Using Hash Maps)
+## Optimized Solution (Using Hash Maps)
 
 The optimized approach leverages **prefix sums** and a **hash map** to track remainders of the prefix sums modulo `p`. This allows us to find the smallest subarray that we can remove efficiently.
 
@@ -105,7 +105,7 @@ The optimized approach leverages **prefix sums** and a **hash map** to track rem
 2. **Prefix Sums and Hash Map**: We compute the prefix sums while iterating over the array. The goal is to find subarrays that, when removed, leave the remaining elements divisible by `p`. 
 3. **Target Calculation**: For each prefix sum, we calculate a target remainder that needs to be removed to make the remaining sum divisible by `p`.
 
-### 🐍 Optimized Python Code
+### Optimized Python Code
 
 ```python
 class Solution:
@@ -137,22 +137,22 @@ class Solution:
         return min_len if min_len < n else -1
 ```
 
-### 🔍 Explanation of the Code:
+### Explanation of the Code:
 1. **Calculate the total sum**: We compute the sum of all elements in the array and find the remainder when divided by `p`.
 2. **Early Exit**: If the remainder is `0`, we don’t need to remove any elements, so we return `0`.
 3. **Prefix Sum Calculation**: As we iterate through the array, we compute the prefix sum modulo `p` and store it in a hash map with the corresponding index.
 4. **Find the Target**: For each prefix sum, we calculate the target remainder that needs to be removed. If this target exists in the hash map, it means we can remove a subarray and update the minimum length.
 5. **Final Check**: If a valid subarray is found, we return the minimum length. Otherwise, return `-1` if no subarray can make the sum divisible by `p`.
 
-### 🕒 Time Complexity:
+### Time Complexity:
 - **O(n)** where `n` is the length of the array. We only traverse the array once and perform constant-time lookups and insertions in the hash map.
 
 ---
 
-## 🎯 Conclusion
+## Conclusion
 
 - The optimized approach gives us a linear-time solution using a prefix sum and hash map, which is much more efficient than the brute force approach.
 - This algorithm is particularly useful when working with large arrays, as it ensures we don't have to check every subarray manually.
 - If the remainder after dividing the sum by `p` is non-zero, we efficiently track possible subarrays that can be removed using modular arithmetic.
 
-Hope this helps you understand how to tackle problems involving divisible sums and subarray removals! 😄 Keep coding!
+Hope this helps you understand how to tackle problems involving divisible sums and subarray removals! Keep coding!

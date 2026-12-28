@@ -1,18 +1,18 @@
 ---
 layout: post  
-title: "#45 2044. Count Number of Maximum Bitwise-OR Subsets 🧠🚀"
+title: "#45 2044. Count Number of Maximum Bitwise-OR Subsets"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Backtracking, Bit Manipulation, Enumeration]
 ---
 
-Ever wanted to unlock the **maximum power** from an array using just bitwise operations? 💡 Well, today’s problem gives us exactly that opportunity! In this exciting challenge, we need to find the **maximum possible bitwise OR** from all the non-empty subsets of an array, and count how many subsets can achieve that value! 🚀
+Ever wanted to unlock the **maximum power** from an array using just bitwise operations? Well, today’s problem gives us exactly that opportunity! In this exciting challenge, we need to find the **maximum possible bitwise OR** from all the non-empty subsets of an array, and count how many subsets can achieve that value!
 
-It’s like assembling a powerful weapon 🔧 by combining different elements of the array in the most efficient way possible! ⚡ If you love bitwise magic or just want to solve problems smartly, then let’s dive in together! 🧠
+It’s like assembling a powerful weapon by combining different elements of the array in the most efficient way possible! If you love bitwise magic or just want to solve problems smartly, then let’s dive in together!
 
 ---
 
-### 📝 Problem Statement
+### Problem Statement
 Given an integer array `nums`, your task is to find the maximum possible bitwise OR of a subset of `nums` and return the number of different non-empty subsets with this maximum bitwise OR. Remember, subsets are considered different if their elements come from different indices.
 
 The **bitwise OR** of a subset is calculated by performing the `OR` operation between all elements in the subset.
@@ -42,7 +42,7 @@ The **bitwise OR** of a subset is calculated by performing the `OR` operation be
 
 ---
 
-### 💡 Basic Solution
+### Basic Solution
 The simplest approach is to:
 1. **Generate all subsets** of the array.
 2. **Compute the OR** for each subset.
@@ -78,12 +78,12 @@ def countMaxOrSubsets(nums):
     return count
 ```
 
-### 🕒 Time Complexity of Basic Solution
+### Time Complexity of Basic Solution
 - **Time Complexity**: $$ O(n \cdot 2^n) $$, because we generate $$ 2^n $$ subsets and then for each subset, we perform the bitwise OR operation.
   
 ---
 
-### 🚀 Optimized Solution
+### Optimized Solution
 We can optimize the approach using **Depth-First Search (DFS)**. Instead of generating all subsets directly, we traverse through the array while maintaining the current OR value. This reduces redundant recalculations and helps us explore subsets more efficiently.
 
 #### Time Complexity
@@ -119,12 +119,12 @@ def countMaxOrSubsets(nums):
     return count
 ```
 
-### 🕒 Time Complexity of Optimized Solution
+### Time Complexity of Optimized Solution
 - **Time Complexity**: $$ O(n \cdot 2^n) $$, due to subset exploration, but DFS minimizes redundant OR recalculations.
 
 ---
 
-### 🧩 Example Walkthrough
+### Example Walkthrough
 
 Let’s break down an example step-by-step:
 
@@ -151,11 +151,11 @@ Let’s break down an example step-by-step:
 
 ---
 
-### 🏁 Conclusion
-- The **basic solution** works by brute-forcing all possible subsets and checking their OR values, but it’s slower for larger inputs. ⌛
+### Conclusion
+- The **basic solution** works by brute-forcing all possible subsets and checking their OR values, but it’s slower for larger inputs.
 - The **optimized DFS solution** improves efficiency by avoiding unnecessary OR recalculations, though the overall time complexity $$ O(n \cdot 2^n) $$ remains the same due to the need to explore all subsets.
   
-In the end, we’ve successfully counted the number of subsets with the **maximum bitwise OR**—and used both brute force 💪 and smart DFS 🔥 to get there!
+In the end, we’ve successfully counted the number of subsets with the **maximum bitwise OR**—and used both brute force and smart DFS to get there!
 
 
 

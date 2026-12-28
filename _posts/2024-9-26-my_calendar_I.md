@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#8 729. My Calendar I 🚀 "
+title: "#8 729. My Calendar I"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Binary Search, Design, Segment Tree, Ordered Set]
@@ -8,7 +8,7 @@ tags: [Array, Binary Search, Design, Segment Tree, Ordered Set]
 
 In this post, we will tackle the problem of implementing a **simple calendar** that allows booking events without causing a **double booking**. After exploring a basic solution, we'll introduce an **optimized solution using a balanced binary search tree (BST)** to improve efficiency for large datasets. Let’s dive in!
 
-## 📋 Problem Statement
+## Problem Statement
 
 You are implementing a program to use as your calendar. We can add a new event if adding the event will not cause a **double booking**.
 
@@ -19,7 +19,7 @@ Implement the `MyCalendar` class:
 - `MyCalendar()`: Initializes the calendar object.
 - `boolean book(int start, int end)`: Returns `true` if the event can be added to the calendar successfully without causing a double booking. Otherwise, return `false` and do not add the event.
 
-### 💡 Example 1:
+### Example 1:
 ```text
 Input: ["MyCalendar", "book", "book", "book"]
        [[], [10, 20], [15, 25], [20, 30]]
@@ -33,7 +33,7 @@ Explanation:
 
 ---
 
-## 🐢 Basic Solution
+## Basic Solution
 
 A **basic approach** is to maintain a list of booked intervals and check for overlaps every time a new event is requested. While simple, this approach has a time complexity of **O(n²)** because it checks every existing event, making it inefficient for large inputs.
 
@@ -53,7 +53,7 @@ class MyCalendar:
         return True
 ```
 
-### 🕰️ Time Complexity
+### Time Complexity
 
 - For each booking, we check for overlaps with all previously booked events, leading to **O(n)** time for each booking.
 - After `n` bookings, the total time complexity is **O(n²)**.
@@ -62,16 +62,16 @@ This approach works for small input sizes but can be slow when dealing with larg
 
 ---
 
-## ⚡ Optimized Solution: Using Balanced BST (TreeMap)
+## Optimized Solution: Using Balanced BST (TreeMap)
 
 To improve efficiency, we can use a **balanced binary search tree (BST)** to store events in a sorted manner and efficiently check for overlaps. In Python, we can use the `SortedDict` from the `sortedcontainers` module, which mimics a balanced BST and supports **O(log n)** time complexity for insertion and search operations.
 
-### Optimized Approach 💡
+### Optimized Approach
 
 1. **Use a BST**: Store the events in a balanced binary search tree, sorted by their start times.
 2. **Check for Overlaps Efficiently**: For each new booking, we only need to check the event that comes just before and just after the new event, as they are the only ones that could potentially overlap.
 
-### 🚀 Code Implementation
+### Code Implementation
 
 ```python
 from sortedcontainers import SortedDict
@@ -106,7 +106,7 @@ class MyCalendar:
   - If the previous event ends after the new event starts, or the next event starts before the new event ends, there is an overlap.
   - If no overlap is found, we add the new event to the calendar.
   
-### 📝 Example Walkthrough
+### Example Walkthrough
 
 Let's say we want to book events with the following times: `[10, 20]`, `[15, 25]`, and `[20, 30]`.
 
@@ -116,21 +116,21 @@ Let's say we want to book events with the following times: `[10, 20]`, `[15, 25]
 
 ---
 
-## 🕰️ Time Complexity of Optimized Solution
+## Time Complexity of Optimized Solution
 
 - **Insertion and Search**: Both operations take **O(log n)** due to the use of a balanced BST (`SortedDict`).
 - **Overall Complexity**: Since each booking operation is **O(log n)**, for `n` bookings, the total time complexity is **O(n log n)**, which is much faster than the basic solution for large inputs.
 
 ---
 
-## 📝 Conclusion
+## Conclusion
 
-### 🐢 Basic Solution:
+### Basic Solution:
 - **Time Complexity**: O(n²)  
   Simple but inefficient for larger datasets.
 
-### ⚡ Optimized Solution (Using BST):
+### Optimized Solution (Using BST):
 - **Time Complexity**: O(n log n)  
   By using a balanced binary search tree (BST), we can efficiently check for overlaps and insert new bookings, making this solution much more suitable for large datasets.
 
-The optimized approach significantly reduces the complexity from **O(n²)** to **O(n log n)**, making it ideal for applications with a large number of events. When working with large-scale systems, it's important to consider such optimizations to improve performance. Happy coding! 😄
+The optimized approach significantly reduces the complexity from **O(n²)** to **O(n log n)**, making it ideal for applications with a large number of events. When working with large-scale systems, it's important to consider such optimizations to improve performance. Happy coding!

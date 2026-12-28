@@ -1,12 +1,12 @@
 ---
 layout: post  
-title: "#101 😍 2779. Maximum Beauty of an Array After Applying Operation 🚀🧠"
+title: "#101 2779. Maximum Beauty of an Array After Applying Operation"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Binary Search, Sliding Window, Sorting]
 ---
 
-Have you ever wondered how to make an array as beautiful as possible by adjusting its values? 😍 This problem is all about maximizing the beauty of an array by tweaking its elements. Let's dive into an intriguing challenge that combines sorting and sliding window techniques for a highly efficient solution! ✨
+Have you ever wondered how to make an array as beautiful as possible by adjusting its values? This problem is all about maximizing the beauty of an array by tweaking its elements. Let's dive into an intriguing challenge that combines sorting and sliding window techniques for a highly efficient solution!
 
 ---
 
@@ -78,12 +78,12 @@ Let me elaborate further on the solution approach for this problem. We'll break 
 
 ### **Solution Approach (In Detail)**
 
-#### 1️⃣ Understanding the Problem:
+#### 1Understanding the Problem:
 The key challenge is to transform the array `nums` by adjusting its elements to maximize the length of a subsequence where all elements are equal. Given that we can modify each element within a range `[nums[i] - k, nums[i] + k]`, the task boils down to finding overlapping ranges across elements that can align to a single value.
 
 ---
 
-#### 2️⃣ Breaking Down the Solution:
+#### 2Breaking Down the Solution:
 The problem can be thought of in terms of two key actions:
 - **Adjusting the Range:** For each element in `nums`, determine the possible range of values it can take after modification.
 - **Finding Overlap:** Identify the maximum number of elements whose adjusted ranges overlap. This ensures they can all be aligned to a single value.
@@ -94,7 +94,7 @@ To achieve this efficiently:
 
 ---
 
-#### 3️⃣ Algorithm Explanation:
+#### 3Algorithm Explanation:
 Here’s a step-by-step breakdown of the algorithm:
 
 1. **Sort the Array:**
@@ -118,7 +118,7 @@ Here’s a step-by-step breakdown of the algorithm:
 
 ---
 
-#### 4️⃣ Why Sliding Window Works:
+#### 4Why Sliding Window Works:
 - The sliding window is optimal because it avoids recalculating the entire range for every element. Instead, it adjusts the range dynamically by moving `l` and `r`.
 - Sorting ensures that any invalid range caused by `nums[r]` exceeding `nums[l] + 2 * k` can only be resolved by moving `l` forward, making the approach efficient and logical.
 
@@ -217,7 +217,7 @@ k = 5
 
 ---
 
-By carefully considering the range overlap and leveraging sorting with a sliding window, this approach efficiently solves the problem within the constraints. It’s elegant, scalable, and intuitive! 😊
+By carefully considering the range overlap and leveraging sorting with a sliding window, this approach efficiently solves the problem within the constraints. It’s elegant, scalable, and intuitive!
 
 #### **Optimal Solution**
 
@@ -360,7 +360,7 @@ k = 5
 
 ### **Conclusion**
 
-This problem elegantly combines sorting and sliding window techniques to achieve optimal performance. By understanding the properties of ranges and focusing on maintaining a valid window, we can efficiently determine the maximum beauty of the array. ✨🚀
+This problem elegantly combines sorting and sliding window techniques to achieve optimal performance. By understanding the properties of ranges and focusing on maintaining a valid window, we can efficiently determine the maximum beauty of the array.
 
-Happy coding! 💪😎
+Happy coding!
 

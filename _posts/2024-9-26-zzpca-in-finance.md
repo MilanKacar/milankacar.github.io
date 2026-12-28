@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "#10 PCA as a Superpower in Finance 🚀 "
+title: "#10 PCA as a Superpower in Finance"
 categories: [Finance, Math]
 difficulty: Medium
 ---
@@ -11,13 +11,13 @@ In this post, we’ll break down how PCA works, delve into its mathematical foun
 
 ---
 
-### What is Principal Component Analysis (PCA)? 🤔
+### What is Principal Component Analysis (PCA)?
 
 PCA is a dimensionality reduction technique used to transform a large dataset into a smaller one while preserving as much information as possible. It takes a set of correlated variables and compresses them into a set of uncorrelated **principal components (PCs)**. The main goal is to identify the key patterns in the data that explain the majority of its variance.
 
 In finance, PCA is commonly used to simplify portfolios, reduce the complexity of risk models, and identify hidden factors driving asset returns.
 
-### The Mathematical Foundation of PCA 📊
+### The Mathematical Foundation of PCA
 
 Let’s start by reviewing the underlying math:
 
@@ -45,7 +45,7 @@ Where $$ v $$ is an eigenvector (the direction of a principal component), and $$
 
 ---
 
-### Step-by-Step: Performing PCA 🛠️
+### Step-by-Step: Performing PCA
 
 Here’s a simplified step-by-step process for performing PCA:
 
@@ -94,7 +94,7 @@ Where $$ Y $$ is the transformed data, and $$ V_k $$ is the matrix containing th
 
 ---
 
-### Real-World Example: Applying PCA to Stock Returns 📈
+### Real-World Example: Applying PCA to Stock Returns
 
 Now, let’s walk through a practical example of how to apply PCA in finance, particularly for simplifying stock portfolios.
 
@@ -122,7 +122,7 @@ Suppose you’re managing a portfolio with 100 stocks and want to understand wha
 
 ---
 
-### Real-World Application: Risk Factor Analysis 💡
+### Real-World Application: Risk Factor Analysis
 
 One of the most famous applications of PCA in finance is its use in **risk factor analysis**. PCA helps uncover the **hidden factors** that influence asset prices, allowing portfolio managers to manage risk more effectively.
 
@@ -135,7 +135,7 @@ By focusing on these components, you can better hedge your portfolio against spe
 
 ---
 
-### Limitations and Caution with PCA ⚠️
+### Limitations and Caution with PCA
 
 While PCA is a powerful tool, it comes with a few caveats:
 
@@ -147,7 +147,7 @@ While PCA is a powerful tool, it comes with a few caveats:
 
 ---
 
-### Conclusion: PCA as a Superpower in Finance 🚀
+### Conclusion: PCA as a Superpower in Finance
 
 PCA simplifies complex datasets by transforming correlated variables into a smaller set of uncorrelated principal components. In finance, PCA has many applications, from simplifying portfolio management to uncovering hidden factors driving asset returns.
 

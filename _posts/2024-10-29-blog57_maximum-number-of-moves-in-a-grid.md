@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#57 2684. Maximum Number of Moves in a Grid 🧠🚀"
+title: "#57 2684. Maximum Number of Moves in a Grid"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Dynamic Programming, Matrix]
 ---
 
-In this problem, we’re dealing with a matrix of numbers, representing a grid where each number is a cell. Our task is to start from any cell in the first column and traverse rightwards across the grid, only moving to cells with a higher value than our current cell. The goal? To find the maximum number of moves we can make in such a path! Let’s explore how to achieve this optimally using **Dynamic Programming (DP)**. 🤩
+In this problem, we’re dealing with a matrix of numbers, representing a grid where each number is a cell. Our task is to start from any cell in the first column and traverse rightwards across the grid, only moving to cells with a higher value than our current cell. The goal? To find the maximum number of moves we can make in such a path! Let’s explore how to achieve this optimally using **Dynamic Programming (DP)**.
 
 ---
 
-#### 📜 **Problem Statement Recap**
+#### **Problem Statement Recap**
 We are given a **0-indexed** \( m \times n \) matrix `grid` where:
 1. We can start at any cell in the **first column**.
 2. Our movement options from each cell `(row, col)` are:
@@ -23,7 +23,7 @@ We are given a **0-indexed** \( m \times n \) matrix `grid` where:
 
 ---
 
-### 🚀 **Solution Overview: Why Dynamic Programming Works Here**
+### **Solution Overview: Why Dynamic Programming Works Here**
 
 Given the nature of the problem, **Dynamic Programming (DP)** is a natural choice:
 1. **Overlapping Subproblems**: As we traverse the grid, certain paths intersect, leading to redundant calculations if not optimized.
@@ -33,7 +33,7 @@ The main insight is to avoid recalculating moves by using a **memoization** tech
 
 ---
 
-### 🧠 **Detailed Solution Strategy**
+### **Detailed Solution Strategy**
 
 Here’s the step-by-step approach to solving the problem:
 
@@ -55,7 +55,7 @@ Here’s the step-by-step approach to solving the problem:
 
 ---
 
-### 🐍 **Python Code for the Optimized DP Solution**
+### **Python Code for the Optimized DP Solution**
 
 Here’s the code for our optimized DP approach, capturing all the logic discussed:
 
@@ -80,7 +80,7 @@ This code leverages the three movement options to calculate `dp[i][j]`, represen
 
 ---
 
-### 🔍 **Example Walkthrough**
+### **Example Walkthrough**
 
 Let’s walk through Example 1 in detail using the DP approach to fill our table and understand the logic:
 
@@ -120,13 +120,13 @@ For `grid = [[2, 4, 3, 5], [5, 4, 9, 3], [3, 4, 2, 11], [10, 9, 13, 15]]`:
 
 ---
 
-### ⚠️ **Edge Cases to Consider**
+### **Edge Cases to Consider**
 1. **Single Row or Single Column Grid**: If `m` or `n` is `1`, movements are limited. Handle separately if necessary.
 2. **No Valid Moves**: If all cells have equal values or there are no cells with higher values to move to.
 3. **Large Grid with Uniform Values**: May appear deceptively simple but should confirm that DP avoids redundant computations.
 
 ---
 
-### 🔚 **Conclusion**
+### **Conclusion**
 
-In summary, this problem illustrates the power of Dynamic Programming for grid traversal, especially when constraints make exhaustive search infeasible. By building the solution backward, our DP approach ensures we can maximize moves efficiently even for large grids. This problem is a great example of optimizing recursive solutions and shows how DP tables reduce complexity from exponential to polynomial time. 🚀
+In summary, this problem illustrates the power of Dynamic Programming for grid traversal, especially when constraints make exhaustive search infeasible. By building the solution backward, our DP approach ensures we can maximize moves efficiently even for large grids. This problem is a great example of optimizing recursive solutions and shows how DP tables reduce complexity from exponential to polynomial time.

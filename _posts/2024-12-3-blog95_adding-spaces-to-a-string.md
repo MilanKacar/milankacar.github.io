@@ -1,20 +1,20 @@
 ---
 layout: post  
-title: "#95 📝 2109. Adding Spaces to a String 🚀🧠"
+title: "#95 2109. Adding Spaces to a String"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Two Pointers, String, Simulation]
 ---
 
-In this post, we’ll dive into **LeetCode Problem #2109: Adding Spaces to a String**. This problem involves manipulating strings based on a set of indices, making it a fantastic opportunity to brush up on string slicing and iteration. We’ll explore the problem step-by-step, tackle it with an optimized solution, and showcase an example walkthrough using higher numbers for clarity. Let’s get started! 🌟
+In this post, we’ll dive into **LeetCode Problem #2109: Adding Spaces to a String**. This problem involves manipulating strings based on a set of indices, making it a fantastic opportunity to brush up on string slicing and iteration. We’ll explore the problem step-by-step, tackle it with an optimized solution, and showcase an example walkthrough using higher numbers for clarity. Let’s get started!
 
 ---
 
-## 💡 Problem Statement
+## Problem Statement
 
 You are given a string `s` and an array of integers `spaces`, where each integer represents an index in the string `s`. Your task is to **insert a single space at each index in the `spaces` array**. Return the resulting string after adding all the spaces.
 
-### 🔖 Constraints:
+### Constraints:
 - `1 <= s.length <= 3 * 10⁵`
 - `1 <= spaces.length <= 3 * 10⁵`
 - `0 <= spaces[i] < s.length`
@@ -22,7 +22,7 @@ You are given a string `s` and an array of integers `spaces`, where each integer
 
 ---
 
-## 🌟 Example
+## Example
 
 **Input:**
 
@@ -44,13 +44,13 @@ spaces = [8, 13, 18]
 
 ---
 
-## 🛠️ Basic Solution 💻
+## Basic Solution
 
 Let’s dive deeper into the **basic solution** for solving the problem. This section will explore the underlying mechanics, alternative approaches, and potential pitfalls of this solution, providing a thorough understanding. 
 
 ---
 
-### 🔍 Step-by-Step Breakdown
+### Step-by-Step Breakdown
 
 1. **Initialization**:
    - The function starts by initializing two variables:
@@ -71,7 +71,7 @@ Let’s dive deeper into the **basic solution** for solving the problem. This se
 
 ---
 
-### 🔑 Why This Works
+### Why This Works
 
 1. **String Slicing**:
    - Python string slicing is efficient because it operates on the original string without creating a new copy for each slice.
@@ -85,7 +85,7 @@ Let’s dive deeper into the **basic solution** for solving the problem. This se
 
 ---
 
-### 🛑 Common Pitfalls
+### Common Pitfalls
 
 1. **Incorrect Slicing**:
    - If you forget to update the `index` pointer after slicing, the program will repeatedly slice from the same starting point, producing incorrect results.
@@ -105,7 +105,7 @@ Let’s dive deeper into the **basic solution** for solving the problem. This se
 
 ---
 
-### 🚀 Optimization Considerations
+### Optimization Considerations
 
 The basic solution is already optimal, but let’s explore why it’s efficient compared to alternative approaches:
 
@@ -126,7 +126,7 @@ for space in spaces:
 
 ---
 
-### 📝 Detailed Walkthrough of the Code
+### Detailed Walkthrough of the Code
 
 Let’s walk through the code step-by-step using a simple example:
 
@@ -163,7 +163,7 @@ spaces = [6, 8]
 
 ---
 
-### 🔎 Insights
+### Insights
 
 1. **Efficiency in Handling Large Strings**:
    - The list-based approach processes substrings independently, making it well-suited for large inputs where direct insertion would be computationally expensive.
@@ -176,7 +176,7 @@ spaces = [6, 8]
 
 ---
 
-### 🛠️ Python Code Recap
+### Python Code Recap
 
 ```python
 class Solution:
@@ -193,26 +193,26 @@ This method provides a robust and scalable solution to the problem, leveraging P
 
 ---
 
-### ⏱️ Time Complexity
+### Time Complexity
 
 - **Slicing Operation:** Each slice operation takes \(O(1)\) as we’re accessing predefined indices.
 - **Join Operation:** Joining all substrings takes \(O(n)\), where \(n\) is the length of the string.
 
 Thus, the total time complexity is **O(n)**.
 
-### 🚀 Space Complexity
+### Space Complexity
 - **Auxiliary Space:** The `result` list stores all substrings, requiring \(O(n)\) space.
 - Therefore, the space complexity is **O(n)**.
 
 ---
 
-## 🔥 Optimized Solution 🚀
+## Optimized Solution
 
 The basic solution is already optimal in terms of **time and space complexity** since it processes the string and indices efficiently. Let’s demonstrate its robustness with a larger-scale example and discuss edge cases.
 
 ---
 
-### 📚 Example Walkthrough with Higher Numbers
+### Example Walkthrough with Higher Numbers
 
 Let’s take a longer string and a more extensive `spaces` array:
 
@@ -239,7 +239,7 @@ spaces = [1, 5, 8, 12, 15, 23, 30]
 
 ---
 
-### 🧩 Edge Cases
+### Edge Cases
 
 1. **Empty Input String**:
    - If `s = ""` and `spaces = []`, return `""`.
@@ -252,8 +252,8 @@ spaces = [1, 5, 8, 12, 15, 23, 30]
 
 ---
 
-## 🛠️ Conclusion 🔍
+## Conclusion
 
 In this blog post, we explored **LeetCode #2109** and solved it using a single optimal solution. This problem is a fantastic illustration of string manipulation using slicing, making it highly relevant for technical interviews and string-related tasks. 
 
-We hope this walkthrough has been helpful! For more coding insights, keep an eye on our blog. Happy coding! 🌟
+We hope this walkthrough has been helpful! For more coding insights, keep an eye on our blog. Happy coding!

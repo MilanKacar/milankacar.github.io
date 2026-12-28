@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#99 1760. Minimum Limit of Balls in a Bag 🚀🧠"
+title: "#99 1760. Minimum Limit of Balls in a Bag"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Binary Search]
 ---
 
-Let’s dive into an exciting problem from **LeetCode**: *1760. Minimum Limit of Balls in a Bag*. 🚀 We’ll explore the problem, break it into manageable parts, and tackle it step by step. Get ready for some problem-solving action with detailed explanations, walkthroughs, and Python code snippets! 🐍✨
+Let’s dive into an exciting problem from **LeetCode**: *1760. Minimum Limit of Balls in a Bag*. We’ll explore the problem, break it into manageable parts, and tackle it step by step. Get ready for some problem-solving action with detailed explanations, walkthroughs, and Python code snippets!
 
 ---
 
-## 📖 **Problem Statement**
+## **Problem Statement**
 
 You are given an array `nums` where each element represents the number of balls in a bag. Additionally, you're provided an integer `maxOperations`, which is the maximum number of operations you can perform. 
 
@@ -29,7 +29,7 @@ Your **goal** is to minimize the maximum number of balls in a bag (penalty) afte
 
 ---
 
-## 🌟 **Examples**
+## **Examples**
 
 ### Example 1:
 **Input**:  
@@ -37,8 +37,8 @@ Your **goal** is to minimize the maximum number of balls in a bag (penalty) afte
 **Output**: `3`
 
 **Explanation**:
-1. Divide the bag `[9]` into `[6, 3]` ➡️ Max = `6`.  
-2. Divide `[6]` into `[3, 3]` ➡️ Max = `3`.  
+1. Divide the bag `[9]` into `[6, 3]` → Max = `6`.  
+2. Divide `[6]` into `[3, 3]` → Max = `3`.  
 
 The penalty is `3`, which is the **minimum** achievable.
 
@@ -50,30 +50,30 @@ The penalty is `3`, which is the **minimum** achievable.
 **Output**: `2`
 
 **Explanation**:  
-1. Divide `[8]` into `[4, 4]` ➡️ Max = `4`.  
-2. Divide `[4]` into `[2, 2]` ➡️ Max = `2`.  
+1. Divide `[8]` into `[4, 4]` → Max = `4`.  
+2. Divide `[4]` into `[2, 2]` → Max = `2`.  
 
 Continue until all operations are used. Penalty = `2`.
 
 ---
 
-## 💡 **Key Insights**
+## **Key Insights**
 
 - The **penalty** is directly related to how large the bags are.  
 - Reducing a bag’s size involves **splitting**, which costs operations.  
 - We need to determine the **minimum penalty** such that all splits are within `maxOperations`.
 
-This problem can be solved using **binary search** on the penalty size. Let’s build this step by step! 👷‍♀️
+This problem can be solved using **binary search** on the penalty size. Let’s build this step by step!
 
 ---
 
-## ✨ **Solution Design**
+## **Solution Design**
 
 The core idea behind solving this problem lies in **minimizing the maximum penalty**, which translates to controlling the largest number of balls allowed in any bag after performing the given operations. To design the solution effectively, we can break it down into several logical components and decisions:
 
 ---
 
-### 1️⃣ **Key Observations**
+### 1**Key Observations**
 
 - **Minimizing the Penalty**:
    - The penalty is the largest bag size after dividing the balls.
@@ -90,11 +90,11 @@ The core idea behind solving this problem lies in **minimizing the maximum penal
    - If a penalty value `p` is valid (i.e., you can achieve it within `maxOperations`), then any penalty larger than `p` will also be valid.  
    - Conversely, if `p` is invalid, any penalty smaller than `p` will also be invalid.  
 
-This monotonic behavior allows us to apply **binary search** effectively. 🎯
+This monotonic behavior allows us to apply **binary search** effectively.
 
 ---
 
-### 2️⃣ **Choosing Binary Search**
+### 2**Choosing Binary Search**
 
 The problem asks for the **minimum valid penalty**. Binary search is a natural choice for such minimization problems over a continuous or discrete range with monotonic properties.
 
@@ -104,7 +104,7 @@ The problem asks for the **minimum valid penalty**. Binary search is a natural c
 
 ---
 
-### 3️⃣ **Helper Function: `check(mx)`**
+### 3**Helper Function: `check(mx)`**
 
 The helper function determines whether a given penalty `mx` is achievable within the allowed `maxOperations`. It calculates the total number of operations needed to ensure all bags have a size ≤ `mx`.
 
@@ -129,7 +129,7 @@ For `mx = 7`, calculate operations:
 
 ---
 
-### 4️⃣ **Binary Search Implementation**
+### 4**Binary Search Implementation**
 
 The binary search algorithm is used to find the minimum penalty:
 
@@ -148,7 +148,7 @@ The binary search algorithm is used to find the minimum penalty:
 
 ---
 
-### 5️⃣ **Efficiency of the Design**
+### 5**Efficiency of the Design**
 
 - **Binary Search**:
    - The number of iterations depends on the range of penalties (`1` to `max(nums)`):
@@ -172,7 +172,7 @@ This design ensures the solution is efficient, even for large input sizes (`n �
 
 ---
 
-### 6️⃣ **Edge Cases**
+### 6**Edge Cases**
 
 While the design is robust, let’s highlight potential edge cases to test its correctness:
 
@@ -196,15 +196,15 @@ While the design is robust, let’s highlight potential edge cases to test its c
    - `nums = [5, 5, 5]`, `maxOperations = 2`:  
      Optimal splitting distributes operations evenly.
 
-By incorporating these edge cases, the solution ensures robustness across diverse scenarios. ✅
+By incorporating these edge cases, the solution ensures robustness across diverse scenarios.
 
 ---
 
-With this comprehensive design in mind, let’s tackle the example walkthrough next! 🛠️
+With this comprehensive design in mind, let’s tackle the example walkthrough next!
 
 ---
 
-## 🧑‍💻 **Python Implementation**
+## **Python Implementation**
 
 Here’s the Python implementation of the optimized solution:
 
@@ -224,12 +224,12 @@ class Solution:
 
 ---
 
-## 📊 **Time Complexity Analysis**
+## **Time Complexity Analysis**
 
 - **Binary Search**:
-  - Search range: `1` to `max(nums)` ➡️ `O(log(max(nums)))`.  
+  - Search range: `1` to `max(nums)` → `O(log(max(nums)))`.  
 - **Checking Function**:
-  - Iterates through `nums` ➡️ `O(n)`.  
+  - Iterates through `nums` → `O(n)`.  
 
 **Overall Time Complexity**:  
 $$ O(n \cdot \log(\text{max(nums)})) $$  
@@ -239,7 +239,7 @@ $$ O(1) $$ (no extra space used).
 
 ---
 
-## 🔍 **Example Walkthrough**
+## **Example Walkthrough**
 
 Let’s apply the solution to `nums = [27, 15, 10]`, `maxOperations = 5`:
 
@@ -255,8 +255,8 @@ Let’s apply the solution to `nums = [27, 15, 10]`, `maxOperations = 5`:
    Penalty = `(1 + 27) // 2 = 14`.  
 
 2. **Check if Penalty = 14 is valid**:
-   - Bag `[27]`: Requires `1` operation ➡️ `[14, 13]`.  
-   - Bag `[15]`: Requires `1` operation ➡️ `[14, 1]`.  
+   - Bag `[27]`: Requires `1` operation → `[14, 13]`.  
+   - Bag `[15]`: Requires `1` operation → `[14, 1]`.  
    - Bag `[10]`: No operation needed.  
    Total = `2 operations` (valid).  
 
@@ -268,8 +268,8 @@ Let’s apply the solution to `nums = [27, 15, 10]`, `maxOperations = 5`:
    Penalty = `(1 + 14) // 2 = 7`.
 
 4. **Check if Penalty = 7 is valid**:
-   - Bag `[27]`: Requires `3` operations ➡️ `[7, 7, 7, 6]`.  
-   - Bag `[15]`: Requires `2` operations ➡️ `[7, 7, 1]`.  
+   - Bag `[27]`: Requires `3` operations → `[7, 7, 7, 6]`.  
+   - Bag `[15]`: Requires `2` operations → `[7, 7, 1]`.  
    Total = `5 operations` (valid).  
 
    Update range: `[1, 7]`.
@@ -287,12 +287,12 @@ Let’s apply the solution to `nums = [27, 15, 10]`, `maxOperations = 5`:
 ---
 
 ### Final Result
-The minimum penalty is `7`. 🎉
+The minimum penalty is `7`.
 
 ---
 
-## 🚀 **Conclusion**
+## **Conclusion**
 
 This problem elegantly combines **binary search** and **greedy logic** to minimize the penalty for splitting bags of balls. The optimized solution handles large inputs efficiently, ensuring a fast and reliable approach.  
 
-Keep tackling challenges like these to sharpen your problem-solving skills! 💪 If you enjoyed this, stay tuned for more insights and tutorials. ✨
+Keep tackling challenges like these to sharpen your problem-solving skills! If you enjoyed this, stay tuned for more insights and tutorials.

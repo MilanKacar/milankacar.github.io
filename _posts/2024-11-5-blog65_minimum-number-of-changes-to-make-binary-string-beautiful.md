@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#65 🧩 2914. Minimum Number of Changes to Make Binary String Beautiful 🧠🚀"
+title: "#65 2914. Minimum Number of Changes to Make Binary String Beautiful"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [String]
@@ -16,11 +16,11 @@ In this blog post, we’ll:
 - Discuss complexities, edge cases, and performance considerations.
 - Walk through code with detailed explanations.
 
-And we’ll sprinkle plenty of emojis throughout to keep things fun! 😄 Let’s get into it!
+And we’ll sprinkle plenty of emojis throughout to keep things fun! Let’s get into it!
 
 ---
 
-## Problem Statement 📜
+## Problem Statement
 
 You are given a binary string `s` (containing only `0`s and `1`s) with an even length. A binary string is “**beautiful**” if it can be divided into one or more substrings where:
 1. Each substring has an even length.
@@ -30,7 +30,7 @@ You are given a binary string `s` (containing only `0`s and `1`s) with an even l
 
 ---
 
-### Understanding the Requirements 🤔
+### Understanding the Requirements
 
 This problem involves working with binary strings of even lengths, and we want to transform them to meet the criteria for “beauty.” To understand how we can achieve this, let’s break down the requirements:
 
@@ -40,7 +40,7 @@ This problem involves working with binary strings of even lengths, and we want t
 
 3. **Efficiency**: Since the maximum length of `s` could be up to 100,000, we need to ensure that our solution processes the string in a way that keeps it within a linear time complexity, i.e., $$O(n)$$.
 
-Let’s go through some examples to see how this works in practice. 💡
+Let’s go through some examples to see how this works in practice.
 
 ---
 
@@ -76,7 +76,7 @@ Let’s go through some examples to see how this works in practice. 💡
 
 ---
 
-## Strategy for the Solution 🧩
+## Strategy for the Solution
 
 To solve this problem efficiently, we need a strategy that ensures each block of two characters in `s` is either `"00"` or `"11"`. Here’s the plan:
 
@@ -92,11 +92,11 @@ This solution is efficient because:
 - It leverages the **block structure** of the problem to check only pairs of characters, keeping the solution in $$O(n)$$ time complexity.
 - We don’t need any extra storage beyond a simple counter, so the **space complexity is $$O(1)$$**.
 
-Now that we understand the approach, let’s look at the Python code to implement this solution. 🐍
+Now that we understand the approach, let’s look at the Python code to implement this solution.
 
 ---
 
-## Solution Code 🔍
+## Solution Code
 
 Here's the complete Python solution using the approach outlined above.
 
@@ -122,14 +122,14 @@ def minChangesToMakeBeautiful(s: str) -> int:
 
 ---
 
-## Complexity Analysis 📊
+## Complexity Analysis
 
 - **Time Complexity**: $$O(n)$$, where $$n$$ is the length of the string. We’re iterating through each character pair only once.
 - **Space Complexity**: $$O(1)$$, since only a constant amount of space is used for the `changes` variable.
 
 ---
 
-## Example Walkthrough with Code Execution 🖥️
+## Example Walkthrough with Code Execution
 
 Let's apply our code to an example and break down each step.
 
@@ -152,7 +152,7 @@ This result matches our expectation based on the example.
 
 ---
 
-## Edge Cases 🌐
+## Edge Cases
 
 Here are some interesting edge cases to consider:
 
@@ -176,13 +176,13 @@ Here are some interesting edge cases to consider:
 
 ## Additional Considerations
 
-### Potential Variations of the Problem 🌀
+### Potential Variations of the Problem
 
 1. **Odd Lengths**: If the length of `s` were odd, it would not be possible to divide it into uniform pairs without at least one leftover character. The problem’s constraint ensures that `s` has an even length, simplifying our solution.
    
 2. **Arbitrary Group Sizes**: If the problem required larger uniform groups, like blocks of four identical characters, we would need to adjust our iteration steps and potentially calculate more changes.
 
-### Real-World Applications 🌍
+### Real-World Applications
 
 1. **Data Transmission**: Binary strings in network data often require certain structures to improve readability or consistency. For example, error-correcting codes ensure data integrity by making binary strings uniform in specific patterns.
   
@@ -190,7 +190,7 @@ Here are some interesting edge cases to consider:
 
 ---
 
-## Conclusion 🎉
+## Conclusion
 
 We covered a detailed approach to solving the “Minimum Number of Changes to Make Binary String Beautiful” problem. Here’s a recap of our steps:
 

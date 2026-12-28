@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#79 💣 1652. Defuse the Bomb 🧠🚀"   
+title: "#79 1652. Defuse the Bomb "   
 categories: [LeetCode, Programming]
 difficulty: Easy
 tags: [Array, Sliding Window]
 ---
 
-In a world filled with codes and secrets, you are the chosen one to *defuse the bomb*! 🕵️‍♂️💣 Your informer has passed you a **circular array** of numbers and a mysterious key. Can you decode it and save the day? 🌍🔥
+In a world filled with codes and secrets, you are the chosen one to *defuse the bomb*! Your informer has passed you a **circular array** of numbers and a mysterious key. Can you decode it and save the day?
 
 ---
 
-### 📜 Problem Statement
+### Problem Statement
 
 You are given a **circular array** `code` of length `n` and a key `k`. To decrypt the bomb, replace each number in the array with a specific value based on the following rules:
 
@@ -22,7 +22,7 @@ The numbers wrap around in the circular array, meaning the next element after th
 
 ---
 
-### 🌟 Examples
+### Examples
 
 #### Example 1:
 **Input**:  
@@ -62,7 +62,7 @@ Replace each number with the sum of the previous `2` numbers:
 
 ---
 
-### 🚀 Basic Solution
+### Basic Solution
 
 Let's implement a straightforward solution that directly simulates the process:
 
@@ -74,7 +74,7 @@ Let's implement a straightforward solution that directly simulates the process:
 
 ---
 
-#### 🐍 Python Code for the Basic Solution
+#### Python Code for the Basic Solution
 
 ```python
 def decrypt(code, k):
@@ -95,20 +95,20 @@ def decrypt(code, k):
 
 ---
 
-#### ⏱ Time Complexity
+#### Time Complexity
 
 - **Time Complexity**: $$O(n \cdot |k|)$$, as for each of the $$n$$ elements, we sum up to $$|k|$$ elements.  
 - **Space Complexity**: $$O(n)$$, for the result array.
 
 ---
 
-### 🔥 Optimal Solution: Sliding Window Magic! 🔥
+### Optimal Solution: Sliding Window Magic!
 
 To efficiently solve the "Defuse the Bomb" problem, we can use the **sliding window technique**, which reduces redundant computations and leverages the circular nature of the array. This method is faster and more elegant compared to directly iterating over every possible sum.
 
 ---
 
-### 🛠️ Implementation
+### Implementation
 
 Here’s the Python implementation of the sliding window solution:
 
@@ -142,7 +142,7 @@ def decrypt(code, k):
 
 ---
 
-### 💡 How It Works
+### How It Works
 
 1. **Handle Circular Array with `extended_code`**:
    - Instead of manually wrapping around the array using modular arithmetic, we extend the array by concatenating it with itself. This simplifies accessing circular elements.
@@ -160,7 +160,7 @@ def decrypt(code, k):
 
 ---
 
-### 🧮 Example Walkthrough: `code = [2, 4, 9, 3], k = -2`
+### Example Walkthrough: `code = [2, 4, 9, 3], k = -2`
 
 #### Step-by-Step:
 
@@ -199,13 +199,13 @@ def decrypt(code, k):
 
 ---
 
-### 🕒 Time Complexity
+### Time Complexity
 
 - **Window Initialization**: $$O(|k|)\) to compute the initial sum of the window.
 - **Sliding Window**: $$O(n)\), as each index is processed exactly once.
 - **Overall**: $$O(n + |k|)\).
 
-### 🧠 Space Complexity
+### Space Complexity
 
 - **Extended Array**: $$O(n)\), due to the concatenation.
 - **Result Array**: $$O(n)\).
@@ -213,7 +213,7 @@ def decrypt(code, k):
 
 ---
 
-### 🔍 Edge Cases
+### Edge Cases
 
 1. **`k = 0`**:
    - Input: `code = [1, 2, 3], k = 0`
@@ -233,8 +233,8 @@ def decrypt(code, k):
 
 ---
 
-### 🔥 Conclusion
+### Conclusion
 
 The sliding window approach significantly optimizes the problem by avoiding redundant computations and leveraging the circular array property effectively. It ensures optimal performance and handles all edge cases gracefully.
 
-Keep learning and happy coding! 🚀
+Keep learning and happy coding!

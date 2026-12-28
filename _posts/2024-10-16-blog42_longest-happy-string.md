@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#42 2938. Longest Happy String 🧠🚀"
+title: "#42 2938. Longest Happy String"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [String, Greedy, Heap (Priority Queue)]
@@ -8,7 +8,7 @@ tags: [String, Greedy, Heap (Priority Queue)]
 
 In today's problem, we need to create the **longest happy string** using three letters: `'a'`, `'b'`, and `'c'`. A happy string avoids repeating any letter more than twice in a row. The challenge lies in constructing the longest string while respecting this rule, and we'll explore both a **basic approach** and an **optimized approach**!
 
-### Problem Statement 💡
+### Problem Statement
 
 A string is called **happy** if it meets the following conditions:
 1. It only contains the letters `'a'`, `'b'`, and `'c'`.
@@ -19,7 +19,7 @@ Given three integers `a`, `b`, and `c`, return the **longest possible happy stri
 
 ---
 
-### Basic Approach 🤔
+### Basic Approach
 
 #### Key Idea:
 The **basic approach** tries to build the string in a **round-robin** fashion, where we repeatedly add the characters `'a'`, `'b'`, and `'c'` while respecting the constraints. However, this approach may not always yield the longest string, as it doesn't always prioritize the most frequent character.
@@ -28,7 +28,7 @@ The **basic approach** tries to build the string in a **round-robin** fashion, w
 1. **Round-robin Addition**: Repeatedly add the characters in a cyclic manner: `'a'`, `'b'`, `'c'`.
 2. **Check for Consecutive Triples**: After each addition, check if three consecutive characters of the same type are added. If so, skip that character for the next iteration.
 
-#### Python Code 🐍
+#### Python Code
 
 ```python
 def longestHappyString_basic(a: int, b: int, c: int) -> str:
@@ -53,12 +53,12 @@ def longestHappyString_basic(a: int, b: int, c: int) -> str:
     return ''.join(result)
 ```
 
-### Time Complexity ⏱️
+### Time Complexity
 
 - **Time Complexity**: $$O(n)$$, where $$n = a + b + c$$ is the total number of characters.
 - **Space Complexity**: $$O(n)$$, for storing the result string.
 
-#### Example Walkthrough 🛣️
+#### Example Walkthrough
 
 Let’s walk through an example using the basic approach:
 
@@ -73,7 +73,7 @@ This will yield a valid string like `"cbacbac"` but **might not be the longest p
 
 ---
 
-### Optimized Greedy Approach 🚀
+### Optimized Greedy Approach
 
 #### Key Idea:
 The **optimized approach** uses a greedy algorithm to always select the character with the highest remaining count, but it checks for the condition where adding the same character might form three consecutive letters. If that happens, it switches to the next most frequent character.
@@ -83,7 +83,7 @@ The **optimized approach** uses a greedy algorithm to always select the characte
 2. **Switch Characters**: If the most frequent character would violate the "no triplet" rule, switch to the next available character.
 3. **Continue Until Exhaustion**: Repeat this process until no valid characters can be added.
 
-#### Python Code 🐍
+#### Python Code
 
 ```python
 import heapq
@@ -127,13 +127,13 @@ def longestHappyString(a: int, b: int, c: int) -> str:
     return ''.join(result)
 ```
 
-### Time Complexity ⏱️
+### Time Complexity
 - **Time Complexity**: $$O(n \log 3)$$, which simplifies to $$O(n)$$, where $$n = a + b + c$$ is the total number of characters. We only work with three possible characters at any given time, so heap operations are constant-time with respect to character count.
 - **Space Complexity**: $$O(n)$$ for the result string and the heap.
 
 ---
 
-### Walkthrough 🛣️
+### Walkthrough
 
 Let's walk through the optimized approach step by step:
 
@@ -156,7 +156,7 @@ Let's walk through the optimized approach step by step:
 
 ---
 
-### Conclusion 🏁
+### Conclusion
 
 While the basic approach is straightforward, it relies on re-checking the characters in a round-robin manner, and even though it's simple, it could lead to slightly more iterations when characters need to be skipped frequently. The optimized approach is more systematic, ensuring the longest string by always selecting the most frequent character, which can result in fewer total iterations and no unnecessary sorting.
 

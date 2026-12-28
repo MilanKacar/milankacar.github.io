@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#64 🔍 3163. String Compression III 🧠🚀"
+title: "#64 3163. String Compression III"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [String]
@@ -8,11 +8,11 @@ tags: [String]
 
 When working with large strings, especially those filled with repeating characters, **compression** can save valuable space. In **LeetCode problem #3163: String Compression III**, we’re asked to create a compressed version of a string while following a specific rule: we can capture **only up to 9 consecutive characters of the same type** at a time. This twist challenges us to think carefully about how to **segment the string** efficiently without missing any repetitions.
 
-Whether you're just starting with string manipulation or looking to brush up on your algorithmic skills, this problem is a great one to dissect. Let’s jump into it and solve it step-by-step! 🚀
+Whether you're just starting with string manipulation or looking to brush up on your algorithmic skills, this problem is a great one to dissect. Let’s jump into it and solve it step-by-step!
 
 ---
 
-## Problem Statement 📝
+## Problem Statement
 
 Given a string `word`, we need to compress it using the following algorithm:
 
@@ -23,7 +23,7 @@ Given a string `word`, we need to compress it using the following algorithm:
    - Append the **length of this prefix** followed by `c` to `comp`.
 3. Once we’ve processed the entire string, `comp` holds the compressed version of `word`.
 
-### Examples 📖
+### Examples
 
 **Example 1**:
 - **Input**: `word = "abcde"`
@@ -46,7 +46,7 @@ Given a string `word`, we need to compress it using the following algorithm:
 
 ---
 
-## Initial Thoughts 🤔
+## Initial Thoughts
 
 The problem is all about **grouping characters** into clusters of **up to 9 occurrences**. This limit on the number of characters in each group forces us to consider only the **first 9 repetitions** of each character at a time. Here’s the plan:
 
@@ -55,7 +55,7 @@ The problem is all about **grouping characters** into clusters of **up to 9 occu
 
 ---
 
-## Edge Cases 🧩
+## Edge Cases
 
 Considering edge cases helps us ensure our solution is robust:
 1. **Single Character String**: `word = "a"`. Since only one character exists, the output should be `"1a"`.
@@ -66,20 +66,20 @@ Considering edge cases helps us ensure our solution is robust:
 
 ---
 
-## Approach 1: Basic Solution 🛠️
+## Approach 1: Basic Solution
 
-### Strategy 📋
+### Strategy
 In this approach, we’ll keep a pointer to mark the start of each new group. For each character in the string:
 - **Count consecutive occurrences** of the character until either the character changes or we reach the max of 9.
 - **Append the count and character to the result** and move to the next character group.
 
 Using this approach, we can process each group in constant time.
 
-### Complexity Analysis 🕰️
+### Complexity Analysis
 - **Time Complexity**: **O(n)** - We pass through each character in `word` once.
 - **Space Complexity**: **O(n)** - Storing the compressed string in `comp`.
 
-### Basic Solution Code in Python 🐍
+### Basic Solution Code in Python
 
 ```python
 def compress_string(word: str) -> str:
@@ -99,11 +99,11 @@ def compress_string(word: str) -> str:
 
 ---
 
-## Optimized Solution 🏅
+## Optimized Solution
 
 To make our approach even more efficient, we’ll use a **list to build `comp`** rather than concatenating strings. This is because concatenating strings repeatedly is inefficient in Python due to creating new strings each time. 
 
-### Optimized Solution Code in Python 🐍
+### Optimized Solution Code in Python
 
 ```python
 def compress_string(word: str) -> str:
@@ -127,7 +127,7 @@ This approach shares the same complexity as the first:
 
 ---
 
-## Example Walkthrough 🔍
+## Example Walkthrough
 
 Let’s look at a more detailed example to see the solution in action.
 
@@ -150,7 +150,7 @@ Here’s how it breaks down:
 
 ---
 
-## Edge Case Walkthrough 🔎
+## Edge Case Walkthrough
 
 Let’s walk through a few tricky cases to ensure our solution is handling edge cases correctly.
 
@@ -168,7 +168,7 @@ Let’s walk through a few tricky cases to ensure our solution is handling edge 
 
 ---
 
-## Conclusion 🎉
+## Conclusion
 
 We’ve solved **String Compression III** by taking advantage of character repetition patterns and efficiently building compressed groups. Here’s what we learned:
 
@@ -176,9 +176,9 @@ We’ve solved **String Compression III** by taking advantage of character repet
 2. **Building with lists is efficient**: By using a list to construct our final string, we reduced unnecessary operations, keeping our solution optimal.
 3. **Edge cases are essential**: Single characters, unique characters, and large repetitions helped verify the robustness of our solution.
 
-### Takeaways 📚
+### Takeaways
 - Leveraging the problem’s constraints allows us to find optimal solutions.
 - Efficient string operations can make a big difference in performance, especially for large inputs.
 - Carefully handling edge cases leads to a more reliable solution.
 
-With this knowledge, you’re now ready to tackle similar problems involving character manipulation and compression. Happy coding! 😄
+With this knowledge, you’re now ready to tackle similar problems involving character manipulation and compression. Happy coding!

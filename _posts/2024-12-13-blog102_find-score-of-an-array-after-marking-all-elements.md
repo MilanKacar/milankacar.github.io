@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#102 2593. Find Score of an Array After Marking All Elements 🚀🧠"
+title: "#102 2593. Find Score of an Array After Marking All Elements"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Heap (Priority Queue), Sorting, Array, Simulation, Greedy, Two Pointers, Queue, Divide and Conquer, Dynamic Programming]
@@ -11,7 +11,7 @@ Welcome back to another **LeetCode adventure**! Today, we're solving a fascinati
 
 ---
 
-### Problem Statement 📈
+### Problem Statement
 
 You are given an array `nums` consisting of positive integers. Starting with `score = 0`, apply the following algorithm:
 
@@ -22,7 +22,7 @@ You are given an array `nums` consisting of positive integers. Starting with `sc
 
 Return the total `score` after applying this algorithm.
 
-#### Example 1 📊
+#### Example 1
 
 **Input:** `nums = [2,1,3,4,5,2]`  
 **Output:** `7`  
@@ -32,7 +32,7 @@ Return the total `score` after applying this algorithm.
 - Finally, mark `4`, the last unmarked element.  
 **Score:** `1 + 2 + 4 = 7`.
 
-#### Example 2 📈
+#### Example 2
 
 **Input:** `nums = [2,3,5,1,3,2]`  
 **Output:** `5`  
@@ -42,14 +42,14 @@ Return the total `score` after applying this algorithm.
 - Finally, mark the remaining `2`.  
 **Score:** `1 + 2 + 2 = 5`.
 
-#### Constraints 🔒
+#### Constraints
 
 - `1 ≤ nums.length ≤ 10^5`  
 - `1 ≤ nums[i] ≤ 10^6`
 
 ---
 
-### Solution Breakdown 🛠️
+### Solution Breakdown
 
 #### **1. Why Use a Priority Queue?**  
 At each step, the smallest unmarked element must be processed. A **priority queue** (min-heap) is perfect for this task because:  
@@ -148,7 +148,7 @@ If you’re exploring variations:
 
 ---
 
-#### Key Observations 🧠
+#### Key Observations
 
 1. We need to pick the **smallest unmarked element** at each step.
 2. When an element is marked, its **neighbors** are also marked.
@@ -156,11 +156,11 @@ If you’re exploring variations:
 
 ---
 
-### Optimized Solution 🎮
+### Optimized Solution
 
 We’ll use a **priority queue** to ensure that we always process the smallest unmarked element efficiently.
 
-#### Algorithm Steps 🏃
+#### Algorithm Steps
 
 1. **Initialization**: Create a `priority_queue` (min-heap) containing pairs of `(value, index)` for all elements in `nums`.
 2. **Visited Tracker**: Use a `visited` array to track whether elements and their neighbors are marked.
@@ -171,7 +171,7 @@ We’ll use a **priority queue** to ensure that we always process the smallest u
    - Skip already marked elements in subsequent iterations.
 4. **Result**: Return the total score.
 
-#### Python Code 🐉
+#### Python Code
 ```python
 from heapq import heapify, heappop
 
@@ -199,7 +199,7 @@ class Solution:
 
 ---
 
-### Example Walkthrough 🔢
+### Example Walkthrough
 
 Let’s walk through an example in detail:
 
@@ -228,7 +228,7 @@ Let’s walk through an example in detail:
 
 ---
 
-### Time Complexity Analysis ⌚
+### Time Complexity Analysis
 
 #### Optimized Solution
 
@@ -246,7 +246,7 @@ Let’s walk through an example in detail:
 
 ---
 
-### Edge Cases 🚫
+### Edge Cases
 
 1. **Single Element**: If `nums = [5]`, the score is `5`.
 2. **All Elements Equal**: If `nums = [2, 2, 2, 2]`, process from left to right.
@@ -255,11 +255,11 @@ Let’s walk through an example in detail:
 
 ---
 
-### Conclusion 🎉
+### Conclusion
 
 This problem is a great mix of logical reasoning and efficient data structures. By using a **priority queue**, we ensure that we always process the smallest unmarked element efficiently. The marking logic ensures that the constraints are respected.
 
 Whether you're preparing for interviews or sharpening your algorithmic skills, this problem offers valuable lessons in **heap operations**, **simulation**, and **adjacency handling**.
 
-Keep solving, and see you in the next challenge! 💪
+Keep solving, and see you in the next challenge!
 

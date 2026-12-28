@@ -1,17 +1,17 @@
 ---
 layout: post  
-title: "#61 1957. Delete Characters to Make Fancy String 🧠🚀"
+title: "#61 1957. Delete Characters to Make Fancy String"
 categories: [LeetCode, Programming]
 difficulty: Easy
 tags: [String]
 ---
 
 
-Imagine a long string with repeating characters that looks a bit cluttered. For instance, "aaabaaaa" has groups of consecutive characters that make it challenging to read. Our mission is to refine this string to make it look fancy! In a fancy string, no three consecutive characters should be the same. 🪄 By removing the minimum number of characters, we'll transform the input string to meet this condition. Let’s dive into the details of how to approach this problem and implement an efficient solution.
+Imagine a long string with repeating characters that looks a bit cluttered. For instance, "aaabaaaa" has groups of consecutive characters that make it challenging to read. Our mission is to refine this string to make it look fancy! In a fancy string, no three consecutive characters should be the same. By removing the minimum number of characters, we'll transform the input string to meet this condition. Let’s dive into the details of how to approach this problem and implement an efficient solution.
 
 ---
 
-### 📜 Problem Statement
+### Problem Statement
 A **fancy string** is a string where no three consecutive characters are equal.
 
 Given a string `s`, delete the minimum possible number of characters from `s` to make it fancy.
@@ -24,7 +24,7 @@ Return the final string after deletion. The answer will always be unique.
 
 ---
 
-### 🔍 Examples
+### Examples
 
 #### Example 1:
 - **Input:** `s = "leeetcode"`
@@ -45,7 +45,7 @@ Return the final string after deletion. The answer will always be unique.
 
 ---
 
-### 🚩 Edge Cases
+### Edge Cases
 1. **Short Strings**: For strings with fewer than three characters, the output is the same as the input since no three consecutive characters exist.
 2. **All Identical Characters**: If the string consists of a single repeated character, like `"aaaaaa"`, we should reduce it to two occurrences of that character, `"aa"`.
 3. **No Repeating Characters**: For a string without any consecutive repeating characters, like `"abc"`, the string remains unchanged.
@@ -53,12 +53,12 @@ Return the final string after deletion. The answer will always be unique.
 
 ---
 
-### 🧩 Solution Approach
+### Solution Approach
 
 #### Strategy
 To efficiently solve this problem, we can employ a **greedy approach**. We’ll construct the output string by iterating through the input string and only adding characters that do not result in three consecutive duplicates.
 
-### 💡 Optimized Solution
+### Optimized Solution
 1. **Initialize an Empty Result List**: We'll use a list (`result`) to store our final answer character by character.
 2. **Iterate Through the Input String**: For each character in `s`, check if appending it to `result` would form three consecutive duplicates.
 3. **Add Character Conditionally**:
@@ -71,7 +71,7 @@ This solution has a **time complexity of \(O(n)\)** since we only iterate throug
 
 ---
 
-### 🧑‍💻 Python Code Implementation
+### Python Code Implementation
 
 ```python
 def make_fancy_string(s: str) -> str:
@@ -94,7 +94,7 @@ def make_fancy_string(s: str) -> str:
 
 ---
 
-### 🔍 Example Walkthrough
+### Example Walkthrough
 
 Let's go through the code with a detailed example to see how it operates in practice:
 
@@ -119,7 +119,7 @@ This step-by-step addition ensures that we avoid any three consecutive character
 
 ---
 
-### 🧐 Edge Case Walkthroughs
+### Edge Case Walkthroughs
 
 1. **Case: Short String**  
    - **Input**: `"a"`
@@ -138,6 +138,6 @@ This step-by-step addition ensures that we avoid any three consecutive character
 
 ---
 
-### 📝 Conclusion
+### Conclusion
 
 By iterating through the string and conditionally adding characters to our result, we efficiently avoid creating three consecutive identical characters. This method ensures a unique solution with minimal deletions. This problem is an excellent example of using a **greedy algorithm** to achieve optimal results with minimal complexity.

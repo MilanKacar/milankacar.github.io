@@ -1,14 +1,14 @@
 ---
 layout: post  
-title: "#13 641. Design Circular Deque 🚀" 
+title: "#13 641. Design Circular Deque " 
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Linked List, Design, Queue]
 ---
 
-Hey there! 🎉 Today, we're diving into an exciting problem: designing a Circular Deque (double-ended queue) from scratch! The challenge requires implementing the deque and its fundamental operations like insertion, deletion, and fetching elements from the front or rear in a circular manner.
+Hey there! Today, we're diving into an exciting problem: designing a Circular Deque (double-ended queue) from scratch! The challenge requires implementing the deque and its fundamental operations like insertion, deletion, and fetching elements from the front or rear in a circular manner.
 
-### Problem Statement 📜
+### Problem Statement
 
 We need to create a **MyCircularDeque** class that supports the following:
 
@@ -21,7 +21,7 @@ We need to create a **MyCircularDeque** class that supports the following:
 - **isEmpty()**: Check if the deque is empty.
 - **isFull()**: Check if the deque is full.
 
-### Example 🤓
+### Example
 
 Here's an example of how the deque works:
 
@@ -34,11 +34,11 @@ Output
 [null, true, true, true, false, 2, true, true, true, 4]
 ```
 
-### Solution 💡
+### Solution
 
 We can solve this problem using an array to simulate the circular behavior of the deque. Let’s walk through the steps:
 
-### 🛠️ Basic Python Solution
+### Basic Python Solution
 
 We use a fixed-size list to implement the circular deque. The list has a front pointer and a rear pointer. When the pointers reach the end of the list, they wrap around to the beginning, hence the "circular" behavior.
 
@@ -101,22 +101,22 @@ class MyCircularDeque:
         return self.size == self.k
 ```
 
-### Explanation 🧑‍🏫
+### Explanation
 
 - **insertFront** and **insertLast** wrap around using modulo arithmetic to ensure circular behavior.
 - **deleteFront** and **deleteLast** also handle the index updates in a circular manner.
 - **getFront** and **getRear** return the respective elements.
 - **isFull** and **isEmpty** are straightforward size checks.
 
-### Time Complexity ⏳
+### Time Complexity
 
 The time complexity for each operation (insertion, deletion, fetching) is **O(1)** because we're using fixed-size array indexing and modulo operations, which are constant time.
 
-### Conclusion 🎯
+### Conclusion
 
 The basic solution to the Circular Deque problem is quite efficient, with all operations running in constant time **O(1)**. This makes it an optimal solution for scenarios where we need fast insertion, deletion, and access to both ends of the deque.
 
-### Key Takeaways 📝
+### Key Takeaways
 
 - Use modulo arithmetic to handle the circular behavior of the deque.
 - All operations in the Circular Deque have constant time complexity **O(1)**.

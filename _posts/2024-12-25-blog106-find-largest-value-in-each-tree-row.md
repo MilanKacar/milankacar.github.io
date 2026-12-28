@@ -1,22 +1,22 @@
 ---
 layout: post  
-title: "#106 🎄 515. Find Largest Value in Each Tree Row 🚀🧠"
+title: "#106 515. Find Largest Value in Each Tree Row"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Tree, Depth-First Search, Breadth-First Search, Binary Tree]
 ---
 
-Binary trees are fascinating data structures, and problems like this one help us understand their traversal techniques while solving practical challenges. Let’s dive into this exciting problem and explore how to find the largest value in each row of a binary tree! 🚀
+Binary trees are fascinating data structures, and problems like this one help us understand their traversal techniques while solving practical challenges. Let’s dive into this exciting problem and explore how to find the largest value in each row of a binary tree!
 
 ---
 
-### 📝 Problem Statement
+### Problem Statement
 
 Given the root of a binary tree, return an array containing the largest value in each row of the tree (0-indexed).
 
 ---
 
-### 💡 Examples
+### Examples
 
 #### Example 1:
 
@@ -70,11 +70,11 @@ If the tree is empty, there are no rows, so the result is an empty list.
 
 ---
 
-### 🌟 Intuition Behind the Solution
+### Intuition Behind the Solution
 
 The goal is to find the largest value in each row (level) of a binary tree. Understanding the structure of a binary tree and how to traverse it effectively is key to solving this problem.
 
-#### 💡 Key Insights:
+#### Key Insights:
 1. **Tree Levels:**  
    A binary tree consists of levels or rows, where each level contains nodes connected to their parent nodes in the previous level. To find the largest value in each row, we must process nodes level by level.
 
@@ -91,7 +91,7 @@ The goal is to find the largest value in each row (level) of a binary tree. Unde
 
 ---
 
-### 🌟 Edge Cases to Consider
+### Edge Cases to Consider
 
 1. **Empty Tree:**  
    Ensure the code handles an input where `root = None`.
@@ -107,7 +107,7 @@ The goal is to find the largest value in each row (level) of a binary tree. Unde
 
 ---
 
-### 🔍 Step-by-Step Intuition with BFS
+### Step-by-Step Intuition with BFS
 
 Let’s break the process into clear steps:
 
@@ -131,7 +131,7 @@ Let’s break the process into clear steps:
 
 ---
 
-### 🛠️ BFS Solution with Full Explanation
+### BFS Solution with Full Explanation
 
 Here’s the BFS implementation with detailed comments for better understanding:
 
@@ -184,7 +184,7 @@ class Solution:
 
 ---
 
-### 🔑 Why BFS Works Well for This Problem
+### Why BFS Works Well for This Problem
 
 - **Row-by-Row Processing:**  
   BFS ensures that we process all nodes at a given depth (or row) before moving to the next depth. This aligns perfectly with the problem's requirement to find the largest value at each row.
@@ -194,7 +194,7 @@ class Solution:
 
 ---
 
-### 🌀 Alternate Approach: DFS
+### Alternate Approach: DFS
 
 While BFS is straightforward, a **Depth-First Search (DFS)** can also solve this problem. DFS involves recursively traversing the tree and keeping track of the depth (or row) of each node. At each depth, we update the maximum value seen so far.
 
@@ -231,7 +231,7 @@ class Solution:
 
 ---
 
-### 🌟 Visual Walkthrough of BFS with Large Values
+### Visual Walkthrough of BFS with Large Values
 
 Let’s visualize BFS traversal with a tree:
 
@@ -261,7 +261,7 @@ Let’s visualize BFS traversal with a tree:
 
 ---
 
-### 🌟 DFS Approach
+### DFS Approach
 
 #### Steps:
 1. **Recursive Function:**
@@ -281,7 +281,7 @@ Let’s visualize BFS traversal with a tree:
 
 ---
 
-### 🛠️ Python Code for DFS
+### Python Code for DFS
 
 ```python
 # Definition for a binary tree node.
@@ -320,7 +320,7 @@ class Solution:
 
 ---
 
-### 🌟 Intuition for DFS Solution
+### Intuition for DFS Solution
 
 1. **Recursion Depth Equals Tree Level:**  
    The depth of the recursion corresponds to the level of the binary tree. By using the depth as the index, we map each node to its appropriate level in the result list.
@@ -336,7 +336,7 @@ class Solution:
 
 ---
 
-### 🌟 Example Walkthrough
+### Example Walkthrough
 
 Consider the binary tree:
 
@@ -379,7 +379,7 @@ Consider the binary tree:
 
 ---
 
-### ⏳ Time Complexity
+### Time Complexity
 
 - **Traversal:**  
   Each node is visited once, making the time complexity $$O(N)$$, where $$N$$ is the number of nodes in the tree.
@@ -392,7 +392,7 @@ Consider the binary tree:
 
 ---
 
-### 🧠 Comparing BFS and DFS
+### Comparing BFS and DFS
 
 | Feature                 | BFS                                   | DFS                                   |
 |-------------------------|---------------------------------------|---------------------------------------|
@@ -407,7 +407,7 @@ Consider the binary tree:
 
 
 
-### 🌟 When to Choose DFS Over BFS
+### When to Choose DFS Over BFS
 
 - **Memory Constraints:**  
   DFS may use less memory than BFS for wide trees because BFS requires storing all nodes at a level in the queue.
@@ -420,8 +420,8 @@ Consider the binary tree:
 
 ---
 
-### 🚀 Conclusion
+### Conclusion
 
 This problem is a fantastic example of applying BFS or DFS techniques to solve real-world challenges with binary trees. Both approaches work efficiently, but BFS is generally more intuitive for level-based operations.  
 
-Through examples, edge cases, and visual walkthroughs, we’ve covered everything you need to tackle this problem confidently! 😊
+Through examples, edge cases, and visual walkthroughs, we’ve covered everything you need to tackle this problem confidently!

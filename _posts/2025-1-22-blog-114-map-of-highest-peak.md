@@ -1,17 +1,17 @@
 ---
 layout: post  
-title: "#114 🗺️ 1765. Map of Highest Peak 🚀🧠"
+title: "#114 1765. Map of Highest Peak"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Breadth-First Search, Matrix]
 ---
 
 
-Assigning heights to a matrix may sound straightforward, but this problem adds a fun twist with rules that require thought and logic! 🤔 Let's explore this engaging problem with examples, solutions, and walkthroughs! 💡
+Assigning heights to a matrix may sound straightforward, but this problem adds a fun twist with rules that require thought and logic! Let's explore this engaging problem with examples, solutions, and walkthroughs!
 
 ---
 
-## Problem Statement 📜
+## Problem Statement
 
 We are given an integer matrix `isWater` of size `m x n` that represents a map where:
 
@@ -30,7 +30,7 @@ Return a matrix `height` where `height[i][j]` represents the height of cell `(i,
 
 ---
 
-## Examples 🖼️
+## Examples
 
 ### Example 1
 
@@ -73,7 +73,7 @@ isWater = [[0,0,1],
 
 ---
 
-## Constraints ⚙️
+## Constraints
 
 - $$1 \leq m, n \leq 1000$$
 - $$isWater[i][j] \in \{0, 1\}$$
@@ -81,13 +81,13 @@ isWater = [[0,0,1],
 
 ---
 
-## Approach 💡
+## Approach
 
 The heart of solving this problem lies in leveraging **Breadth-First Search (BFS)** effectively. To understand this better, let’s break down the problem into smaller components and explore the approach in detail.
 
 ---
 
-### **Key Observations** 🔍
+### **Key Observations**
 
 1. **Water Cells as the Starting Point**:  
    Since water cells have a height of `0`, they serve as the "roots" of our BFS. From these points, we propagate outward, incrementing the height as we move further away.
@@ -100,7 +100,7 @@ The heart of solving this problem lies in leveraging **Breadth-First Search (BFS
 
 ---
 
-### **How BFS Works in This Context** 🛠️
+### **How BFS Works in This Context**
 
 The BFS here operates as a **multi-source BFS**:
 - **Multi-Source**: All water cells (`isWater[i][j] == 1`) are treated as starting points.
@@ -108,7 +108,7 @@ The BFS here operates as a **multi-source BFS**:
 
 ---
 
-### **Step-by-Step Approach** 🧭
+### **Step-by-Step Approach**
 
 #### **1. Initialization**
 - Create a `height` matrix of the same size as `isWater` and initialize all cells to `-1`, indicating they are unvisited.
@@ -129,7 +129,7 @@ The BFS here operates as a **multi-source BFS**:
 
 ---
 
-### **Why BFS?** 🤔
+### **Why BFS?**
 
 Using BFS ensures the following:
 1. **Minimal Heights**: BFS explores all neighbors of a cell before moving further outward, ensuring that each cell receives the smallest valid height.
@@ -138,7 +138,7 @@ Using BFS ensures the following:
 
 ---
 
-### **Analysis of the Approach** 📊
+### **Analysis of the Approach**
 
 #### **Time Complexity**
 - **Initialization**: $$O(m \cdot n)$$ to create the `height` matrix and enqueue all water cells.
@@ -152,7 +152,7 @@ Using BFS ensures the following:
 
 ---
 
-### **Why Not Use DFS?** 🤔
+### **Why Not Use DFS?**
 
 DFS could theoretically be used for this problem, but it’s less suitable because:
 1. DFS would require backtracking to ensure all valid neighbors are explored with the correct heights.
@@ -161,7 +161,7 @@ DFS could theoretically be used for this problem, but it’s less suitable becau
 
 ---
 
-### **Edge Case Considerations** 🧩
+### **Edge Case Considerations**
 
 1. **All Water Cells**:
    - If every cell is a water cell, the output will simply be a matrix of zeros. No BFS propagation is needed.
@@ -174,19 +174,19 @@ DFS could theoretically be used for this problem, but it’s less suitable becau
 
 ---
 
-### **Real-World Analogy** 🌏
+### **Real-World Analogy**
 
 Imagine you’re standing on an island (water cell) in a flat landscape. You start building steps upward as you move away from the water, ensuring each step is only one unit higher than the previous one. The BFS ensures every island grows its steps outward uniformly until the entire landscape is covered. This process is similar to how heights are propagated in this problem.
 
 ---
 
-### **Conclusion on the Approach** 🏁
+### **Conclusion on the Approach**
 
-The BFS-based approach for **Map of Highest Peak** is not just efficient but also intuitive. By treating water cells as starting points and spreading outward, we naturally satisfy all constraints while maximizing the height differences in the matrix. It's an elegant solution to a seemingly complex problem! 🌟
+The BFS-based approach for **Map of Highest Peak** is not just efficient but also intuitive. By treating water cells as starting points and spreading outward, we naturally satisfy all constraints while maximizing the height differences in the matrix. It's an elegant solution to a seemingly complex problem!
 
 ---
 
-### Code Implementation 💻
+### Code Implementation
 
 Here’s the Python implementation:
 
@@ -222,7 +222,7 @@ class Solution:
 
 ---
 
-### Time Complexity ⏱️
+### Time Complexity
 
 - **Initialization**: $$O(m \cdot n)$$ for creating the matrix and adding water cells to the queue.
 - **BFS Traversal**: Each cell is visited once, so $$O(m \cdot n)$$.
@@ -230,7 +230,7 @@ class Solution:
 
 ---
 
-### Space Complexity 📦
+### Space Complexity
 
 - Queue stores up to $$m \cdot n$$ elements: $$O(m \cdot n)$$.
 - Height matrix: $$O(m \cdot n)$$.
@@ -238,7 +238,7 @@ class Solution:
 
 ---
 
-## Example Walkthrough 🧭
+## Example Walkthrough
 
 Let’s walk through **Example 2** step-by-step for clarity:
 
@@ -277,7 +277,7 @@ isWater = [[0,0,1],
 
 ---
 
-## Edge Cases 🧩
+## Edge Cases
 
 1. **All Water**:
    ```python
@@ -301,8 +301,8 @@ isWater = [[0,0,1],
 
 ---
 
-## Conclusion 🏁
+## Conclusion
 
-This problem teaches us to think in terms of **level-by-level traversal** using BFS. It’s an excellent example of applying graph algorithms to solve real-world-like matrix problems. 🌟
+This problem teaches us to think in terms of **level-by-level traversal** using BFS. It’s an excellent example of applying graph algorithms to solve real-world-like matrix problems.
 
-We hope this guide helped you understand how to tackle this fun problem! 🚀
+We hope this guide helped you understand how to tackle this fun problem!

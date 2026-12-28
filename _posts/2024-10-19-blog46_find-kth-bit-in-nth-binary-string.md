@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#46 1545. Find Kth Bit in Nth Binary String 🧠🚀"
+title: "#46 1545. Find Kth Bit in Nth Binary String"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [String, Recursion, Simulation]
@@ -10,7 +10,7 @@ In this problem, we explore a fascinating sequence of binary strings where each 
 
 This problem teaches us how recursion and string manipulation can be cleverly combined to solve problems that seem difficult at first glance but can be broken down into manageable parts!
 
-### 📜 Problem Statement
+### Problem Statement
 We are given two positive integers `n` and `k`. The binary string `S_n` is defined recursively as follows:
 
 - `S1 = "0"`
@@ -39,7 +39,7 @@ Output: "1"
 Explanation: S4 = "011100110110001". The 11th bit is "1".
 ```
 
-### 🚶 Step-by-Step Explanation
+### Step-by-Step Explanation
 
 To better understand the problem, let’s break down how each string in the sequence is built. 
 
@@ -72,7 +72,7 @@ The length of `S_n` follows the formula: `Length(S_n) = 2^n - 1`. For example:
 - `S4` has length 15,
 and so on.
 
-### 🛠️ Basic Solution
+### Basic Solution
 
 A naive solution to this problem would involve generating the entire string `S_n` and then returning the `k`th bit directly. This solution is simple to implement but highly inefficient due to the exponential growth in the size of the strings.
 
@@ -97,13 +97,13 @@ class Solution:
         return sn[k - 1]
 ```
 
-### ⏳ Time Complexity of Basic Solution
+### Time Complexity of Basic Solution
 
 The time complexity of this basic approach is **O(2^n)**, which comes from the fact that generating `S_n` requires building an exponentially larger string at each step. This becomes impractical as `n` increases, especially for large values close to the problem’s constraints (`n = 20`).
 
 Thus, this basic solution is inefficient for larger inputs and would result in **time limit exceeded (TLE)** errors in competitive programming environments.
 
-### ⚡ Optimized Solution
+### Optimized Solution
 
 The key insight here is that we don’t need to generate the entire string! By leveraging the recursive structure of the string, we can break the problem into smaller subproblems and solve it more efficiently.
 
@@ -135,13 +135,13 @@ class Solution:
             return '0' if self.findKthBit(n - 1, length - k + 1) == '1' else '1'
 ```
 
-### ⏳ Time Complexity of Optimized Solution
+### Time Complexity of Optimized Solution
 
 In this optimized solution, we are reducing the problem size by half at each recursive step. The time complexity is now **O(n)** because we only make one recursive call at each level of `n`, and the problem size reduces at each step.
 
 This allows the solution to handle the upper limit of `n = 20` efficiently.
 
-### 🧮 Example Walkthrough
+### Example Walkthrough
 
 Let’s walk through **Example 2** step by step (`n = 4`, `k = 11`):
 
@@ -161,7 +161,7 @@ We need to find the 11th bit in `S4`, which is `011100110110001`.
 
 Thus, the 11th bit of `S4` is `"1"`.
 
-### 🏁 Conclusion
+### Conclusion
 
 This problem showcases how a seemingly complex string manipulation task can be simplified using recursion and careful analysis of the problem structure. By leveraging symmetry, we reduced the problem from an exponential complexity to a manageable linear time complexity.
 

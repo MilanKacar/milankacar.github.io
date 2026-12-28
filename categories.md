@@ -5,9 +5,9 @@ title: Categories
 ---
 <div id="archives">
   <div class="tabs">
-    <button class="tab-button active" onclick="switchTab('category')">Categories 🗂️</button>
-    <button class="tab-button" onclick="switchTab('difficulty')">Difficulty 💪</button>
-    <button class="tab-button" onclick="switchTab('tag')">Topics 💡</button>
+    <button class="tab-button active" onclick="switchTab('category')">Categories</button>
+    <button class="tab-button" onclick="switchTab('difficulty')">Difficulty</button>
+    <button class="tab-button" onclick="switchTab('tag')">Topics</button>
   </div>
 
   <!-- Categories Tab -->
@@ -18,7 +18,7 @@ title: Categories
         <div id="{{ category_name | slugify }}"></div>
         <h3 class="category-head">
           <a href="#category/{{ category_name | slugify }}">{{ category_name }}</a>
-        </h3>
+</h3>
 
         {% assign posts_in_category = site.categories[category_name] %}
         {% for post in posts_in_category %}
@@ -38,7 +38,7 @@ title: Categories
         <div class="difficulty-group" id="difficulty-{{ difficulty | slugify }}">
           <h4 class="difficulty-head">
             <a href="#difficulty/difficulty-{{ difficulty | slugify }}">{{ difficulty | capitalize }}</a>
-          </h4>
+</h4>
           {% assign posts_with_difficulty = site.posts | where: 'difficulty', difficulty %}
           {% for post in posts_with_difficulty %}
             <article class="archive-item">
@@ -58,7 +58,7 @@ title: Categories
         <div class="tag-group" id="tag-{{ tag | slugify }}">
           <h5 class="tag-head">
             <a href="#tag/tag-{{ tag | slugify }}">{{ tag }}</a>
-          </h5>
+</h5>
           {% for post in site.posts %}
             {% if post.tags contains tag %}
               <article class="archive-item">

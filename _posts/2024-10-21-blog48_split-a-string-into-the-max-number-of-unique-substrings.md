@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#48 1593. Split a String Into the Max Number of Unique Substrings 🧠🚀"
+title: "#48 1593. Split a String Into the Max Number of Unique Substrings"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [HashTable, String, Backtracking]
@@ -11,13 +11,13 @@ In this problem, we are tasked with maximizing the number of **unique substrings
 
 ---
 
-### 📄 **Problem Statement**
+### **Problem Statement**
 
 Given a string `s`, return the maximum number of unique substrings that the string can be split into. The substrings must be **non-empty** and their concatenation must form the original string. A substring is any contiguous sequence of characters within the string, but they must all be **unique** in the final split.
 
 ---
 
-### 🧪 **Example 1**
+### **Example 1**
 
 - **Input:** `s = "ababccc"`
 - **Output:** `5`
@@ -25,7 +25,7 @@ Given a string `s`, return the maximum number of unique substrings that the stri
 
 ---
 
-### 🧪 **Example 2**
+### **Example 2**
 
 - **Input:** `s = "aba"`
 - **Output:** `2`
@@ -33,7 +33,7 @@ Given a string `s`, return the maximum number of unique substrings that the stri
 
 ---
 
-### 🧪 **Example 3**
+### **Example 3**
 
 - **Input:** `s = "aa"`
 - **Output:** `1`
@@ -41,13 +41,13 @@ Given a string `s`, return the maximum number of unique substrings that the stri
 
 ---
 
-### 📝 **Constraints**:
+### **Constraints**:
 - `1 <= s.length <= 16`
 - The string `s` contains only lowercase English letters.
 
 ---
 
-### 🔍 **Breaking Down the Problem**
+### **Breaking Down the Problem**
 The problem revolves around ensuring that every substring in our final result is unique. Given that the length of the string can be at most 16, brute-force approaches are acceptable here. A **backtracking** solution works well because we can explore all potential ways to split the string and keep track of unique substrings.
 
 ### **Key Observations**:
@@ -58,7 +58,7 @@ The problem revolves around ensuring that every substring in our final result is
 
 ---
 
-### 🛠️ **Backtracking Solution**
+### **Backtracking Solution**
 
 Backtracking is a natural fit for this type of problem because we need to try out different options and discard those that don’t meet the criteria. Let’s break down the steps:
 
@@ -69,7 +69,7 @@ Backtracking is a natural fit for this type of problem because we need to try ou
 
 ---
 
-### ⏳ **Time Complexity Analysis**
+### **Time Complexity Analysis**
 
 The time complexity of this solution is **O(2^n)**, where `n` is the length of the string. This is because, at each step, we can either choose to include a substring or not, leading to exponential branching.
 
@@ -77,7 +77,7 @@ The time complexity of this solution is **O(2^n)**, where `n` is the length of t
 
 ---
 
-### 🧑‍💻 **Python Code**:
+### **Python Code**:
 
 ```python
 def maxUniqueSplit(s: str) -> int:
@@ -98,7 +98,7 @@ def maxUniqueSplit(s: str) -> int:
 
 ---
 
-### 🔎 **Walkthrough of the Solution**
+### **Walkthrough of the Solution**
 
 Let’s walk through the **backtracking** approach with an example for clarity. We'll use `s = "ababccc"` and follow the recursive steps to see how the algorithm works.
 
@@ -117,7 +117,7 @@ By the end, we’ve split the string into `["a", "b", "ab", "c", "cc"]`, yieldin
 
 ---
 
-### 🛑 **Backtracking to Explore Other Paths**
+### **Backtracking to Explore Other Paths**
 
 The power of backtracking is that it explores **all possible ways** to split the string, discarding invalid splits. For example:
 
@@ -126,7 +126,7 @@ The power of backtracking is that it explores **all possible ways** to split the
 
 ---
 
-### 🔍 **Step-by-Step Breakdown with More Details**
+### **Step-by-Step Breakdown with More Details**
 
 Let’s work through a larger example: `s = "abcdefgabc"`
 
@@ -143,7 +143,7 @@ By recursively checking each substring, the backtracking approach ensures that w
 
 ---
 
-### 🔚 **Conclusion**
+### **Conclusion**
 
 The backtracking approach we used is the best solution for this problem given the constraints (string length ≤ 16). It explores every possible way to split the string and ensures that we maximize the number of unique substrings.
 

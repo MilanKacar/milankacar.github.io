@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#54 🌳 2458. Height of Binary Tree After Subtree Removal Queries 🧠🚀"
+title: "#54 2458. Height of Binary Tree After Subtree Removal Queries"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Array, Tree, Depth-First Search, Breadth-First Search, Binary Tree]
 ---
 
-Hello, algorithm lovers! 👋 Today, we’re going to solve a fascinating problem that involves removing subtrees from a binary tree and calculating the tree’s height afterward. The challenge in this problem lies in managing multiple independent queries efficiently. By the end, we’ll be equipped with a fast, optimized solution that can handle even the most extensive trees! Let’s dive in! 🚀
+Hello, algorithm lovers! Today, we’re going to solve a fascinating problem that involves removing subtrees from a binary tree and calculating the tree’s height afterward. The challenge in this problem lies in managing multiple independent queries efficiently. By the end, we’ll be equipped with a fast, optimized solution that can handle even the most extensive trees! Let’s dive in!
 
 ---
 
-### 📜 **Problem Statement**
+### **Problem Statement**
 
 You’re given:
 1. The **root of a binary tree** with `n` nodes.
@@ -28,7 +28,7 @@ For each query, we:
 
 ---
 
-### 🔎 **Understanding Tree Height and Subtree Removal**
+### **Understanding Tree Height and Subtree Removal**
 
 Let’s break down some of the key terms and ideas we’ll use in our solutions:
 
@@ -38,7 +38,7 @@ Let’s break down some of the key terms and ideas we’ll use in our solutions:
 
 ---
 
-### 📝 **Basic Solution Approach**
+### **Basic Solution Approach**
 
 In the basic solution, we take a straightforward approach by addressing each query separately. We copy the tree, remove the subtree for the current query, and calculate the new height each time. Although not the most efficient, this solution helps us understand the problem and sets a foundation for our optimized approach.
 
@@ -52,7 +52,7 @@ In the basic solution, we take a straightforward approach by addressing each que
 
 4. **Store Results**: For each query, we append the calculated height to our results list.
 
-#### 🐍 **Python Code for Basic Solution**
+#### **Python Code for Basic Solution**
 
 Here’s our Python code implementing this approach:
 
@@ -104,7 +104,7 @@ class Solution:
         return results
 ```
 
-#### 🔍 **Explanation of Each Function in the Code**
+#### **Explanation of Each Function in the Code**
 
 1. **`treeHeight` Function**:
    - This helper function calculates the height of a given tree node.
@@ -136,7 +136,7 @@ Let’s go through an example to clarify the process:
 
 Each query is handled independently by creating a new copy of the tree, removing the required subtree, and calculating the new height.
 
-#### 📊 **Time Complexity Analysis for Basic Solution**
+#### **Time Complexity Analysis for Basic Solution**
 
 - **Time Complexity**: \(O(m \times n)\), where:
   - \(m\) is the number of queries.
@@ -147,7 +147,7 @@ Each query is handled independently by creating a new copy of the tree, removing
 
 ---
 
-### 🚀 **Optimized Solution Approach**
+### **Optimized Solution Approach**
 
 The basic solution works but is inefficient, especially for larger trees and numerous queries. The optimized solution reduces repeated calculations by **precomputing** data and answering each query in constant time \(O(1)\).
 
@@ -215,7 +215,7 @@ By precomputing subtree heights, we quickly answer each query by simply checking
 
 ---
 
-### 📊 **Time Complexity Analysis for Optimized Solution**
+### **Time Complexity Analysis for Optimized Solution**
 
 - **Precomputation**:
   - Calculating the height for each node’s subtree initially takes \(O(n)\), where \(n\) is the number of nodes.
@@ -229,8 +229,8 @@ By precomputing subtree heights, we quickly answer each query by simply checking
 
 ---
 
-### 📌 **Conclusion**
+### **Conclusion**
 
 We've tackled a challenging problem by exploring both basic and optimized solutions. The basic solution offers a solid foundation, but the optimized approach, with precomputed subtree heights, dramatically improves efficiency. This strategy is powerful for handling independent queries on trees and opens the door to exploring more complex tree manipulation problems in the future. 
 
-With this method in your toolkit, you're ready to handle subtree queries efficiently. Happy coding! 😊
+With this method in your toolkit, you're ready to handle subtree queries efficiently. Happy coding!

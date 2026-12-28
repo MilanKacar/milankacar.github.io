@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#113 ⊹ 2017. Grid Game 🚀🧠"
+title: "#113 ⊹ 2017. Grid Game"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Matrix, Prefix Sum]
 ---
 
-Have you ever wondered what happens when two optimal robots play a grid-based game to outsmart each other? The **Grid Game** is a perfect example of strategic thinking and optimization! 🧠 Let's dive deep into this exciting problem and learn how to solve it optimally. 🚀  
+Have you ever wondered what happens when two optimal robots play a grid-based game to outsmart each other? The **Grid Game** is a perfect example of strategic thinking and optimization! Let's dive deep into this exciting problem and learn how to solve it optimally.  
 
 ---
 
-## 📝 Problem Statement  
+## Problem Statement  
 
 We are given a 2D grid of size $$2 \times n$$, where each cell $$(r, c)$$ contains a certain number of points. Two robots start at the top-left corner of the grid $$(0, 0)$$ and aim to reach the bottom-right corner $$(1, n-1)$$, but here's the twist:  
 
@@ -19,11 +19,11 @@ We are given a 2D grid of size $$2 \times n$$, where each cell $$(r, c)$$ contai
 3. Both robots can move either **right** or **down**, but never **left** or **up**.  
 4. The **first robot's goal** is to minimize the points collected by the second robot, while the **second robot's goal** is to maximize its score.  
 
-Your task is to return the **maximum number of points** the second robot can collect when both robots play optimally. 🤔  
+Your task is to return the **maximum number of points** the second robot can collect when both robots play optimally.  
 
 ---
 
-## 🌟 Example  
+## Example  
 
 ### Example 1  
 **Input:**  
@@ -53,7 +53,7 @@ grid = [[3, 3, 1], [8, 5, 2]]
 
 ---
 
-## 🛠️ Solution  
+## Solution  
 
 To solve the problem, we need to carefully analyze the optimal strategies for both robots and ensure their paths and scoring align with the rules of the game. The objective is to **minimize the points collected by the second robot** while ensuring it collects the **maximum possible points along its path**.
 
@@ -126,17 +126,17 @@ This strategy ensures that the first robot accounts for every possible move the 
 
 ---
 
-#### 🕒 Time Complexity  
+#### Time Complexity  
 - The solution iterates over the columns of the grid exactly once, making the time complexity **O(n)**.  
 
-#### 🛠️ Space Complexity  
+#### Space Complexity  
 - Since we use only a few variables, the space complexity is **O(1)**.  
 
 ---
 
-### 🚀 Optimized Solution  
+### Optimized Solution  
 
-#### 🧑‍💻 Code Implementation  
+#### Code Implementation  
 
 ```python
 import math
@@ -160,7 +160,7 @@ class Solution:
 
 ---
 
-## 🤔 Example Walkthrough  
+## Example Walkthrough  
 
 Let's walk through the example with **higher numbers**:  
 
@@ -202,7 +202,7 @@ The second robot collects **25 points**.
 
 ---
 
-## 📋 Edge Cases  
+## Edge Cases  
 
 1. **Single column grid:**  
    ```python
@@ -221,9 +221,9 @@ The second robot collects **25 points**.
 
 ---
 
-## 🔍 Conclusion  
+## Conclusion  
 
-This problem demonstrates the beauty of **greedy algorithms** in minimizing and maximizing strategies. 🤖 The optimized solution efficiently balances both robots' goals while ensuring a linear runtime. It's a perfect exercise to sharpen your **problem-solving skills** and understand strategic gameplay. 🚀  
+This problem demonstrates the beauty of **greedy algorithms** in minimizing and maximizing strategies. The optimized solution efficiently balances both robots' goals while ensuring a linear runtime. It's a perfect exercise to sharpen your **problem-solving skills** and understand strategic gameplay.  
 
 **Key Takeaways:**  
 - Think about **edge cases** and **optimal paths** for both players.  

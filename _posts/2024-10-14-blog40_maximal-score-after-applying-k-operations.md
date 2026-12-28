@@ -1,12 +1,12 @@
 ---
 layout: post  
-title: "#40 2530. Maximal Score After Applying K Operations 🧠🚀"
+title: "#40 2530. Maximal Score After Applying K Operations"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Greedy, Heap (Priority Queue)]
 ---
 
-In this problem, we are tasked with maximizing the score by applying operations to an array. The goal is to select the maximum possible element, increase the score, and then replace it with its ceiling after dividing by 3. Let's break this down and find an efficient approach! 🚀
+In this problem, we are tasked with maximizing the score by applying operations to an array. The goal is to select the maximum possible element, increase the score, and then replace it with its ceiling after dividing by 3. Let's break this down and find an efficient approach!
 
 ---
 
@@ -49,7 +49,7 @@ The final score is `10 + 4 + 3 = 17`.
 
 ---
 
-### 🔹 Basic Solution
+### Basic Solution
 
 The key to solving this problem is to always pick the maximum element in `nums` and apply the operation. Since this problem involves repeatedly finding the maximum value, sorting the array or using a data structure that allows fast maximum retrieval is essential.
 
@@ -74,11 +74,11 @@ def maxScore(nums, k):
 #### Time Complexity:
 - Sorting the array in each iteration results in a time complexity of **O(k * n log n)**, where `n` is the length of the array.
 
-This solution is not efficient for large inputs. Let’s explore a more optimized approach. ⚡
+This solution is not efficient for large inputs. Let’s explore a more optimized approach.
 
 ---
 
-### 🔹 Optimized Solution
+### Optimized Solution
 
 We can optimize our solution using a **max-heap (priority queue)** to efficiently retrieve the maximum element in `O(log n)` time, instead of sorting in every iteration.
 
@@ -126,6 +126,6 @@ For `nums = [1, 10, 3, 3, 3]` and `k = 3`:
 
 ---
 
-### 🔹 Conclusion
+### Conclusion
 
-To solve the problem of maximizing the score after applying `k` operations, the optimized solution with a max-heap reduces the time complexity significantly compared to a basic sorting-based approach. Using a heap allows us to efficiently manage and retrieve the largest elements. 🎯
+To solve the problem of maximizing the score after applying `k` operations, the optimized solution with a max-heap reduces the time complexity significantly compared to a basic sorting-based approach. Using a heap allows us to efficiently manage and retrieve the largest elements.

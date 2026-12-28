@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#110 1️⃣1️⃣0️⃣ 2429. Minimize XOR 🚀🧠"
+title: "#110 1102429. Minimize XOR"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Greedy, Bit Manipulation]
 ---
 
-Bitwise operations often feel like solving puzzles 🤔, and the "Minimize XOR" problem brings an intriguing challenge to the table. This problem combines set bits, XOR operations, and some clever decision-making to find a unique solution. Ready to dive into this binary journey? Let’s decode it together! 🖥️🔍
+Bitwise operations often feel like solving puzzles , and the "Minimize XOR" problem brings an intriguing challenge to the table. This problem combines set bits, XOR operations, and some clever decision-making to find a unique solution. Ready to dive into this binary journey? Let’s decode it together!
 
 ---
 
-### 📜 Problem Statement 📜
+### Problem Statement
 
 Given two positive integers `num1` and `num2`, find a positive integer `x` such that:
 
@@ -25,7 +25,7 @@ The problem guarantees that a unique `x` exists for the given input.
 
 ---
 
-### ✨ Examples ✨
+### Examples
 
 #### Example 1:
 
@@ -49,7 +49,7 @@ The problem guarantees that a unique `x` exists for the given input.
 
 ---
 
-### 🔍 Understanding the Problem 🔍
+### Understanding the Problem
 
 The essence of this problem lies in **bit manipulation** and understanding how XOR behaves. Let's break it down step by step:
 
@@ -69,7 +69,7 @@ The essence of this problem lies in **bit manipulation** and understanding how X
 
 ---
 
-### 🛠️ Approach to the Solution 🛠️
+### Approach to the Solution
 
 Here’s how the problem is tackled in your solution:
 
@@ -89,7 +89,7 @@ Here’s how the problem is tackled in your solution:
 
 ---
 
-### 🚀 Python Code 🚀
+### Python Code
 
 Here’s the exact code provided, explained step by step:
 
@@ -126,7 +126,7 @@ class Solution:
 
 ---
 
-### 🧠 Intuition Behind the Code 🧠
+### Intuition Behind the Code
 
 1. **Maximize Alignment with `num1`**:  
    Start from the **most significant bits** of `num1` because these have the highest value. By aligning `x`’s bits with these, we minimize the XOR value early.
@@ -139,7 +139,7 @@ class Solution:
 
 ---
 
-### ✨ Example Walkthrough ✨
+### Example Walkthrough
 
 Let’s break down an example with **higher numbers** to see the solution in action.
 
@@ -172,7 +172,7 @@ Let’s break down an example with **higher numbers** to see the solution in act
 
 ---
 
-Let’s use another example with new numbers for better clarity. 😊
+Let’s use another example with new numbers for better clarity.
 
 ### **Example Input**
 
@@ -293,7 +293,7 @@ Since the XOR result is $$ 0 $$, this is the **minimal possible value**.
 ---
 
 
-### 📚 Edge Cases 📚
+### Edge Cases
 
 1. **Exact Match**:  
    If `num1` already has the same number of set bits as `num2`, the result is simply `num1`.
@@ -308,7 +308,7 @@ Since the XOR result is $$ 0 $$, this is the **minimal possible value**.
 
 ---
 
-### Time Complexity 🕒
+### Time Complexity
 
 - **Counting Set Bits**: $$O(\log(\text{num2}))$$  
 - **Bit Manipulation Loops**: $$O(32 + 32) = O(64)$$ (constant time for fixed 32-bit integers).  
@@ -318,8 +318,8 @@ Since the XOR result is $$ 0 $$, this is the **minimal possible value**.
 
 ---
 
-### 🏁 Conclusion 🏁
+### Conclusion
 
 The "Minimize XOR" problem is a fascinating dive into bit manipulation and optimization techniques. By carefully aligning set bits of `x` with those of `num1`, and filling any gaps from the LSBs, we achieve the smallest possible XOR value.  
 
-Your provided code not only solves the problem efficiently but also demonstrates excellent use of bitwise operations. Mastering problems like this helps you tackle a wide range of challenges involving binary representations. Keep coding and conquering! 🚀
+Your provided code not only solves the problem efficiently but also demonstrates excellent use of bitwise operations. Mastering problems like this helps you tackle a wide range of challenges involving binary representations. Keep coding and conquering!

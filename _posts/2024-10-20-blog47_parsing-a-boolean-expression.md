@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#47 1106. Parsing A Boolean Expression 🧠🚀"
+title: "#47 1106. Parsing A Boolean Expression"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [String, Stack, Recursion]
@@ -8,9 +8,9 @@ tags: [String, Stack, Recursion]
 
 This problem revolves around evaluating complex boolean expressions that include logical operators like AND (`&`), OR (`|`), and NOT (`!`). Given a valid string representing a boolean expression, our goal is to parse it and determine whether it evaluates to **true** or **false**. This problem involves string parsing, recursion, and logical operations, making it a fun and challenging puzzle!
 
-By the end of this post, you'll understand how to recursively evaluate nested boolean expressions and how to manage operator precedence efficiently. Let's dive in! 💡
+By the end of this post, you'll understand how to recursively evaluate nested boolean expressions and how to manage operator precedence efficiently. Let's dive in!
 
-### 📜 Problem Statement
+### Problem Statement
 A boolean expression is either **true** or **false**. It can take the following forms:
 
 1. `'t'` — evaluates to `True`.
@@ -51,7 +51,7 @@ Explanation:
 3. Evaluate NOT false --> true.
 ```
 
-### 🚶 Step-by-Step Explanation
+### Step-by-Step Explanation
 
 Boolean expressions can be nested and involve different operators, which need to be evaluated in a specific order. Here’s how we approach this problem:
 
@@ -60,7 +60,7 @@ Boolean expressions can be nested and involve different operators, which need to
 - The **NOT (`!`)** operator negates the value of its inner expression.
 - Parentheses `()` are used to group sub-expressions, ensuring the correct order of evaluation.
   
-### 🛠️ Basic Solution
+### Basic Solution
 
 One straightforward solution to this problem is to parse the string and evaluate each part using recursion. The idea is to process each operator (`&`, `|`, or `!`) and its sub-expressions, and return the result based on the operation.
 
@@ -115,11 +115,11 @@ class Solution:
         return evaluate(expression)
 ```
 
-### ⏳ Time Complexity of Basic Solution
+### Time Complexity of Basic Solution
 
 The time complexity of this basic approach is **O(n)**, where `n` is the length of the input string. The algorithm traverses the expression string and processes each part exactly once, making it efficient for the problem's constraints.
 
-### ⚡ Optimized Solution
+### Optimized Solution
 
 Although the basic solution is fairly efficient, there’s an optimized version that simplifies some of the parsing logic. Instead of explicitly splitting the string inside the parentheses, we can rely on the structure of the boolean expressions and process the string in a single pass, maintaining a stack to track operators and their corresponding sub-expressions.
 
@@ -156,11 +156,11 @@ class Solution:
         return stack[0]
 ```
 
-### ⏳ Time Complexity of Optimized Solution
+### Time Complexity of Optimized Solution
 
 The time complexity of the optimized solution is also **O(n)** because each character in the input string is processed once. The stack-based approach ensures that the operations are performed efficiently and in the correct order.
 
-### 🧮 Example Walkthrough
+### Example Walkthrough
 
 Let’s walk through **Example 3** step by step (`expression = "!(&(f,t))"`):
 
@@ -171,7 +171,7 @@ Let’s walk through **Example 3** step by step (`expression = "!(&(f,t))"`):
 
 This approach efficiently handles nested boolean expressions using recursion and a stack to evaluate operators in the correct order.
 
-### 🏁 Conclusion
+### Conclusion
 
 In this problem, we learned how to evaluate boolean expressions using recursive parsing and stack-based approaches. The key challenge was handling the nested structure and operator precedence, which we solved by carefully managing the order of operations. 
 

@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#93 1346. Check If N and Its Double Exist 🚀🧠"
+title: "#93 1346. Check If N and Its Double Exist"
 categories: [LeetCode, Programming]
 difficulty: Easy
 tags: [Array HashTable, Two Pointers, Binary Search, Sorting]
 ---
 
-In this blog post, we'll explore **LeetCode problem #1346: Check If N and Its Double Exist**. This problem challenges us to think critically about array manipulation and efficient lookups. We'll take a deep dive into solving this problem with a detailed explanation, optimized solutions, and an in-depth example walkthrough. Plus, there will be plenty of **emojis** to keep it engaging! Let's get started. 🚀
+In this blog post, we'll explore **LeetCode problem #1346: Check If N and Its Double Exist**. This problem challenges us to think critically about array manipulation and efficient lookups. We'll take a deep dive into solving this problem with a detailed explanation, optimized solutions, and an in-depth example walkthrough. Plus, there will be plenty of **emojis** to keep it engaging! Let's get started.
 
 ---
 
-## 📝 Problem Statement  
+## Problem Statement  
 
 Given an array `arr` of integers, determine whether there exist **two distinct indices** `i` and `j` such that:
 
@@ -43,20 +43,20 @@ No pair of indices $$ i $$ and $$ j $$ satisfy the given conditions.
 
 ---
 
-## 🛠 Constraints  
+## Constraints  
 
 - $$ 2 \leq \text{arr.length} \leq 500 $$
 - $$ -1000 \leq \text{arr}[i] \leq 1000 $$
 
 ---
 
-## 🚀 Approach  
+## Approach  
 
 To solve the problem effectively, we need to focus on **efficiency** and **correctness**. This involves selecting the right data structures and designing an approach that minimizes unnecessary computations. Let's break it down step by step.  
 
 ---
 
-### 🧠 Understanding the Problem  
+### Understanding the Problem  
 
 The problem requires us to determine if there exist two indices $$ i $$ and $$ j $$ such that:  
 - $$ i \neq j $$
@@ -70,7 +70,7 @@ A naive **brute-force** approach would involve comparing each element with every
 
 ---
 
-### 🔑 Key Insights  
+### Key Insights  
 
 1. **Leverage a Hashmap:**  
    A hashmap (or dictionary in Python) allows **constant-time lookups**. By storing each element of the array in a hashmap as we iterate, we can check if the double or half of the current number already exists in the hashmap. This reduces the complexity to $$ O(n) $$.  
@@ -88,7 +88,7 @@ A naive **brute-force** approach would involve comparing each element with every
 
 ---
 
-### 💾 Data Structures Used  
+### Data Structures Used  
 
 1. **Hashmap (Dictionary in Python):**  
    - **Purpose:** Store elements as keys and allow quick lookups to check if the double or half of a number exists.  
@@ -99,7 +99,7 @@ A naive **brute-force** approach would involve comparing each element with every
 
 ---
 
-### 🌟 Why Hashmaps Are Ideal  
+### Why Hashmaps Are Ideal  
 
 Hashmaps are an excellent choice for this problem because:  
 - They allow for **constant-time lookups**, ensuring that we can efficiently check for $$ 2 \times \text{current_num} $$ or $$ \text{current_num} 2 $$.  
@@ -108,7 +108,7 @@ Hashmaps are an excellent choice for this problem because:
 
 ---
 
-### 🛠 Steps in the Approach  
+### Steps in the Approach  
 
 1. **Initialization:**  
    - Create an empty hashmap `hm` to store elements encountered so far.  
@@ -124,7 +124,7 @@ Hashmaps are an excellent choice for this problem because:
 
 ---
 
-### 🔍 Detailed Execution  
+### Detailed Execution  
 
 Let’s revisit the example `arr = [10, 2, 5, 3]` to walk through the approach:  
 
@@ -148,7 +148,7 @@ Start with an empty hashmap: `hm = {}`.
 
 ---
 
-### 🔄 Handling Edge Cases  
+### Handling Edge Cases  
 
 1. **Multiple Zeros:**  
    - If there are at least two zeros, return `True` since $$ 0 = 2 \times 0 $$.  
@@ -176,7 +176,7 @@ Start with an empty hashmap: `hm = {}`.
 
 ---
 
-### ⚖️ Comparing Brute Force vs. Optimized Approach  
+### Comparing Brute Force vs. Optimized Approach  
 
 | **Aspect**       | **Brute Force**          | **Optimized (Hashmap)**       |
 |-------------------|--------------------------|--------------------------------|
@@ -189,16 +189,16 @@ The hashmap-based solution is significantly more efficient and clean to implemen
 
 ---
 
-### 🚀 Why This Approach Works  
+### Why This Approach Works  
 
 - **Efficiency:** Hashmaps allow quick lookups, reducing the need for nested iterations.  
 - **Simplicity:** The algorithm is straightforward to implement and understand.  
 - **Scalability:** Even with larger arrays (up to 500 elements), this solution performs efficiently.  
 
-By using a hashmap, we ensure that we process each element only once and perform constant-time operations for lookups and insertions. This is why this approach is optimal for the problem. 🎉
+By using a hashmap, we ensure that we process each element only once and perform constant-time operations for lookups and insertions. This is why this approach is optimal for the problem.
 ---
 
-## ✨ Solution  
+## Solution  
 
 ### Optimized Solution  
 
@@ -223,7 +223,7 @@ class Solution:
 
 ---
 
-## 🕒 Time Complexity  
+## Time Complexity  
 
 - **Optimized Solution:** $$ O(n) $$  
   - We iterate through the array once, and the hashmap operations (lookup, insertion) are $$ O(1) $$.  
@@ -232,7 +232,7 @@ class Solution:
 
 ---
 
-## 🔎 Example Walkthrough  
+## Example Walkthrough  
 
 ### Example: `arr = [10, 2, 5, 3]`
 
@@ -255,7 +255,7 @@ class Solution:
 
 ---
 
-## 🧪 Edge Cases  
+## Edge Cases  
 
 1. **Negative Numbers:** The solution should handle negatives correctly.  
    - **Input:** `arr = [-2, -4, -8]`  
@@ -269,9 +269,9 @@ class Solution:
 
 ---
 
-## 🏁 Conclusion  
+## Conclusion  
 
-This problem is a great example of using hashmaps for efficient lookups in linear time. The optimized approach leverages $$ O(1) $$ hashmap operations to reduce computational overhead. 💡  
+This problem is a great example of using hashmaps for efficient lookups in linear time. The optimized approach leverages $$ O(1) $$ hashmap operations to reduce computational overhead.  
 
 ### Key Takeaways:  
 
@@ -279,4 +279,4 @@ This problem is a great example of using hashmaps for efficient lookups in linea
 - Always consider **edge cases**, such as zeros and negatives.  
 - Properly analyze and understand constraints to avoid unnecessary computations.  
 
-I hope you enjoyed solving this problem with me! 🎉 If you found it helpful, let me know. 😊
+I hope you enjoyed solving this problem with me! If you found it helpful, let me know.

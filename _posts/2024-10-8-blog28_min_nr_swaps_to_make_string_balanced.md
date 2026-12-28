@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#28 1963. Minimum Number of Swaps to Make the String Balanced 🧠🚀"
+title: "#28 1963. Minimum Number of Swaps to Make the String Balanced"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Two Pointers, String, Stack, Greedy]
@@ -10,7 +10,7 @@ Balancing brackets is a common problem in programming interviews, and in this ch
 
 ---
 
-### Problem Statement 📄
+### Problem Statement
 
 You are given a 0-indexed string `s` of even length `n`. The string contains exactly `n / 2` opening brackets `[` and `n / 2` closing brackets `]`. A string is considered *balanced* if it follows these rules:
 1. It is an empty string, or
@@ -21,7 +21,7 @@ You may swap the brackets at any two indices any number of times. Return the **m
 
 ---
 
-### Example 1 🔢
+### Example 1
 
 **Input**: `s = "][]["`  
 **Output**: `1`  
@@ -30,7 +30,7 @@ Swapping index `0` with index `3` results in the balanced string `"[[]]"`.
 
 ---
 
-### Example 2 🔢
+### Example 2
 
 **Input**: `s = "]]][[["`  
 **Output**: `2`  
@@ -41,7 +41,7 @@ The resulting string is balanced.
 
 ---
 
-### Example 3 🔢
+### Example 3
 
 **Input**: `s = "[]"`  
 **Output**: `0`  
@@ -50,7 +50,7 @@ The string is already balanced.
 
 ---
 
-### Solution 💡
+### Solution
 
 To solve this problem optimally, we need to account for the *balance* between opening and closing brackets while traversing the string. Whenever we encounter more closing brackets (`]`) than opening ones (`[`), we incur an *imbalance*. The key idea is to track this imbalance and resolve it by counting how many swaps are needed.
 
@@ -59,7 +59,7 @@ The process is as follows:
 2. **Max Imbalance**: Keep track of the highest imbalance encountered. This helps determine the minimum swaps required.
 3. **Final Calculation**: Each swap can resolve two unbalanced brackets, so the number of swaps needed is half of the maximum imbalance (rounded up).
 
-### Python Code 🐍
+### Python Code
 
 ```python
 def minSwaps(s: str) -> int:
@@ -81,14 +81,14 @@ def minSwaps(s: str) -> int:
 
 ---
 
-### Time Complexity ⏳
+### Time Complexity
 
 - **Time Complexity**: `O(n)`, where `n` is the length of the string. We iterate through the string once, keeping track of the imbalance.
 - **Space Complexity**: `O(1)`, since we only use a few extra variables.
 
 ---
 
-### Example Walkthrough 🔍
+### Example Walkthrough
 
 For the string `"]]][[[ "`:
 
@@ -104,7 +104,7 @@ The maximum imbalance was `3`, so we need `ceil(3/2) = 2` swaps to balance the s
 
 ---
 
-### Conclusion 🎯
+### Conclusion
 
-By carefully tracking the imbalance between opening and closing brackets, we can efficiently calculate the minimum number of swaps required to make the string balanced. The key insight is that each swap resolves two unbalanced brackets, allowing us to minimize the total number of swaps. This approach runs in linear time, making it optimal even for large inputs. Keep practicing, and you'll be a pro at balancing brackets! 😎
+By carefully tracking the imbalance between opening and closing brackets, we can efficiently calculate the minimum number of swaps required to make the string balanced. The key insight is that each swap resolves two unbalanced brackets, allowing us to minimize the total number of swaps. This approach runs in linear time, making it optimal even for large inputs. Keep practicing, and you'll be a pro at balancing brackets!
 

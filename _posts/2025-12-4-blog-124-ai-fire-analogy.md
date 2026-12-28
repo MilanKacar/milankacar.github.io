@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#124 When AGI Finds Fire — A Story About Energy, Evolution and the Future of Intelligence 🔥🤖⚡"  
+title: "#124 When AGI Finds Fire — A Story About Energy, Evolution and the Future of Intelligence "  
 categories: [AI, Storytelling, Futurism, Environment]  
 difficulty: Easy  
 tags: [AGI, Energy, Datacenters, Sustainability, Evolution]  
@@ -42,7 +42,7 @@ And it changes everything.
 
 ---
 
-## 🔥 The Human Parallel: How Fire Rewired Our Evolution
+## The Human Parallel: How Fire Rewired Our Evolution
 
 Hundreds of thousands of years ago, humans were clever but limited.
 Then came fire — not just as warmth or protection, but as an evolutionary accelerant.
@@ -58,7 +58,7 @@ Our intelligence was built on cooked calories.
 
 ---
 
-## ⚡ Energy: The Fire of Artificial Intelligence
+## Energy: The Fire of Artificial Intelligence
 
 AI doesn’t eat food; it consumes electricity.
 It doesn’t sweat; it needs cooling water.
@@ -79,7 +79,7 @@ To understand AI’s future, we must understand energy’s role in its evolution
 
 ---
 
-## 🌍 The Hard Facts: Why Energy and Water Are Becoming AI’s Biggest Bottlenecks
+## The Hard Facts: Why Energy and Water Are Becoming AI’s Biggest Bottlenecks
 
 ### **1. Data center electricity use is exploding**
 
@@ -113,7 +113,7 @@ Compute growth depends more on energy availability and cooling efficiency than o
 
 ---
 
-## 🤖 Back to the Story: AGI’s First Evolutionary Leap
+## Back to the Story: AGI’s First Evolutionary Leap
 
 Once AGI secures abundant energy, everything accelerates:
 
@@ -139,7 +139,7 @@ Because intelligence, whether biological or artificial, depends on energy discip
 
 ---
 
-## 🧠 Conclusion: Fire, Flux, and the Future
+## Conclusion: Fire, Flux, and the Future
 
 We often think of intelligence as something abstract — an algorithm, a thought, a line of code.
 

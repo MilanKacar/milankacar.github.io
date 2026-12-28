@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#66 🔁 3011. Find if Array Can Be Sorted 🧠🚀" 
+title: "#66 3011. Find if Array Can Be Sorted " 
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Bit Manipulation, Sorting]
 ---
 
-Welcome back, coders! Today, we’re tackling an exciting array problem that tests our understanding of sorting with constraints. We’ll explore how to determine if an array can be sorted by swapping elements with the **same number of set bits** in their binary representation. Let’s dive in! 🏄‍♂️
+Welcome back, coders! Today, we’re tackling an exciting array problem that tests our understanding of sorting with constraints. We’ll explore how to determine if an array can be sorted by swapping elements with the **same number of set bits** in their binary representation. Let’s dive in!
 
 ---
 
-## 📝 Problem Statement
+## Problem Statement
 
 You're given a 0-indexed array of positive integers, `nums`. In one operation, you can swap any two **adjacent elements** if they share the **same number of set bits**. You may perform this operation **any number of times** (including zero).
 
@@ -30,10 +30,10 @@ Return `True` if the array can be sorted by following these rules; otherwise, re
    - `8 (1000)`, `4 (100)`, and `2 (10)` each have **one set bit**.
    - `30 (11110)` and `15 (1111)` each have **four set bits**.
 2. We can sort this array with a few swaps:
-   - Swap `8` and `4` ➡️ `[4, 8, 2, 30, 15]`
-   - Swap `8` and `2` ➡️ `[4, 2, 8, 30, 15]`
-   - Swap `4` and `2` ➡️ `[2, 4, 8, 30, 15]`
-   - Swap `30` and `15` ➡️ `[2, 4, 8, 15, 30]`
+   - Swap `8` and `4` → `[4, 8, 2, 30, 15]`
+   - Swap `8` and `2` → `[4, 2, 8, 30, 15]`
+   - Swap `4` and `2` → `[2, 4, 8, 30, 15]`
+   - Swap `30` and `15` → `[2, 4, 8, 15, 30]`
 
 The array is now sorted, so we return `True`.
 
@@ -57,7 +57,7 @@ The array is now sorted, so we return `True`.
 
 This problem requires us to determine if we can rearrange the array to achieve a sorted order by swapping elements with the same number of set bits.
 
-### Step-by-Step Approach 🧭
+### Step-by-Step Approach
 
 1. **Segment the Array**: We divide `nums` into segments where each segment contains consecutive elements with the **same number of set bits**.
 2. **Sort Within Segments**: Within each segment, we should be able to rearrange the elements freely since they can be swapped as needed.
@@ -106,7 +106,7 @@ class Solution:
 
 ---
 
-## Explanation with Example Walkthrough 🔍
+## Explanation with Example Walkthrough
 
 Let's walk through Example 1 to solidify our understanding.
 
@@ -127,7 +127,7 @@ Therefore, the output is `True`.
 
 ---
 
-## Edge Cases to Consider 🧐
+## Edge Cases to Consider
 
 1. **Already Sorted Array**: If `nums` is already sorted, it should return `True`.
 2. **Single Element Array**: Any single-element array is trivially sorted.
@@ -145,11 +145,11 @@ Let’s analyze the time complexity of our approach.
 
 ---
 
-## Conclusion 🎉
+## Conclusion
 
 This problem challenges us to think critically about sorting within constraints, especially when binary representation comes into play. We segmented the array based on set bit counts, sorted within those segments, and checked segment order to determine if a full sort is achievable. With a combination of binary tricks and strategic swaps, we crafted a solution that ensures efficiency and correctness.
 
-### ✨ Key Takeaways
+### Key Takeaways
 
 - **Binary Representation**: Understanding set bits is key in solving this problem.
 - **Segmenting for Order**: Breaking down the array into manageable chunks makes the problem easier to handle.
@@ -157,4 +157,4 @@ This problem challenges us to think critically about sorting within constraints,
 
 ---
 
-This comprehensive approach should cover all aspects of understanding and solving this problem, from explanation to edge cases, in detail. Happy coding! 😄
+This comprehensive approach should cover all aspects of understanding and solving this problem, from explanation to edge cases, in detail. Happy coding!

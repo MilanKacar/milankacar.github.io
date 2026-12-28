@@ -1,23 +1,23 @@
 ---
 layout: post  
-title: "#109 🔢 2466. Count Ways To Build Good Strings 🚀🧠"
+title: "#109 2466. Count Ways To Build Good Strings"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [String, Dynamic Programming]
 ---
 
-Imagine you're tasked with creating good strings 🧵 from two components (`zero` and `one`), while keeping their lengths within a range (`low` and `high`). The goal is to calculate how many such strings you can generate. This problem combines recursion, memoization, and creativity in dynamic programming. Let's dive deep into this fascinating challenge! 🚀  
+Imagine you're tasked with creating good strings from two components (`zero` and `one`), while keeping their lengths within a range (`low` and `high`). The goal is to calculate how many such strings you can generate. This problem combines recursion, memoization, and creativity in dynamic programming. Let's dive deep into this fascinating challenge!  
 
 ---
 
-### 📜 Problem Statement  
+### Problem Statement  
 Given integers `low`, `high`, `zero`, and `one`, the task is to count how many strings of lengths between `low` and `high` (inclusive) can be formed. A string length is defined as a sum of `zero` or `one` components.  
 
 Each component can be added repeatedly to form valid lengths. The result should be calculated modulo $$10^9 + 7$$.  
 
 ---
 
-### 🛠 Example  
+### Example  
 **Input:**  
 ```  
 low = 3, high = 10, zero = 2, one = 3  
@@ -49,7 +49,7 @@ To summarize:
 
 ---
 
-### 📝 Example Walkthrough
+### Example Walkthrough
 
 #### Input:  
 ```python
@@ -75,12 +75,12 @@ Got it! Let’s dive into the **optimized solution** and focus on explaining the
 
 ---
 
-### 🌟 Count Good Strings 🌟  
+### Count Good Strings  
 **Challenge Yourself with Dynamic Programming Magic**  
 
 ---
 
-### 🎯 Intuition Behind the Problem  
+### Intuition Behind the Problem  
 
 At its core, this problem is about **constructing lengths** using two building blocks:  
 1. A smaller increment (`zero`).  
@@ -108,7 +108,7 @@ Here’s the thought process:
 
 ---
 
-### 💡 Approach: Optimized Solution Using Dynamic Programming  
+### Approach: Optimized Solution Using Dynamic Programming  
 
 We solve this problem with a **recursive + memoization approach**:  
 
@@ -132,7 +132,7 @@ We solve this problem with a **recursive + memoization approach**:
 
 ---
 
-### 📝 Optimized Code  
+### Optimized Code  
 
 ```python
 class Solution:
@@ -250,11 +250,11 @@ This means starting from `length = 3`, there are **6 valid paths** to construct 
 - **Initialization**: The line `dp[length] = 1 if low <= length <= high else 0` ensures each valid length contributes at least `1` to the count.  
 - **Recursive Accumulation**: The line `dp[length] += dfs(length + zero) + dfs(length + one)` adds contributions from all valid extensions of the current length.  
 
-This combination ensures we efficiently calculate the total count of valid strings while avoiding redundant work with memoization. 🚀
+This combination ensures we efficiently calculate the total count of valid strings while avoiding redundant work with memoization.
 
 ---
 
-### 🔍 Intuition Simplified  
+### Intuition Simplified  
 
 Imagine you're building "good strings" as paths on a tree:  
 
@@ -268,7 +268,7 @@ This process ensures we only explore valid paths and reuse computations wherever
 
 ---
 
-### 📚 Example Walkthrough  
+### Example Walkthrough  
 
 Let’s break down the recursive process with an example:  
 
@@ -322,13 +322,13 @@ The valid lengths are $$3, 5, 6, 8, 10$$, resulting in a total count of $$5$$.
 
 ---
 
-### 🕒 Time Complexity  
+### Time Complexity  
 - Each unique length is computed once, resulting in $$ O(\text{high}) $$.  
 - Space complexity: $$ O(\text{high}) $$ for the memoization table.  
 
 ---
 
-### 📚 Example Walkthrough with Optimized Solution  
+### Example Walkthrough with Optimized Solution  
 
 #### Input  
 ```python
@@ -348,11 +348,11 @@ low = 3, high = 10, zero = 2, one = 3
 
 ---
 
-### ✨ Conclusion  
+### Conclusion  
 
 - **Brute Force**: Simple but inefficient for large inputs.  
 - **Dynamic Programming**: Efficient and scalable, especially for large ranges.  
 
-This problem showcases how **recursion and memoization** can optimize solutions for combinatorial problems. 🧵 Dynamic programming reduces unnecessary computations, allowing us to handle even the largest inputs effectively. 🚀  
+This problem showcases how **recursion and memoization** can optimize solutions for combinatorial problems. Dynamic programming reduces unnecessary computations, allowing us to handle even the largest inputs effectively.  
 
-Happy coding! 😊
+Happy coding!

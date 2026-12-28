@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
+    <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("darkMode")==="disabled"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
     <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.name }} – {{ site.description }}</title>
     <link rel="icon" type="image/x-icon" href="{{ '/images/ironman.ico' | absolute_url }}" />
     {% include meta.html %}
@@ -116,6 +117,7 @@
             <a href="{{ site.baseurl }}/">Blog</a>
             <a href="{{ site.baseurl }}/categories">Categories</a>
             <a href="{{ site.baseurl }}/about">About</a>
+            <a href="https://milankacar.github.io/ai-statistics/">Book</a>
             <a href="https://milankacar.github.io/CV/">CV</a>
           </nav>
 
@@ -131,7 +133,7 @@
       </div>
     </div>
 
-    <div id="main" role="main" class="container" style="text-align: justify">
+    <div id="main" role="main" class="container">
       {{ content }}
     </div>
 
@@ -142,8 +144,6 @@
         </footer>
       </div>
     </div>
-
-    {% include analytics.html %}
 
 
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -293,7 +293,7 @@
         
         // Initialize theme + chart + giscus
         function initializeTheme() {
-          const savedMode = localStorage.getItem("darkMode") === "enabled";
+          const savedMode = localStorage.getItem("darkMode") !== "disabled";
           toggleButton.checked = savedMode;
       
           const isDarkMode = toggleButton.checked;
@@ -500,7 +500,7 @@
     <div id="cookie-consent">
       <div class="cookie-content">
         <div class="cookie-text">
-          This website uses cookies for analytics purposes. These cookies are managed by Google Analytics, not by me. 
+          This site uses Google Analytics cookies to count visits. They are set by Google, not by me. 
           <a href="#" onclick="event.preventDefault(); showPrivacyInfo();">Learn more</a>
         </div>
         <div class="cookie-buttons">

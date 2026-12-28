@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#92 2097. Valid Arrangement of Pairs 🚀🧠"
+title: "#92 2097. Valid Arrangement of Pairs"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Depth-First Search, Graph, Eulerian Circuit]
 ---
 
-Imagine arranging puzzle pieces 🔄, where each piece has a start 🟩 and an end 🟥. The challenge is to arrange them so the end of one piece perfectly matches the start of the next. Let's dive in and untangle this challenge using Eulerian paths in graph theory! 🚀
+Imagine arranging puzzle pieces , where each piece has a start and an end . The challenge is to arrange them so the end of one piece perfectly matches the start of the next. Let's dive in and untangle this challenge using Eulerian paths in graph theory!
 
 ---
 
-## 📝 **Problem Statement**  
+## **Problem Statement**  
 You are given a 2D integer array `pairs`, where each pair is represented as `[start, end]`.  
 
 A **valid arrangement** of pairs satisfies the following condition:  
@@ -25,7 +25,7 @@ Return any valid arrangement of the given pairs.
 
 ---
 
-## 💡 **Examples**  
+## **Examples**  
 
 ### **Example 1**  
 #### Input:  
@@ -73,11 +73,11 @@ pairs = [[1,2],[1,3],[2,1]]
 
 ---
 
-## 🔍 **Observations and Insights**  
+## **Observations and Insights**  
 
 This problem can be modeled as a **graph problem**:  
-1. Each number is a **node** 🟢.  
-2. Each pair is a **directed edge** 🔄 between two nodes.  
+1. Each number is a **node** .  
+2. Each pair is a **directed edge** between two nodes.  
 
 The goal is to find an **Eulerian path**, a path that visits every edge exactly once in a directed graph.
 
@@ -87,9 +87,9 @@ Certainly! Let’s delve deeper into the **approach to solving the problem** to 
 
 ---
 
-## 🚀 **Approach to the Solution**
+## **Approach to the Solution**
 
-### 1️⃣ **Understanding the Problem**  
+### 1**Understanding the Problem**  
 
 At its core, the problem requires arranging pairs such that the **end** value of one pair matches the **start** value of the next.  
 - Each pair can be visualized as a **directed edge** in a graph.  
@@ -99,7 +99,7 @@ This insight transforms the problem into finding an **Eulerian path**, a classic
 
 ---
 
-### 2️⃣ **Eulerian Path Basics**  
+### 2**Eulerian Path Basics**  
 
 An **Eulerian path** is a path in a graph that visits every edge exactly once. For a directed graph, an Eulerian path exists if:  
 1. At most one vertex (node) has an **out-degree** that exceeds its **in-degree** by 1. This is the **start node**.  
@@ -112,7 +112,7 @@ An **Eulerian path** is a path in a graph that visits every edge exactly once. F
 
 ---
 
-### 3️⃣ **Building the Graph**
+### 3**Building the Graph**
 
 The first step is to represent the input pairs as a directed graph:  
 - Each unique number in the pairs becomes a **node**.  
@@ -139,7 +139,7 @@ For $$ pairs = [[5,1],[4,5],[11,9],[9,4]] $$:
 
 ---
 
-### 4️⃣ **Finding the Start Node**
+### 4**Finding the Start Node**
 
 After constructing the graph, determine the **start node** for the Eulerian path:  
 - Iterate over all nodes in the graph.  
@@ -153,7 +153,7 @@ For $$ pairs = [[5,1],[4,5],[11,9],[9,4]] $$:
 
 ---
 
-### 5️⃣ **Constructing the Path (Hierholzer’s Algorithm)**
+### 5**Constructing the Path (Hierholzer’s Algorithm)**
 
 With the start node identified, use **Hierholzer’s Algorithm** to find the Eulerian path:  
 - Start from the identified node.  
@@ -166,14 +166,14 @@ With the start node identified, use **Hierholzer’s Algorithm** to find the Eul
 
 ---
 
-### 6️⃣ **Reversing the Path**
+### 6**Reversing the Path**
 
 Since Hierholzer’s Algorithm appends nodes in reverse order (from dead ends to the starting node):  
 - Reverse the path at the end to get the correct sequence.  
 
 ---
 
-### 7️⃣ **Transforming the Path into Pairs**
+### 7**Transforming the Path into Pairs**
 
 The final step is to convert the list of nodes into pairs.  
 - Iterate through consecutive nodes in the path and form pairs:  
@@ -183,7 +183,7 @@ The final step is to convert the list of nodes into pairs.
 
 ---
 
-### 🔍 **Detailed Example Walkthrough**
+### **Detailed Example Walkthrough**
 
 Let’s revisit an example to apply these steps.
 
@@ -239,7 +239,7 @@ $$
 
 ---
 
-### 🔑 **Key Insights for Optimization**
+### **Key Insights for Optimization**
 
 1. **Adjacency List Efficiency**:  
    - Use a deque for adjacency lists to ensure $$ O(1) $$ complexity for popping edges during traversal.  
@@ -252,7 +252,7 @@ $$
 
 ---
 
-## 🛠️ **Solution**  
+## **Solution**  
  
 The basic solution focuses on:  
 1. Building a graph.  
@@ -262,7 +262,7 @@ The basic solution focuses on:
 
 ### **Python Code**  
 
-### 🛠️ **Python Implementation in Detail**
+### **Python Implementation in Detail**
 
 We will now dive deep into the Python implementation of the solution, covering all steps thoroughly. Each part of the implementation will be explained with its purpose and how it connects to the overall logic of finding a valid arrangement of pairs.
 
@@ -431,17 +431,17 @@ def validArrangement(pairs):
 
 ---
 
-### ⏱ **Time Complexity**  
+### **Time Complexity**  
 - **Graph Construction**: $$ O(E) $$, where $$ E $$ is the number of edges (pairs).  
 - **Eulerian Path Construction**: $$ O(E) $$.  
 - **Overall**: $$ O(E) $$.  
 
-### 🔧 **Space Complexity**  
+### **Space Complexity**  
 - Adjacency list storage: $$ O(V + E) $$, where $$ V $$ is the number of unique nodes.  
 
 ---
 
-## 🔎 **Example Walkthrough**  
+## **Example Walkthrough**  
 
 Let’s walk through a more detailed example with a larger graph and higher numbers to better illustrate the solution process.
 
@@ -536,7 +536,7 @@ Result:
 
 ---
 
-### 🔑 **Edge Cases**  
+### **Edge Cases**  
 1. **Single Pair:**  
    Input: `pairs = [[1, 2]]`  
    Output: `[[1, 2]]`  
@@ -553,5 +553,5 @@ Result:
 
 ---
 
-## 📈 **Conclusion**  
-This problem beautifully merges graph theory 🎓 with algorithmic problem-solving! By recognizing the structure as a graph and leveraging Eulerian paths, we solve the problem efficiently 🚀. Eulerian path problems like this are highly applicable in network routing 🌐, DNA sequencing 🧬, and more. Keep practicing and unravel the power of graph theory! 🌟
+## **Conclusion**  
+This problem beautifully merges graph theory with algorithmic problem-solving! By recognizing the structure as a graph and leveraging Eulerian paths, we solve the problem efficiently . Eulerian path problems like this are highly applicable in network routing , DNA sequencing , and more. Keep practicing and unravel the power of graph theory!

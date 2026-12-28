@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#53 📂✨ 1233. Remove Sub-Folders from the Filesystem 🧠🚀"
+title: "#53 1233. Remove Sub-Folders from the Filesystem"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, String, Depth-First Search, Trie]
 ---
 
-Managing files can be a hassle, especially when we want to clean up our directory structure! This problem is all about identifying and removing redundant sub-folders in a list. Let’s explore the problem and find out how to tackle it efficiently. 😊
+Managing files can be a hassle, especially when we want to clean up our directory structure! This problem is all about identifying and removing redundant sub-folders in a list. Let’s explore the problem and find out how to tackle it efficiently.
 
 ---
 
-### Problem Statement 💼
+### Problem Statement
 
 We’re given a list of folders as `folder`, and our task is to remove all sub-folders from this list. A **sub-folder** of `folder[j]` is any folder that starts with `folder[j]` and has an additional sub-path following it.
 
@@ -22,7 +22,7 @@ We’re given a list of folders as `folder`, and our task is to remove all sub-f
 
 After removing all sub-folders, we return the list of folders in any order.
 
-#### Constraints 📋
+#### Constraints
 
 - `1 <= folder.length <= 4 * 10^4`
 - `2 <= folder[i].length <= 100`
@@ -31,7 +31,7 @@ After removing all sub-folders, we return the list of folders in any order.
 
 ---
 
-### Examples 🌟
+### Examples
 
 #### Example 1
 
@@ -51,11 +51,11 @@ After removing all sub-folders, we return the list of folders in any order.
 
 ---
 
-### Solution Approaches 🔍
+### Solution Approaches
 
 Our goal is to identify and remove sub-folders, and this requires efficiently sorting and traversing the folder paths to spot and filter out these sub-folders.
 
-### Initial Approach 🛠️ (Using Sorting)
+### Initial Approach (Using Sorting)
 
 1. **Sort the Folders Alphabetically**: Sorting the list alphabetically lets us group sub-folders right next to their parent folders. For example, sorting `["/a", "/a/b", "/c/d", "/c/f"]` places `"/a/b"` directly after `"/a"`.
   
@@ -63,7 +63,7 @@ Our goal is to identify and remove sub-folders, and this requires efficiently so
     - For each folder, if it’s not a sub-folder of the previous folder in our results, we add it to the results.
     - We check if a folder is a sub-folder by ensuring the current path starts with the last added folder path plus a `'/'`.
 
-#### Code Implementation 🖥️
+#### Code Implementation
 
 ```python
 def removeSubfolders(folder):
@@ -80,14 +80,14 @@ def removeSubfolders(folder):
     return result
 ```
 
-#### Complexity Analysis ⏱️
+#### Complexity Analysis
 
 - **Time Complexity**: Sorting takes \(O(N \log N)\), and iterating through the list takes \(O(N)\), making it \(O(N \log N)\) in total.
 - **Space Complexity**: The result list requires \(O(N)\) additional space.
 
 ---
 
-### Optimized Solution 🚀 (Using a Trie)
+### Optimized Solution (Using a Trie)
 
 While the sorting approach is solid, a **Trie (prefix tree)** can help us manage the folder hierarchy directly and avoid sub-folder checks by design. Here’s how:
 
@@ -99,7 +99,7 @@ While the sorting approach is solid, a **Trie (prefix tree)** can help us manage
 
 3. **Extract Results from the Trie**: Once the Trie is built, traverse it to gather only the folders, ignoring sub-folders by structure.
 
-#### Code Implementation 🖥️
+#### Code Implementation
 
 ```python
 class TrieNode:
@@ -130,14 +130,14 @@ def removeSubfolders(folder):
     return result
 ```
 
-#### Complexity Analysis ⏱️
+#### Complexity Analysis
 
 - **Time Complexity**: Building and querying the Trie takes \(O(N \cdot M)\), where \(M\) is the maximum length of the folder path.
 - **Space Complexity**: The Trie requires \(O(N \cdot M)\) space for storing all unique folder paths.
 
 ---
 
-### Walkthrough Example 🏃
+### Walkthrough Example
 
 Let’s go through Example 1 with both approaches:
 
@@ -168,6 +168,6 @@ Let’s go through Example 1 with both approaches:
 
 ---
 
-### Conclusion 🎉
+### Conclusion
 
 Both methods achieve the desired outcome by efficiently eliminating sub-folders, and each has its unique advantages. The sorting-based solution is intuitive and straightforward, making it an excellent choice for simpler cases. The Trie approach, though more complex, shines with its precise handling of folder hierarchy, offering potential advantages in managing deep or complex directory structures.

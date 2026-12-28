@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#85 📈 1975. Maximum Matrix Sum 🚀🧠"
+title: "#85 1975. Maximum Matrix Sum"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Greedy, Matrix]
 ---
 
-Have you ever worked with numbers in a matrix and wondered how to manipulate them for maximum value? 💭 This problem lets us explore a fascinating technique where flipping the signs of adjacent numbers helps us maximize the total matrix sum. Intriguing, right? Let's dive into the mechanics, supported by plenty of explanations, examples, and edge cases to make sure you master it! 🚀✨  
+Have you ever worked with numbers in a matrix and wondered how to manipulate them for maximum value? This problem lets us explore a fascinating technique where flipping the signs of adjacent numbers helps us maximize the total matrix sum. Intriguing, right? Let's dive into the mechanics, supported by plenty of explanations, examples, and edge cases to make sure you master it!  
 
 ---
 
-### **The Problem in Simple Terms 📝**  
+### **The Problem in Simple Terms **  
 
 You are given an $$ n \times n $$ matrix where each element is an integer. You can perform the following operation as many times as you like:  
 
@@ -20,7 +20,7 @@ Your task is to find the **maximum possible sum** of the matrix after optimally 
 
 ---
 
-### Why is This Problem Tricky? 🤔  
+### Why is This Problem Tricky?  
 
 At first glance, flipping adjacent numbers might seem overwhelming because of the many combinations possible.  
 - Which numbers should you flip?  
@@ -31,7 +31,7 @@ This problem challenges us to **think logically and strategically**. We need to 
 
 ---
 
-### **Key Observations 🔍**  
+### **Key Observations **  
 
 Before jumping to a solution, let's break down some critical insights:  
 
@@ -61,7 +61,7 @@ To deal with this, we need to minimize the penalty from this one unavoidable neg
 
 ---
 
-### **The Plan to Solve It 🚀**  
+### **The Plan to Solve It **  
 
 1. Calculate the **sum of absolute values** of all elements. This gives us the maximum theoretical sum.  
 2. Count the total number of negative elements.  
@@ -75,7 +75,7 @@ This approach works because it balances the number of flips needed while ensurin
 
 ---
 
-### **Implementation in Python 💻**  
+### **Implementation in Python **  
 
 Here’s how the solution looks in Python:  
 
@@ -105,7 +105,7 @@ def maxMatrixSum(matrix):
 
 ---
 
-### **Step-by-Step Walkthrough 🛠️**  
+### **Step-by-Step Walkthrough **  
 
 Let’s break it down with **Example 1**:  
 
@@ -164,7 +164,7 @@ $$
 
 ---
 
-### **Edge Cases 🧩**  
+### **Edge Cases **  
 
 1. **All Positives**  
    Input:  
@@ -192,15 +192,15 @@ $$
 
 ---
 
-### **Complexity Analysis ⏱️**  
+### **Complexity Analysis **  
 
 - **Time Complexity**: $$ O(n^2) $$ — Traverse each element in the $$ n \times n $$ matrix.  
 - **Space Complexity**: $$ O(1) $$ — Only constants are used.  
 
 ---
 
-### **Conclusion 🎉**  
+### **Conclusion **  
 
 This problem beautifully illustrates how mathematical insight can simplify what seems like a complex task. By focusing on the **absolute sum**, **negative counts**, and **smallest values**, we crafted an efficient solution with just one traversal of the matrix.  
 
-Matrix manipulation problems like this sharpen your problem-solving skills and prepare you for more advanced challenges. Keep coding and conquering! 🚀
+Matrix manipulation problems like this sharpen your problem-solving skills and prepare you for more advanced challenges. Keep coding and conquering!

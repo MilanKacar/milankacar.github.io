@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#11 731. My Calendar II 🚀"
+title: "#11 731. My Calendar II"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Binary Search, Design, Segment Tree, Prefix Sum, Ordered Set]
@@ -8,7 +8,7 @@ tags: [Array, Binary Search, Design, Segment Tree, Prefix Sum, Ordered Set]
 
 In this post, we will tackle the problem of implementing a **calendar** that allows booking events without causing a **triple booking**. After exploring a basic solution, we'll introduce an **optimized solution using a sweep line algorithm** to improve efficiency for large datasets. Let’s dive in!
 
-## 📋 Problem Statement
+## Problem Statement
 
 You are implementing a program to use as your calendar. We can add a new event if adding the event will not cause a **triple booking**.
 
@@ -19,7 +19,7 @@ Implement the `MyCalendarTwo` class:
 - `MyCalendarTwo()`: Initializes the calendar object.
 - `boolean book(int start, int end)`: Returns `true` if the event can be added to the calendar successfully without causing a triple booking. Otherwise, return `false` and do not add the event.
 
-### 💡 Example 1:
+### Example 1:
 ```text
 Input: ["MyCalendarTwo", "book", "book", "book", "book", "book", "book"]
        [[], [10, 20], [50, 60], [10, 40], [5, 15], [5, 10], [25, 55]]
@@ -36,7 +36,7 @@ Explanation:
 
 ---
 
-## 🐢 Basic Solution
+## Basic Solution
 
 A **basic approach** is to maintain two lists: one for **single bookings** and another for **double bookings**. Each time we try to book an event, we check if it would overlap with any existing **double-booked** intervals. If not, we update the list of **double bookings** with any overlaps from **single bookings**.
 
@@ -64,7 +64,7 @@ class MyCalendarTwo:
         return True
 ```
 
-### 🕰️ Time Complexity
+### Time Complexity
 
 - Each booking requires checking overlap with both single and double bookings, leading to **O(n²)** time complexity after `n` bookings.
 
@@ -72,16 +72,16 @@ This approach works for small inputs but becomes inefficient as the number of ev
 
 ---
 
-## ⚡ Optimized Solution: Using a Sweep Line Algorithm
+## Optimized Solution: Using a Sweep Line Algorithm
 
 To improve efficiency, we can use a **sweep line algorithm**. The idea is to increment and decrement counters at the start and end of each event. By tracking how many events are overlapping at any moment, we can detect triple bookings in **O(n log n)** time.
 
-### Optimized Approach 💡
+### Optimized Approach
 
 1. **Track Events Using Counters**: For each new booking, we increment the counter at the start and decrement at the end.
 2. **Detect Triple Bookings**: As we sweep through the sorted events, we ensure that no moment has three overlapping events.
 
-### 🚀 Code Implementation
+### Code Implementation
 
 ```python
 from sortedcontainers import SortedDict
@@ -119,21 +119,21 @@ class MyCalendarTwo:
 
 ---
 
-## 🕰️ Time Complexity of Optimized Solution
+## Time Complexity of Optimized Solution
 
 - **Insertion and Search**: Both operations take **O(log n)** due to the sorted data structure (`SortedDict`).
 - **Overall Complexity**: Since each booking operation is **O(log n)**, for `n` bookings, the total time complexity is **O(n log n)**.
 
 ---
 
-## 📝 Conclusion
+## Conclusion
 
-### 🐢 Basic Solution:
+### Basic Solution:
 - **Time Complexity**: O(n²)  
   Simple but inefficient for larger datasets.
 
-### ⚡ Optimized Solution (Using Sweep Line):
+### Optimized Solution (Using Sweep Line):
 - **Time Complexity**: O(n log n)  
   By tracking events using a sweep line algorithm, we can efficiently detect overlaps, making this solution much more suitable for large datasets.
 
-The optimized solution significantly reduces the complexity, making it ideal for handling a large number of bookings. When working with performance-critical applications, it’s crucial to choose the right approach to ensure scalability. Happy coding! 😄
+The optimized solution significantly reduces the complexity, making it ideal for handling a large number of bookings. When working with performance-critical applications, it’s crucial to choose the right approach to ensure scalability. Happy coding!

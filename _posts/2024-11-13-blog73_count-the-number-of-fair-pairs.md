@@ -1,17 +1,17 @@
 ---
 layout: post  
-title: "#73 🧮 2563. Count the Number of Fair Pairs 🧠🚀"  
+title: "#73 2563. Count the Number of Fair Pairs "  
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Two Pointers, Binary Search, Sorting]
 date: 2024-11-13
 ---
 
-Counting pairs 🧮 in an array that meet specific conditions can be quite tricky—especially when large numbers are involved! In this post, we'll dive into finding *fair pairs* where the sum of two elements falls within a given range. With sorted arrays and two-pointer techniques, we'll show how to do this efficiently!
+Counting pairs in an array that meet specific conditions can be quite tricky—especially when large numbers are involved! In this post, we'll dive into finding *fair pairs* where the sum of two elements falls within a given range. With sorted arrays and two-pointer techniques, we'll show how to do this efficiently!
 
 ---
 
-### Problem Statement 📝
+### Problem Statement
 
 Given:
 - A **0-indexed integer array** `nums` of size `n`.
@@ -44,13 +44,13 @@ Explanation: There is a single fair pair: (2,3).
 
 ---
 
-### Solution Approach 💡
+### Solution Approach
 
-#### 1. Brute Force (Basic Solution) 🔍
+#### 1. Brute Force (Basic Solution)
 
 The simplest way to solve this problem is by checking every possible pair `(i, j)` in the array to see if they form a fair pair. This approach is straightforward but inefficient for large inputs due to a time complexity of `O(n^2)`.
 
-#### Brute Force Solution 🔧
+#### Brute Force Solution
 Here's a basic implementation of this brute-force approach:
 
 ```python
@@ -64,18 +64,18 @@ def count_fair_pairs(nums, lower, upper):
     return count
 ```
 
-#### Complexity Analysis 🕰️
+#### Complexity Analysis
 - **Time Complexity**: `O(n^2)`, as it involves iterating over all pairs in `nums`.
 - **Space Complexity**: `O(1)`, since we're using only a few extra variables.
 
-#### Why Brute Force is Inefficient 🔍
+#### Why Brute Force is Inefficient
 While the brute-force solution works fine for small arrays, it will quickly become slow for large inputs due to the `O(n^2)` complexity. Given that `n` can be up to `10^5`, this approach would result in over `10^10` operations—unacceptable for competitive programming.
 
 ---
 
-### Optimized Solution 💡
+### Optimized Solution
 
-#### Step-by-Step Explanation 🔍
+#### Step-by-Step Explanation
 
 To reduce the time complexity, let's leverage **sorting** and the **two-pointer technique**. By sorting the array, we can efficiently find pairs that meet the condition using two pointers.
 
@@ -86,7 +86,7 @@ To reduce the time complexity, let's leverage **sorting** and the **two-pointer 
 3. **Binary Search for Bounds**:
    - For each `nums[i]`, use binary search to locate the range of values that form a fair pair with `nums[i]`.
 
-#### Optimized Code Implementation 🧑‍💻
+#### Optimized Code Implementation
 
 Here’s how we implement this in Python:
 
@@ -113,18 +113,18 @@ def count_fair_pairs(nums, lower, upper):
     return count
 ```
 
-#### Complexity Analysis 🕰️
+#### Complexity Analysis
 
 - **Time Complexity**: `O(n log n)` for sorting + `O(n log n)` for binary searching within each iteration. This gives a total complexity of `O(n log n)`.
 - **Space Complexity**: `O(1)` if sorting is done in place, or `O(n)` if using additional space for sorted elements.
 
-#### Why This Solution is Efficient 🌟
+#### Why This Solution is Efficient
 
 The use of binary search and sorting allows us to drastically reduce the number of comparisons needed. By only checking within a limited range defined by `lower` and `upper`, we avoid unnecessary operations.
 
 ---
 
-### Example Walkthrough 📚
+### Example Walkthrough
 
 Let's walk through an example with a high number count to understand how the optimized solution works:
 
@@ -140,7 +140,7 @@ Input: nums = [2, 3, 6, 8, 12, 15], lower = 10, upper = 18
 
 ---
 
-### Edge Cases 🧪
+### Edge Cases
 
 1. **Single Element**: If `n = 1`, no pairs can be formed, so return `0`.
 2. **All Elements Same**: If `nums` contains identical values, the algorithm should still count pairs within `lower` and `upper`.
@@ -149,7 +149,7 @@ Input: nums = [2, 3, 6, 8, 12, 15], lower = 10, upper = 18
 
 ---
 
-### Conclusion 🎉
+### Conclusion
 
 In this post, we explored two approaches to solving **LeetCode Problem #2563: "Count the Number of Fair Pairs"**:
 - A **brute-force solution** that checks all pairs but has an impractical time complexity for large inputs.

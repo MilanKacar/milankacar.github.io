@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#90 🚧 2290. Minimum Obstacle Removal to Reach Corner 🚀🧠"
+title: "#90 2290. Minimum Obstacle Removal to Reach Corner"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Array, Breadth-First Search, Graph, Heap (Priority Queue), Matrix, Shortest Path]
 ---
 
-In this blog post, we'll tackle **LeetCode #2290: Minimum Obstacle Removal to Reach Corner**, an exciting graph-based problem that tests our algorithmic skills! We'll go step-by-step, exploring the problem statement, understanding the examples, diving into solutions, and optimizing our approach. Let's remove those obstacles and get coding! 💪✨
+In this blog post, we'll tackle **LeetCode #2290: Minimum Obstacle Removal to Reach Corner**, an exciting graph-based problem that tests our algorithmic skills! We'll go step-by-step, exploring the problem statement, understanding the examples, diving into solutions, and optimizing our approach. Let's remove those obstacles and get coding!
 
 ---
 
-### Problem Statement 🧩
+### Problem Statement
 
 We are given a 2D grid `grid` of size `m x n`, where each cell can either be:
 - **`0` (empty cell)**, allowing free movement, or
@@ -23,7 +23,7 @@ You can move:
 
 ---
 
-### Examples 📝
+### Examples
 
 #### Example 1:
 **Input:**  
@@ -50,7 +50,7 @@ You can move:
 
 ---
 
-### Constraints ⚙️
+### Constraints
 
 - $$ 1 \leq m, n \leq 10^5 $$
 - $$ 2 \leq m \cdot n \leq 10^5 $$
@@ -59,7 +59,7 @@ You can move:
 
 ---
 
-### Edge Cases 🔍
+### Edge Cases
 
 1. **Smallest Grid:**  
    A 2x2 grid with no obstacles:  
@@ -80,13 +80,13 @@ You can move:
 
 ---
 
-### Approach to the Solution 🚀
+### Approach to the Solution
 
 This problem challenges us to navigate from the top-left to the bottom-right corner of a grid while removing as few obstacles as possible. To design an effective solution, we must carefully model the problem, choose the right algorithm, and handle large input sizes efficiently. Let’s explore the key ideas step by step.
 
 ---
 
-### 1️⃣ Modeling the Problem as a Graph 🌐
+### 1Modeling the Problem as a Graph
 
 The **grid** can be visualized as a **graph**, where:
 - **Nodes** represent the individual cells of the grid.
@@ -103,7 +103,7 @@ This is not a standard **unweighted shortest path** problem, so algorithms like 
 
 ---
 
-### 2️⃣ Why Not Use Standard BFS? 🤔
+### 2Why Not Use Standard BFS?
 
 In a standard BFS:
 - Each node is processed once, and all adjacent nodes are visited without considering edge weights.
@@ -119,7 +119,7 @@ To account for weights, we need a strategy that:
 
 ---
 
-### 3️⃣ Choosing the Right Algorithm 🚀
+### 3Choosing the Right Algorithm
 
 Two algorithms can efficiently solve this problem:
 
@@ -147,7 +147,7 @@ However, **0-1 BFS** is faster in this specific problem because it leverages the
 
 ---
 
-### 4️⃣ Implementing 0-1 BFS 🏃‍♂️
+### 4Implementing 0-1 BFS
 
 #### Core Idea of 0-1 BFS:
 1. Start with the top-left corner `(0, 0)` and initialize its cost as `0`.
@@ -167,7 +167,7 @@ However, **0-1 BFS** is faster in this specific problem because it leverages the
 
 ---
 
-### 5️⃣ Complexity Analysis 🔬
+### 5Complexity Analysis
 
 Let’s analyze why this approach is efficient:
 
@@ -186,7 +186,7 @@ Let’s analyze why this approach is efficient:
 
 ---
 
-### 6️⃣ Adapting for Dijkstra’s Algorithm 🏗️
+### 6Adapting for Dijkstra’s Algorithm
 
 If we were to use **Dijkstra’s Algorithm** instead of 0-1 BFS:
 1. Replace the **deque** with a **priority queue** (min-heap).
@@ -203,7 +203,7 @@ If we were to use **Dijkstra’s Algorithm** instead of 0-1 BFS:
 
 ---
 
-### 7️⃣ Handling Edge Cases ⚠️
+### 7Handling Edge Cases
 
 To ensure robustness, the algorithm must handle edge cases, such as:
 1. **No Obstacles:**  
@@ -220,7 +220,7 @@ To ensure robustness, the algorithm must handle edge cases, such as:
 
 ---
 
-### Summary of Approaches 💡
+### Summary of Approaches
 
 | **Algorithm**          | **Strengths**                                   | **Weaknesses**                       |
 |-------------------------|------------------------------------------------|--------------------------------------|
@@ -231,9 +231,9 @@ For this problem, **0-1 BFS** is the clear winner due to its efficiency and suit
 
 ---
 
-### Solution 💡
+### Solution
 
-#### Optimized Solution: Using 0-1 BFS 🏃‍♂️
+#### Optimized Solution: Using 0-1 BFS
 
 **Why 0-1 BFS?**  
 In this approach:
@@ -243,25 +243,25 @@ In this approach:
 
 ---
 
-### Python Implementation 🐍
+### Python Implementation
 
-### 🐍 Python Implementation: Bringing It to Life! 🚀
+### Python Implementation: Bringing It to Life!
 
 Implementing the solution in Python requires careful attention to both clarity and efficiency. We’ll focus on **0-1 BFS** as it is more efficient for this problem. Below is a detailed explanation of the code, followed by the complete implementation.
 
 ---
 
-### 🔧 Step-by-Step Python Implementation
+### Step-by-Step Python Implementation
 
-#### 1️⃣ **Initialization**
+#### 1**Initialization**
 - Import necessary modules, such as `deque` from `collections` for the BFS queue.
 - Define a `directions` array to facilitate exploring the four possible moves (up, down, left, right).
 
-#### 2️⃣ **Using a Deque for 0-1 BFS**
+#### 2**Using a Deque for 0-1 BFS**
 - Initialize the deque with the starting cell `(0, 0)` and an initial cost of `0`.
 - Use a 2D `cost` array to track the minimum cost of reaching each cell. Initialize it with infinity (`float('inf')`) except for the starting cell, which has a cost of `0`.
 
-#### 3️⃣ **Processing the Deque**
+#### 3**Processing the Deque**
 - While the deque is not empty:
   1. Pop the cell at the front of the deque.
   2. Explore all four neighbors of the current cell.
@@ -269,15 +269,15 @@ Implementing the solution in Python requires careful attention to both clarity a
      - If the cell is `0`, append it to the **front** of the deque.
      - If the cell is `1`, append it to the **back** of the deque.
 
-#### 4️⃣ **Termination**
+#### 4**Termination**
 - The loop ends when all reachable cells are processed. The value at the bottom-right corner `(m-1, n-1)` in the `cost` array gives the result.
 
-#### 5️⃣ **Edge Cases**
+#### 5**Edge Cases**
 - Handle edge cases like grids with no obstacles, grids with only one cell, or completely blocked grids.
 
 ---
 
-### 💻 Python Implementation
+### Python Implementation
 
 ```python
 from collections import deque
@@ -322,7 +322,7 @@ def minimumObstacles(grid):
 
 ---
 
-### 🚀 Example Walkthrough: Step-by-Step
+### Example Walkthrough: Step-by-Step
 
 Let’s walk through an example using the function:
 
@@ -370,7 +370,7 @@ After processing all cells:
 
 ---
 
-### 🛠️ Optimizations and Scalability
+### Optimizations and Scalability
 
 1. **Memory Management:**
    - Instead of maintaining a full `costs` array, use a dictionary to store only the cells that are visited.
@@ -383,7 +383,7 @@ After processing all cells:
 
 ---
 
-### Example Walkthrough 🎯
+### Example Walkthrough
 
 #### Input:
 `grid = [[0, 1, 1], [1, 1, 0], [1, 1, 0]]`
@@ -418,7 +418,7 @@ Continue until `(2, 2)` is reached with cost `2`.
 
 ---
 
-### Complexity Analysis 🔬
+### Complexity Analysis
 
 - **Time Complexity:**  
   $$ O(m \cdot n) $$, as each cell is processed at most twice (once for cost $$ 0 $$, once for cost $$ 1 $$).
@@ -428,7 +428,7 @@ Continue until `(2, 2)` is reached with cost `2`.
 
 ---
 
-### Conclusion 🎉
+### Conclusion
 
 - This problem showcases the power of **graph traversal** techniques like **0-1 BFS**.  
 - It emphasizes the importance of efficient algorithms for large-scale problems.  

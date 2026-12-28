@@ -1,21 +1,21 @@
 ---
 layout: post  
-title: "#81 📏🧮 2516. Take K of Each Character From Left and Right 🧠🚀" 
+title: "#81 2516. Take K of Each Character From Left and Right " 
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [HashTable, String, Sliding Window]
 ---
 
-Dealing with constraints in strings can feel like a balancing act! 🧩 In LeetCode problem **#2516: Take K of Each Character From Left and Right**, the challenge is to efficiently remove characters from the edges of a string while ensuring at least `k` occurrences of `'a'`, `'b'`, and `'c'` remain. Using the **sliding window technique**, we’ll determine the **minimum time required** to achieve this. Ready to dive into a smart and efficient solution? Let’s go! 🚀
+Dealing with constraints in strings can feel like a balancing act! In LeetCode problem **#2516: Take K of Each Character From Left and Right**, the challenge is to efficiently remove characters from the edges of a string while ensuring at least `k` occurrences of `'a'`, `'b'`, and `'c'` remain. Using the **sliding window technique**, we’ll determine the **minimum time required** to achieve this. Ready to dive into a smart and efficient solution? Let’s go!
 
 
-### **🚀 Problem Description**
+### **Problem Description**
 
 You are given a string `s` containing only the characters `'a'`, `'b'`, and `'c'`, along with a non-negative integer `k`. The goal is to find the **minimum number of minutes** required to remove characters such that at least `k` instances of each character (`'a'`, `'b'`, `'c'`) remain in the string. 
 
 You can only remove **one character per minute**, and the removal must be either from the **leftmost** or the **rightmost** side of the string. If it is **impossible** to meet the condition, return `-1`.
 
-### **🛠️ Problem Details**  
+### **Problem Details**  
 
 - **Difficulty:** Medium  
 - **Tags:** Hash Table, String, Sliding Window  
@@ -23,14 +23,14 @@ You can only remove **one character per minute**, and the removal must be either
 
 ---
 
-### 🧐 **Key Intuition**
+### **Key Intuition**
 
 To efficiently solve this problem, we use the **sliding window technique**. The main idea is to determine the **smallest window** that can be removed from the string while still ensuring at least `k` instances of `'a'`, `'b'`, and `'c'` remain. This leads us to the answer by computing:
 \[
 \text{Answer} = \text{Length of } s - \text{Size of the largest valid window found.}
 \]
 
-### 🔑 **Steps to Solve**
+### **Steps to Solve**
 1. **Character Counting:** Use a frequency counter to track occurrences of `'a'`, `'b'`, and `'c'`. If any character has fewer than `k` instances initially, the answer is immediately `-1`.
 
 2. **Sliding Window:** Identify the largest contiguous substring (or "window") that can be removed from `s`, leaving enough characters of `'a'`, `'b'`, and `'c'` outside the window to satisfy the condition.
@@ -41,7 +41,7 @@ To efficiently solve this problem, we use the **sliding window technique**. The 
 
 ---
 
-### 🔧 **Algorithm Implementation**
+### **Algorithm Implementation**
 
 Here's a Python implementation of the above approach using the **sliding window** method:
 
@@ -81,7 +81,7 @@ class Solution:
 
 ---
 
-### 🛠 **Example Walkthrough**
+### **Example Walkthrough**
 
 Let’s work through an example step-by-step to fully understand the solution.
 
@@ -120,7 +120,7 @@ Let’s work through an example step-by-step to fully understand the solution.
 
 ---
 
-### 🔬 **Complexity Analysis**
+### **Complexity Analysis**
 
 1. **Time Complexity:**  
    - The outer loop iterates over the string once (`O(n)`).
@@ -133,14 +133,14 @@ Let’s work through an example step-by-step to fully understand the solution.
 
 ---
 
-### 🌟 **Advantages of the Sliding Window Approach**
+### **Advantages of the Sliding Window Approach**
 
 - **Efficiency:** Linear time complexity ensures the solution scales well with longer strings.
 - **Dynamic Adjustment:** The two-pointer technique dynamically adjusts the boundaries of the removable window, ensuring minimal removals.
 
 ---
 
-### 🧮 **Edge Cases**
+### **Edge Cases**
 
 1. **Insufficient Characters:**  
    Input: `s = "aabbcc", k = 3`  
@@ -156,6 +156,6 @@ Let’s work through an example step-by-step to fully understand the solution.
 
 ---
 
-### 💡 **Conclusion**
+### **Conclusion**
 
 The sliding window method offers a **clean and efficient** solution to this problem, focusing on the key task of finding the largest valid removable window. With **O(n)** time complexity, it performs well on large inputs and handles edge cases gracefully. This approach demonstrates the power of dynamic window adjustment in solving substring problems efficiently.

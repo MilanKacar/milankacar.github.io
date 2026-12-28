@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "#12 Tackling DataLemur SQL Challenges for Data Science Interviews 🧠💡"
+title: "#12 Tackling DataLemur SQL Challenges for Data Science Interviews"
 categories: [Data Science]
 difficulty: Medium
 ---
 
-Mastering SQL is a crucial skill for data science interviews. Today, we’re diving into three SQL challenges from **DataLemur**. These problems not only help you sharpen your SQL skills but also give you practical insights into real-world data science scenarios. Let’s explore the solutions! 🚀
+Mastering SQL is a crucial skill for data science interviews. Today, we’re diving into three SQL challenges from **DataLemur**. These problems not only help you sharpen your SQL skills but also give you practical insights into real-world data science scenarios. Let’s explore the solutions!
 
 ---
 
-### 1. Histogram of Tweets [Twitter SQL Interview Question] 🐦
+### 1. Histogram of Tweets [Twitter SQL Interview Question]
 
 **Description**  
 In this challenge, we need to create a histogram that shows how many tweets users posted in 2022. The goal is to group users based on their tweet count and return the number of users in each group.
@@ -77,7 +77,7 @@ ORDER BY tweet_count;
 
 ---
 
-### 2. Data Science Skills [LinkedIn SQL Interview Question] 🧑‍💻
+### 2. Data Science Skills [LinkedIn SQL Interview Question]
 
 **Description**  
 This challenge involves finding candidates who are proficient in **Python**, **Tableau**, and **PostgreSQL**. We're tasked with listing candidates who have all these skills and ordering them by candidate ID.
@@ -135,7 +135,7 @@ ORDER BY candidate_id;
 
 ---
 
-### 3. Page With No Likes [Facebook SQL Interview Question] 👍❌
+### 3. Page With No Likes [Facebook SQL Interview Question]
 
 **Description**  
 Here, we need to find Facebook pages that have received **zero** likes. The task is to return the IDs of these pages, sorted in ascending order.
@@ -189,6 +189,6 @@ ORDER BY page_id;
 
 ---
 
-### Wrapping Up 🎉
+### Wrapping Up
 
-These DataLemur SQL challenges are a great way to test your skills and prepare for data science interviews. Whether it’s creating histograms of user activity, identifying top candidates, or filtering data with joins, these exercises cover key SQL concepts. Stay tuned for more data science insights! 💪
+These DataLemur SQL challenges are a great way to test your skills and prepare for data science interviews. Whether it’s creating histograms of user activity, identifying top candidates, or filtering data with joins, these exercises cover key SQL concepts. Stay tuned for more data science insights!

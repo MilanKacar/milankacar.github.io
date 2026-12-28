@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#27 2696. Minimum String Length After Removing Substrings 🧠🚀"
+title: "#27 2696. Minimum String Length After Removing Substrings"
 categories: [LeetCode, Programming]
 difficulty: Easy
 tags: [String, Stack, Simulation]
@@ -10,7 +10,7 @@ Given a string consisting of only uppercase English letters, we need to repeated
 
 ---
 
-### Problem Statement 📋
+### Problem Statement
 You are given a string `s` containing only uppercase English letters. You can perform an operation to remove any occurrence of the substrings "AB" or "CD". The string concatenates after each removal, and new "AB" or "CD" substrings may appear.
 
 You need to return the minimum length of the resulting string.
@@ -32,13 +32,13 @@ You need to return the minimum length of the resulting string.
 
 ---
 
-### Solution 💡
+### Solution
 
 We can solve this problem using a **greedy approach** by continuously scanning the string and removing the first occurrence of either "AB" or "CD" until no more are found. Let's break it down step by step.
 
 ---
 
-### Basic Solution 🛠️
+### Basic Solution
 
 In the basic approach, we keep removing substrings "AB" and "CD" by traversing the string repeatedly until no more removals can be performed.
 
@@ -48,7 +48,7 @@ In the basic approach, we keep removing substrings "AB" and "CD" by traversing t
 3. Repeat until no more "AB" or "CD" can be removed.
 4. Return the length of the final string.
 
-#### Python Code 🐍
+#### Python Code
 ```python
 def minLength(s: str) -> int:
     while "AB" in s or "CD" in s:
@@ -59,7 +59,7 @@ def minLength(s: str) -> int:
 
 ---
 
-### Optimized Solution 🚀
+### Optimized Solution
 
 While the above solution works, we can further optimize by scanning the string only once and using a **stack** to handle the removals dynamically. The idea is to push characters to the stack and check if the top of the stack forms "AB" or "CD" with the current character. If so, pop the stack; otherwise, push the character.
 
@@ -71,7 +71,7 @@ While the above solution works, we can further optimize by scanning the string o
 3. The remaining characters in the stack form the final string.
 4. Return the stack's length.
 
-#### Python Code 🐍
+#### Python Code
 ```python
 def minLength(s: str) -> int:
     stack = []
@@ -83,14 +83,14 @@ def minLength(s: str) -> int:
     return len(stack)
 ```
 
-### Time Complexity ⏱️
+### Time Complexity
 Both the basic and optimized solutions have the same time complexity, but the optimized solution performs fewer unnecessary operations:
 
 - **Time Complexity**: O(n), where `n` is the length of the string. We either iterate through the string several times (basic approach) or only once using a stack (optimized approach).
 
 ---
 
-### Recursive Solution 🔄
+### Recursive Solution
 
 We can also solve this problem recursively by reducing the string each time we encounter "AB" or "CD." The idea is to look for these substrings, remove them, and call the function recursively on the updated string until no more removals are possible.
 
@@ -99,7 +99,7 @@ We can also solve this problem recursively by reducing the string each time we e
 2. Recursive step: Find the first occurrence of "AB" or "CD" and remove it, then recursively solve for the new string.
 3. Continue this process until we cannot find any more "AB" or "CD".
 
-#### Python Code 🐍
+#### Python Code
 ```python
 def minLength(s: str) -> int:
     # Base case: if no "AB" or "CD" is found, return the string's length
@@ -116,14 +116,14 @@ def minLength(s: str) -> int:
     return minLength(s)
 ```
 
-### Time Complexity ⏱️
+### Time Complexity
 
 - **Time Complexity**: In the worst case, we remove one "AB" or "CD" per recursive call, and each call scans through the string. So, the time complexity would be **O(n^2)**, where `n` is the length of the string.
 - **Space Complexity**: O(n), due to recursion stack space.
 
 ---
 
-### Conclusion 📝
+### Conclusion
 
 We explored several solutions to minimize the string length:
 - **Basic solution** with repeated string traversal.

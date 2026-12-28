@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#75 🔢 1574. Shortest Subarray to be Removed to Make Array Sorted 🧠🚀"  
+title: "#75 1574. Shortest Subarray to be Removed to Make Array Sorted "  
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Two Pointers, Binary Search, Stack, Monotonic Stack]
@@ -8,11 +8,11 @@ tags: [Array, Two Pointers, Binary Search, Stack, Monotonic Stack]
 
 Sorting arrays is a common requirement in computer science and forms the basis for many efficient algorithms. But what if you’re given an array that’s almost sorted? In this problem, we need to remove the **shortest contiguous subarray** to transform the remaining elements into a sorted (non-decreasing) sequence. 
 
-This problem balances logical thinking and computational efficiency. By leveraging properties of sorted subarrays and efficient merging techniques, we can achieve optimal results. Let’s dive deep into the solution while exploring the nuances of this problem! 🔍✨
+This problem balances logical thinking and computational efficiency. By leveraging properties of sorted subarrays and efficient merging techniques, we can achieve optimal results. Let’s dive deep into the solution while exploring the nuances of this problem!
 
 ---
 
-### Problem Statement 📜
+### Problem Statement
 
 > **Given** an integer array `arr`, **remove** a subarray (it can be empty) so that the remaining elements in `arr` form a non-decreasing sequence.
 >
@@ -20,7 +20,7 @@ This problem balances logical thinking and computational efficiency. By leveragi
 
 ---
 
-### 🖼️ Intuition and Approach
+### Intuition and Approach
 
 To solve this problem effectively, the key insight is:
 > After removing the subarray, the result will consist of two parts: a **prefix** and a **suffix**, where the prefix ends before the subarray, and the suffix starts after it.
@@ -40,7 +40,7 @@ Here’s how we break down the solution:
 
 ---
 
-### 🧮 Algorithm Walkthrough with Detailed Example
+### Algorithm Walkthrough with Detailed Example
 
 Let’s work through the problem step by step with **Example 1:**
 
@@ -54,10 +54,10 @@ arr = [1, 2, 3, 10, 4, 2, 3, 5]
 Starting from the first element, find the longest subarray that is non-decreasing:
 
 - Compare consecutive elements:
-  - $$1 \leq 2$$ ✅
-  - $$2 \leq 3$$ ✅
-  - $$3 \leq 10$$ ✅
-  - $$10 \nleq 4$$ ❌
+  - $$1 \leq 2$$
+  - $$2 \leq 3$$
+  - $$3 \leq 10$$
+  - $$10 \nleq 4$$
 
 The prefix is `[1, 2, 3, 10]`, which ends at index **3**.
 
@@ -65,9 +65,9 @@ The prefix is `[1, 2, 3, 10]`, which ends at index **3**.
 Starting from the last element, find the longest subarray that is non-decreasing:
 
 - Compare consecutive elements from the end:
-  - $$3 \leq 5$$ ✅
-  - $$2 \leq 3$$ ✅
-  - $$4 \nleq 2$$ ❌
+  - $$3 \leq 5$$
+  - $$2 \leq 3$$
+  - $$4 \nleq 2$$
 
 The suffix is `[3, 5]`, which starts at index **6**.
 
@@ -80,9 +80,9 @@ Now, we test various scenarios for merging the prefix and suffix:
 
 - Attempt to merge the prefix with the suffix at various points:
   - Prefix ends at index **3**; suffix starts at index **6**:
-    - Test if `arr[3] (10)` can merge with `arr[6] (3)`. ❌
+    - Test if `arr[3] (10)` can merge with `arr[6] (3)`.
     - Advance pointers to find a valid connection:
-      - Try `arr[2] (3)` with `arr[6] (3)`. ✅
+      - Try `arr[2] (3)` with `arr[6] (3)`.
       - Removal length = $$6 - 2 - 1 = 3$$.
 
 #### Result:
@@ -90,7 +90,7 @@ The minimum subarray length to remove is **3**, corresponding to removing `[10, 
 
 ---
 
-### 🔎 Edge Cases to Consider
+### Edge Cases to Consider
 
 1. **Already Sorted Array**:
    ```plaintext
@@ -121,7 +121,7 @@ The minimum subarray length to remove is **3**, corresponding to removing `[10, 
 
 ---
 
-### 🧠 Optimized Solution with Explanation
+### Optimized Solution with Explanation
 
 The optimized approach uses a two-pointer technique to merge the prefix and suffix efficiently.
 
@@ -166,7 +166,7 @@ def shortestSubarrayToRemove(arr):
 
 ---
 
-### 🚀 Enhanced Walkthrough with Large Numbers
+### Enhanced Walkthrough with Large Numbers
 
 Let’s test the solution with larger numbers:
 
@@ -189,6 +189,6 @@ Result: 2
 
 ---
 
-### 📝 Conclusion
+### Conclusion
 
-This problem showcases the power of efficient two-pointer techniques to solve array manipulation tasks. By splitting the array into a prefix and suffix and testing merges, we ensure minimal removal with $$O(n)$$ time complexity. Through careful walkthroughs and edge cases, you can master this type of problem confidently. Happy coding! 🚀
+This problem showcases the power of efficient two-pointer techniques to solve array manipulation tasks. By splitting the array into a prefix and suffix and testing merges, we ensure minimal removal with $$O(n)$$ time complexity. Through careful walkthroughs and edge cases, you can master this type of problem confidently. Happy coding!

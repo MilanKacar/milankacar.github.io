@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#91 🗺️ 2577. Minimum Time to Visit a Cell In a Grid 🚀🧠"
+title: "#91 2577. Minimum Time to Visit a Cell In a Grid"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Array, Breadth-First Search, Graph, Heap (Priority Queue), Matrix, Shortest Path]
 ---
   
-Imagine you are navigating a grid 🚦. Each cell in this grid has a "minimum unlock time," meaning you can only visit it after waiting a certain amount of time⏳. Starting from the top-left cell, your goal is to **reach the bottom-right cell** as quickly as possible while adhering to the timing rules. If no valid path exists, return `-1`.
+Imagine you are navigating a grid . Each cell in this grid has a "minimum unlock time," meaning you can only visit it after waiting a certain amount of time. Starting from the top-left cell, your goal is to **reach the bottom-right cell** as quickly as possible while adhering to the timing rules. If no valid path exists, return `-1`.
 
 ---
 
-### 📝 Problem Statement  
+### Problem Statement  
 
 You are given an **m x n grid** where:  
 - `grid[row][col]` represents the **minimum time** required to visit cell `(row, col)`.  
@@ -29,7 +29,7 @@ Your task is to return the **minimum time required** to reach the bottom-right c
 
 ---
 
-### 🧪 Examples  
+### Examples  
 
 #### Example 1:  
 
@@ -71,7 +71,7 @@ There is no valid path from the top-left to the bottom-right corner.
 
 ---
 
-### 🚀 Approach to the Solution 🚀
+### Approach to the Solution
 
 
 ### **1. Understand the Constraints**
@@ -141,15 +141,15 @@ For example:
 
 ---
 
-### 🛠️ Basic Solution  
+### Basic Solution  
 
-We can treat the grid as a **graph**, where each cell is a node, and the edges represent possible moves. The challenge is that each cell has a "waiting time"⏳. If you arrive at a cell before its unlock time, you must wait until it is accessible.  
+We can treat the grid as a **graph**, where each cell is a node, and the edges represent possible moves. The challenge is that each cell has a "waiting time". If you arrive at a cell before its unlock time, you must wait until it is accessible.  
 
-We can solve this using **Dijkstra's algorithm** 🐍 with a priority queue to always explore the shortest available path.  
+We can solve this using **Dijkstra's algorithm** with a priority queue to always explore the shortest available path.  
 
 ---
 
-### 🐍 Python Implementation 🐍
+### Python Implementation
 
 Let’s dive deeper into the Python implementation of the solution. We'll walk through the logic, the key components, and how they work together to achieve the goal of finding the minimum time to traverse the grid.
 
@@ -292,7 +292,7 @@ class Solution:
 
 ---
 
-### ⚠️ **Edge Cases**
+### **Edge Cases**
 1. **Starting Neighbors Blocked**:
    - Grid like `[[0, 3], [3, 3]]` → Should return `-1`.
 
@@ -310,23 +310,23 @@ By thoroughly testing these cases, the implementation can be validated for corre
 
 ---
 
-#### ⏳ Time Complexity  
+#### Time Complexity  
 - **Initialization**: $$O(m \cdot n)$$  
 - **Heap Operations**: $$O((m \cdot n) \cdot \log(m \cdot n))$$  
 **Total**: $$O(m \cdot n \cdot \log(m \cdot n))$$  
 
-#### 🗄️ Space Complexity  
+#### Space Complexity  
 - $$O(m \cdot n)$$ for the distance matrix and heap.  
 
 ---
 
-### ⚡ Optimized Solution  
+### Optimized Solution  
 
 The basic solution already employs an optimized approach by leveraging Dijkstra’s algorithm and minimizing redundant computations.
 
 ---
 
-### 🧮 Example Walkthrough  
+### Example Walkthrough  
 
 Let’s take a **larger and more detailed example** to illustrate the problem and solution step by step. This walkthrough will include **specific grid configurations**, the decisions made during traversal, and the logic applied at each step.
 
@@ -464,6 +464,6 @@ The final path looks like this (with time values in parentheses):
 
 ---
 
-### 📜 Conclusion  
+### Conclusion  
 
-This problem highlights the importance of **shortest-path algorithms** like Dijkstra's for grid-based challenges, especially when additional constraints (like waiting times) are involved. Understanding how to manipulate these constraints efficiently can drastically improve performance in complex scenarios. 🧠✨
+This problem highlights the importance of **shortest-path algorithms** like Dijkstra's for grid-based challenges, especially when additional constraints (like waiting times) are involved. Understanding how to manipulate these constraints efficiently can drastically improve performance in complex scenarios.

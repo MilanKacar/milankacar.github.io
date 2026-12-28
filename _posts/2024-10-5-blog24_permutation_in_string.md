@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#24 567. Permutation in String 🧠🚀" 
+title: "#24 567. Permutation in String " 
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [HashTable, Two Pointers, String, Sliding Window]
 ---
 
-You're given two strings `s1` and `s2`. The goal is to check if `s2` contains a permutation of `s1`. In other words, you want to return `True` if any permutation of `s1` exists as a substring in `s2`, and `False` otherwise. The challenge lies in optimizing this process! 🚀
+You're given two strings `s1` and `s2`. The goal is to check if `s2` contains a permutation of `s1`. In other words, you want to return `True` if any permutation of `s1` exists as a substring in `s2`, and `False` otherwise. The challenge lies in optimizing this process!
 
 ---
 
-### 📝 Problem Statement
+### Problem Statement
 
 Given two strings `s1` and `s2`, return `True` if `s2` contains a permutation of `s1`, or `False` otherwise.
 
@@ -32,11 +32,11 @@ Given two strings `s1` and `s2`, return `True` if `s2` contains a permutation of
 
 ---
 
-### 🛠️ Base Solution (Brute Force)
+### Base Solution (Brute Force)
 
 In the brute force solution, we generate **all permutations** of `s1` and check if any of them appear as a substring of `s2`. This approach is straightforward but inefficient for large inputs.
 
-### 📜 Python Code for Base Solution:
+### Python Code for Base Solution:
 
 ```python
 from itertools import permutations
@@ -51,22 +51,22 @@ def checkInclusion_brute_force(s1: str, s2: str) -> bool:
     return False
 ```
 
-### ⏳ Time Complexity of Base Solution:
+### Time Complexity of Base Solution:
 
 The time complexity for this brute-force method would be **O(n!)** for generating permutations (where `n` is the length of `s1`), and then for each permutation, checking for its presence in `s2` takes **O(m)** time (where `m` is the length of `s2`). This makes it extremely inefficient for larger inputs.
 
 ---
 
-### 🏎️ Optimized Solution (Sliding Window Without `Counter`)
+### Optimized Solution (Sliding Window Without `Counter`)
 
 To optimize this, we use the fact that **two strings are permutations if and only if they have the same frequency of characters**. We can manually maintain a frequency array of size 26 (since there are 26 lowercase letters) and use a sliding window over `s2` to track character frequencies.
 
-#### 🔍 Explanation:  
+#### Explanation:  
 1. Create two frequency arrays: one for `s1` and one for the current window in `s2`.
 2. The arrays will track the occurrence of each character (from 'a' to 'z') by using their positions (i.e., index `0` for 'a', `1` for 'b', etc.).
 3. Slide the window of size `len(s1)` across `s2`, updating the frequency array for `s2` and checking if it matches the frequency array of `s1`.
 
-### 📜 Python Code for Optimized Solution:
+### Python Code for Optimized Solution:
 
 ```python
 def checkInclusion(s1: str, s2: str) -> bool:
@@ -100,13 +100,13 @@ def checkInclusion(s1: str, s2: str) -> bool:
     return False
 ```
 
-### ⏳ Time Complexity of Optimized Solution:
+### Time Complexity of Optimized Solution:
 
 This solution ensures that we only traverse `s2` once, and the character comparison is constant time (since the size of the frequency array is fixed at 26). Therefore, the overall time complexity is **O(m)**, where `m` is the length of `s2`.
 
 ---
 
-### 🔧 Solution for Different Problem (Dividing Players)
+### Solution for Different Problem (Dividing Players)
 
 You've shared an additional problem-solving approach to **divide players** into pairs based on their skill levels. Let’s break that down too!
 
@@ -136,7 +136,7 @@ class Solution:
         return chemistry
 ```
 
-### 📊 Explanation:
+### Explanation:
 
 In this problem, we aim to divide players into pairs such that each pair’s combined skill is the same. If it’s impossible to form such pairs, return `-1`.
 
@@ -149,12 +149,12 @@ Since sorting dominates this approach, the overall time complexity is **O(n log 
 
 ---
 
-### ✨ Conclusion:
+### Conclusion:
 
 1. **Brute Force vs. Optimized for Permutation Problem**:  
-   The brute force solution involves generating permutations and is inefficient with **O(n!)** complexity. The sliding window method, especially using frequency arrays, is much more efficient with **O(m)** complexity for this permutation detection problem. 🎉
+   The brute force solution involves generating permutations and is inefficient with **O(n!)** complexity. The sliding window method, especially using frequency arrays, is much more efficient with **O(m)** complexity for this permutation detection problem.
    
 2. **Dividing Players**:  
    Sorting-based approaches, as used in the second problem, are common when you need to pair elements and solve in **O(n log n)** time.
 
-Both of these optimized solutions provide an efficient way to tackle their respective problems! 🌟
+Both of these optimized solutions provide an efficient way to tackle their respective problems!

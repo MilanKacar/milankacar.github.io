@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#100 📆 2054. Two Best Non-Overlapping Events 🚀🧠"
+title: "#100 2054. Two Best Non-Overlapping Events"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Binary Search, Dynamic Programming, Sorting, Heap (Priority Queue)]
 ---
 
-When juggling multiple opportunities, the trick lies in choosing the ones that offer the highest rewards while avoiding overlaps. This problem is a classic example of finding an optimal solution under constraints, where we aim to maximize the sum of values by attending at most two non-overlapping events. 💡 Let's unravel it step by step and dive into the magic of efficient algorithms! 🚀  
+When juggling multiple opportunities, the trick lies in choosing the ones that offer the highest rewards while avoiding overlaps. This problem is a classic example of finding an optimal solution under constraints, where we aim to maximize the sum of values by attending at most two non-overlapping events. Let's unravel it step by step and dive into the magic of efficient algorithms!  
 
 ---
 
-## 💼 Problem Statement  
+## Problem Statement  
 
 You are given a **0-indexed** 2D integer array `events` where:  
 - `events[i] = [startTimeᵢ, endTimeᵢ, valueᵢ]`,  
@@ -18,7 +18,7 @@ You are given a **0-indexed** 2D integer array `events` where:
 - `endTimeᵢ` is the end time of the i-th event,  
 - `valueᵢ` is the value obtained from attending the i-th event.  
 
-### Goal 🎯  
+### Goal  
 Select **at most two non-overlapping events** such that the sum of their values is maximized.  
 
 ### Key Constraints:  
@@ -28,7 +28,7 @@ Select **at most two non-overlapping events** such that the sum of their values 
 
 ---
 
-### ✨ Example 1:  
+### Example 1:  
 #### Input:  
 ```python
 events = [[1,3,2],[4,5,2],[2,4,3]]
@@ -42,7 +42,7 @@ Choose events `[1,3,2]` and `[4,5,2]` for a total value of `2 + 2 = 4`.
 
 ---
 
-### ✨ Example 2:  
+### Example 2:  
 #### Input:  
 ```python
 events = [[1,3,2],[4,5,2],[1,5,5]]
@@ -56,7 +56,7 @@ Choose the single event `[1,5,5]` since attending any other event would cause ov
 
 ---
 
-### ✨ Example 3:  
+### Example 3:  
 #### Input:  
 ```python
 events = [[1,5,3],[1,5,1],[6,6,5]]
@@ -70,7 +70,7 @@ Choose events `[1,5,3]` and `[6,6,5]` for a total value of `3 + 5 = 8`.
 
 ---
 
-## 🧩 Edge Cases to Consider  
+## Edge Cases to Consider  
 
 1. **Small Inputs**  
    - Only two events that overlap:  
@@ -109,7 +109,7 @@ Choose events `[1,5,3]` and `[6,6,5]` for a total value of `3 + 5 = 8`.
 
 ---
 
-## 🔍 Key Insights  
+## Key Insights  
 
 1. **Sorting for Simplicity**  
    Sorting events by their end times ensures that we process events in a timeline order. This makes it easier to compare overlapping conditions.  
@@ -122,9 +122,9 @@ Choose events `[1,5,3]` and `[6,6,5]` for a total value of `3 + 5 = 8`.
 
 ---
 
-## 🛠️ Optimized Solution  
+## Optimized Solution  
 
-## 📚 Detailed Solution Approach  
+## Detailed Solution Approach  
 
 The goal is to maximize the sum of values from **at most two non-overlapping events**. The key challenges here are:  
 
@@ -135,7 +135,7 @@ Let’s break down the solution step by step.
 
 ---
 
-### 🔑 Step 1: Sort Events by End Time  
+### Step 1: Sort Events by End Time  
 
 Sorting events by their **end times** simplifies the problem. After sorting:  
 - Any previously processed event is guaranteed to end before the current event.  
@@ -154,7 +154,7 @@ Sorting takes **O(n log n)** time, where `n` is the number of events.
 
 ---
 
-### 🔑 Step 2: Use Binary Search to Find Compatible Events  
+### Step 2: Use Binary Search to Find Compatible Events  
 
 For a given event, we need to find the **latest event that does not overlap** with it.  
 - Specifically, we want an event whose **end time** is less than the **start time** of the current event.  
@@ -168,7 +168,7 @@ We use the Python `bisect_right` function, which returns the position where the 
 
 ---
 
-### 🔑 Step 3: Maintain Rolling Maximum Values  
+### Step 3: Maintain Rolling Maximum Values  
 
 To keep track of the maximum value of previously processed events, we maintain two lists:  
 1. `max_weights`: Stores the maximum values observed so far.  
@@ -208,7 +208,7 @@ events = [[1, 3, 5], [4, 6, 10], [7, 9, 15]]
 
 ---
 
-### 🔑 Step 4: Calculate the Maximum Sum  
+### Step 4: Calculate the Maximum Sum  
 
 For each event, calculate the **potential maximum value** by combining:  
 1. The value of the current event.  
@@ -221,7 +221,7 @@ If the current event’s start time is `start` and value is `value`:
 
 ---
 
-### 🔑 Example Walkthrough  
+### Example Walkthrough  
 
 Let’s process a more detailed example:  
 
@@ -289,7 +289,7 @@ events = [[1, 5, 3], [6, 10, 10], [11, 15, 20], [16, 20, 30]]
 
 ---
 
-### 🐍 Python Code  
+### Python Code  
 
 ```python
 from bisect import bisect_right
@@ -324,7 +324,7 @@ class Solution:
 
 ---
 
-### 🔍 Example Walkthrough (With Higher Numbers)  
+### Example Walkthrough (With Higher Numbers)  
 
 #### Input:  
 ```python
@@ -364,7 +364,7 @@ events = [[1, 5, 10], [6, 10, 15], [11, 15, 20], [16, 20, 25]]
 
 ---
 
-## ⏱️ Time Complexity  
+## Time Complexity  
 
 ### Sorting:  
 Sorting the events takes **O(n log n)**, where `n` is the number of events.  
@@ -377,8 +377,8 @@ For each event, finding the best compatible event takes **O(log n)** using binar
 
 ---
 
-## 🔚 Conclusion  
+## Conclusion  
 
-This problem elegantly combines sorting, binary search, and dynamic programming for an efficient solution. 🧠 By leveraging a clear structure and precomputed results, we ensure that we can handle large inputs efficiently.  
+This problem elegantly combines sorting, binary search, and dynamic programming for an efficient solution. By leveraging a clear structure and precomputed results, we ensure that we can handle large inputs efficiently.  
 
-Now, you're ready to tackle event optimization problems with confidence! 💪 Keep exploring, keep optimizing, and happy coding! 🚀
+Now, you're ready to tackle event optimization problems with confidence! Keep exploring, keep optimizing, and happy coding!

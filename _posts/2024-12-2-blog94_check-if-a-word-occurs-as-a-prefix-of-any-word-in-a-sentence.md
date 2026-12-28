@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#94 📝 1455. Check If a Word Occurs As a Prefix of Any Word in a Sentence 🚀🧠"
+title: "#94 1455. Check If a Word Occurs As a Prefix of Any Word in a Sentence"
 categories: [LeetCode, Programming]
 difficulty: Easy
 tags: [Two Pointers, String, String Matching]
@@ -10,12 +10,12 @@ Given a sentence and a search word, determine if the search word appears as a pr
 
 ---
 
-## 🧐 **Problem Statement**  
+## **Problem Statement**  
 We are tasked with finding if a given `searchWord` is a prefix of any word in a `sentence`. If it is, we return the **1-indexed position** of the first word that matches. If no word matches, return `-1`.  
  
 A **prefix** is defined as a leading contiguous substring of a string. For example, "burg" is a prefix of "burger" because "burger" starts with "burg".  
 
-### 🔍 **Input and Output:**  
+### **Input and Output:**  
 
 #### **Input:**  
 - `sentence` (string): A sentence containing words separated by single spaces.  
@@ -27,7 +27,7 @@ A **prefix** is defined as a leading contiguous substring of a string. For examp
 
 ---
 
-## ✨ **Examples**  
+## **Examples**  
 
 ### **Example 1:**  
 **Input:**  
@@ -70,7 +70,7 @@ The word "you" is not a prefix of any word in the sentence, so the result is `-1
 
 ---
 
-## 💡 **Edge Cases**  
+## **Edge Cases**  
 1. **Case with no match:**  
    - Input: `sentence = "hello world"`, `searchWord = "x"`.  
    - Output: `-1`.  
@@ -93,7 +93,7 @@ The word "you" is not a prefix of any word in the sentence, so the result is `-1
 
 ---
 
-## 🛠️ **Solution**  
+## **Solution**  
 
 ### Approach  
 1. **Split the Sentence:**  
@@ -107,7 +107,7 @@ The word "you" is not a prefix of any word in the sentence, so the result is `-1
 
 ---
 
-### 🔹 **Python Code (Single Solution)**  
+### **Python Code (Single Solution)**  
 
 ```python
 class Solution:
@@ -138,7 +138,7 @@ Thus, the overall time complexity is **`O(N + W * L)`**.
 
 ---
 
-## 🔍 **Example Walkthrough**  
+## **Example Walkthrough**  
 
 ### **Example Input:**  
 ```python
@@ -169,11 +169,11 @@ searchWord = "fan"
 
 ---
 
-## ✍️ **Conclusion**  
+## **Conclusion**  
 This problem is straightforward with the use of string operations like `startswith()`. By splitting the sentence into words and checking each for a prefix match, we efficiently find the result.  
 
 ### **Key Takeaways:**  
 - Use Python's built-in string manipulation functions for clean and concise solutions.  
 - Remember to account for edge cases like no matches, an empty sentence, or multiple matches.  
 
-With this approach, you can solve the problem in optimal time while maintaining clarity in your code. 🚀  
+With this approach, you can solve the problem in optimal time while maintaining clarity in your code.  

@@ -1,12 +1,12 @@
 ---
 layout: post  
-title: "#58 ⛰️ 1671. Minimum Number of Removals to Make Mountain Array 🧠🚀"
+title: "#58 1671. Minimum Number of Removals to Make Mountain Array"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Array, Binary Search, Dynamic Programming, Greedy]
 ---
 
-Creating a *mountain array* from an unordered sequence of numbers might seem complex at first, but the problem is ultimately about finding an efficient way to keep the “mountain” structure without losing too many elements. 🌄 This challenge boils down to identifying the longest possible sequence that forms a mountain and then calculating how many elements we need to remove to achieve this structure. This type of problem is a great exercise in applying **dynamic programming** techniques, as we’ll need to store and reuse values to optimize our solution. 
+Creating a *mountain array* from an unordered sequence of numbers might seem complex at first, but the problem is ultimately about finding an efficient way to keep the “mountain” structure without losing too many elements. This challenge boils down to identifying the longest possible sequence that forms a mountain and then calculating how many elements we need to remove to achieve this structure. This type of problem is a great exercise in applying **dynamic programming** techniques, as we’ll need to store and reuse values to optimize our solution. 
 
 By the end of this post, you’ll understand:
 1. The definition and characteristics of a mountain array.
@@ -14,11 +14,11 @@ By the end of this post, you’ll understand:
 3. How to calculate the solution efficiently using **Longest Increasing Subsequence (LIS)** and **Longest Decreasing Subsequence (LDS)**.
 4. Additional techniques for handling edge cases and interpreting complex test scenarios.
 
-Let’s explore this problem in detail, with lots of emojis, examples, and step-by-step breakdowns! 🚀
+Let’s explore this problem in detail, with lots of emojis, examples, and step-by-step breakdowns!
 
 ---
 
-### 📝 Problem Statement
+### Problem Statement
 
 Given an integer array `nums`, we want to make it a *mountain array* by removing the minimum number of elements possible. A mountain array meets the following conditions:
 
@@ -32,7 +32,7 @@ Given an integer array `nums`, we want to make it a *mountain array* by removing
 
 ---
 
-### 🔍 Examples
+### Examples
 
 Let’s look at a few examples to clarify the problem requirements:
 
@@ -50,7 +50,7 @@ Output: 3
 Explanation: By removing elements at indices 0, 1, and 5, we obtain the mountain array [1,5,6,3,1].
 ```
 
-### 🧩 Approach and Solution
+### Approach and Solution
 
 To solve this problem, let’s start by understanding the steps needed to maximize the *mountain-like* structure. The key insight is that we need to identify the **longest possible mountain subarray**. Once we know the length of this subarray, we can calculate how many elements we need to remove to leave only this mountain structure.
 
@@ -80,7 +80,7 @@ Let’s implement this step-by-step.
 
 ---
 
-### 🚀 Solution Code
+### Solution Code
 
 Here’s the Python code to calculate the minimum number of removals. This code handles each step, from calculating LIS and LDS to determining the minimum elements to remove.
 
@@ -112,12 +112,12 @@ def minimumMountainRemovals(nums):
     return n - max_mountain_len
 ```
 
-### ⏱️ Complexity Analysis
+### Complexity Analysis
 
 - **Time Complexity**: \(O(n^2)\) because calculating LIS and LDS for each element involves nested loops over the array.
 - **Space Complexity**: \(O(n)\) for the `lis` and `lds` arrays.
 
-### 🧪 Edge Cases
+### Edge Cases
 
 Consider the following edge cases to ensure your solution is robust:
 
@@ -139,8 +139,8 @@ Consider the following edge cases to ensure your solution is robust:
 
 ---
 
-### 🏁 Conclusion
+### Conclusion
 
 This problem is a fantastic exercise for mastering **sequence transformations** and understanding the interplay of increasing and decreasing subsequences. By combining **dynamic programming** (DP) and **subsequence calculations**, we managed to identify the longest mountain subsequence efficiently.
 
-📈 With the LIS and LDS technique, we were able to capture the essence of the problem, reducing our work to finding the longest mountain and subtracting its length from the total number of elements. This approach ensures we only make the minimum necessary changes while preserving the mountain structure. 🏔️
+With the LIS and LDS technique, we were able to capture the essence of the problem, reducing our work to finding the longest mountain and subtracting its length from the total number of elements. This approach ensures we only make the minimum necessary changes while preserving the mountain structure.

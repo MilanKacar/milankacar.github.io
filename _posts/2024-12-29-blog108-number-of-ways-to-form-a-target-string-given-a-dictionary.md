@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#108 🔢 1639. Number of Ways to Form a Target String Given a Dictionary 🚀🧠"
+title: "#108 1639. Number of Ways to Form a Target String Given a Dictionary"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Array, Dynamic Programming]
 ---
 
-Let's dive into an exciting problem that challenges our understanding of dynamic programming! 🚀 We're tasked with figuring out the number of ways to form a target string using characters from a list of strings, under some specific constraints. Ready to explore this fascinating challenge? Let’s go! 🎉
+Let's dive into an exciting problem that challenges our understanding of dynamic programming! We're tasked with figuring out the number of ways to form a target string using characters from a list of strings, under some specific constraints. Ready to explore this fascinating challenge? Let’s go!
 
 ---
 
-### 📜 Problem Statement
+### Problem Statement
 
 You are given:
 
@@ -28,7 +28,7 @@ Return the number of ways to form the `target` string, modulo $$10^9 + 7$$.
 
 ---
 
-### 🖼️ Examples
+### Examples
 
 #### Example 1
 
@@ -84,13 +84,13 @@ There are four ways to form `"bab"`:
 
 ---
 
-### 🧠 Thought Process
+### Thought Process
 
-### Intuition and Thought Process 🧠
+### Intuition and Thought Process
 
 Before diving into the solution, let’s take a step back and understand the intuition behind solving the problem. The problem asks us to find the number of ways to form a target string from a list of words. This might seem challenging at first due to the constraints, but breaking it into smaller subproblems reveals an efficient approach using **dynamic programming**.
 
-#### Step 1: Understand the Problem 🔍
+#### Step 1: Understand the Problem
 The primary challenge is:
 1. **Forming the target string**: Each character in the target can be chosen from any string in the `words` list, but the rules for selection are strict:
    - Characters in each word are accessed left-to-right.
@@ -100,12 +100,12 @@ This means:
 - To form a character in the target, we need to count how many times that character appears at a given index across all words.
 - We need to combine these counts recursively to determine the total number of ways to form the entire target.
 
-#### Step 2: Break Down the Problem 🧩
+#### Step 2: Break Down the Problem
 To form the `target[i]` using the characters in `words`, we must decide:
 1. **Skip** the current index `k` in `words` and move to the next index. This decision ensures we leave the current column untouched for forming later parts of the target.
 2. **Use** the current column to form `target[i]`. Here, the number of options depends on how many times `target[i]` appears in column `k` of `words`. We then recursively attempt to form the rest of the target (`target[i+1:]`) from the remaining columns.
 
-#### Step 3: Dynamic Programming (DP) Insight 💡
+#### Step 3: Dynamic Programming (DP) Insight
 Dynamic programming helps us efficiently compute overlapping subproblems:
 - Define `dp[i][k]` as the number of ways to form the substring `target[i:]` using columns `k` to the end of `words`.
 - Base cases:
@@ -129,7 +129,7 @@ is the heart of the dynamic programming solution. It combines two essential conc
 2. **Recursing to the Next State**:
    - The function `dfs(i + 1, k + 1)` computes the number of ways to form the remainder of the target string (`target[i+1:]`) using the columns starting from `k + 1`.
 
-### Why Multiplication? 🤔
+### Why Multiplication?
 
 The multiplication combines these two quantities because they are **independent events**. Here's the reasoning:
 
@@ -184,7 +184,7 @@ This step of combining **counts of current possibilities** (`cnt[(k, c)]`) with 
 
 This is a hallmark of problems involving **combinatorics and recursive enumeration**.
 
-#### Key Observations 🔍
+#### Key Observations
 1. **Precompute Frequencies**: Instead of repeatedly counting occurrences of `target[i]` in each column, precompute a frequency table `freq` where `freq[c][k]` is the count of character `c` in column `k`.
 2. **Recursive Transition**: Each state depends on two smaller subproblems: one where the current column is skipped, and one where it contributes to forming the target.
 3. **Modulo Constraint**: Since the answer can be very large, every addition is computed modulo $$10^9 + 7$$.
@@ -192,7 +192,7 @@ This is a hallmark of problems involving **combinatorics and recursive enumerati
 
 ---
 
-### 💡 Basic Solution (Brute Force)
+### Basic Solution (Brute Force)
 
 #### Approach:
 
@@ -233,7 +233,7 @@ The brute force approach is highly inefficient due to repeated work. Each recurs
 
 ---
 
-### ⚡ Optimized Solution (Dynamic Programming)
+### Optimized Solution (Dynamic Programming)
 
 We can improve the brute force approach by using **memoization** to store the results of subproblems. This avoids redundant calculations.
 
@@ -300,7 +300,7 @@ Total time complexity: $$ O(n \cdot m + t \cdot m) $$.
 
 ---
 
-### 🔍 Example Walkthrough
+### Example Walkthrough
 
 **Input:**
 
@@ -328,7 +328,7 @@ target = "bab"
 
 ---
 
-### 🛠️ Edge Cases
+### Edge Cases
 
 1. **No Matching Characters:** If `target` contains characters not in `words`, return $$ 0 $$.
 2. **Empty Target:** If `target` is an empty string, there's exactly one way to form it: do nothing.
@@ -336,8 +336,8 @@ target = "bab"
 
 ---
 
-### 🌟 Conclusion
+### Conclusion
 
-This problem highlights the power of dynamic programming in solving complex combinatorial problems efficiently. By using memoization and a precomputed frequency table, we reduced what would have been an exponential time complexity to a manageable polynomial one. 🎉
+This problem highlights the power of dynamic programming in solving complex combinatorial problems efficiently. By using memoization and a precomputed frequency table, we reduced what would have been an exponential time complexity to a manageable polynomial one.
 
-Ready to tackle more problems like this? 🚀
+Ready to tackle more problems like this?

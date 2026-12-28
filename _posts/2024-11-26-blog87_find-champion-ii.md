@@ -1,17 +1,17 @@
 ---
 layout: post  
-title: "#87 🏆 2924. Find Champion II 🚀🧠"
+title: "#87 2924. Find Champion II"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Graph]
 ---
 
 
-Imagine a thrilling tournament 🏟️ with a unique structure—a Directed Acyclic Graph (DAG)! Each team battles it out, and your goal is to crown the **true champion** 🥇. The twist? The champion must be the **strongest** team with no other team stronger than it. If there’s any ambiguity, the title of champion is denied! Let's dive into this exciting problem!
+Imagine a thrilling tournament with a unique structure—a Directed Acyclic Graph (DAG)! Each team battles it out, and your goal is to crown the **true champion** . The twist? The champion must be the **strongest** team with no other team stronger than it. If there’s any ambiguity, the title of champion is denied! Let's dive into this exciting problem!
 
 ---
 
-### Problem Statement 📝
+### Problem Statement
 
 You are given:  
 1. An integer `n` representing the **number of teams** (`0` to `n - 1`).  
@@ -29,7 +29,7 @@ You are given:
 
 ---
 
-### Examples 📚
+### Examples
 
 #### Example 1:  
 **Input**:  
@@ -46,7 +46,7 @@ edges = [[0, 1], [1, 2]]
 **Explanation**:  
 - Team 1 is weaker than team 0.  
 - Team 2 is weaker than team 1.  
-- Team 0 is stronger than everyone, making it the **champion**! 🏆  
+- Team 0 is stronger than everyone, making it the **champion**!  
 
 ---
 
@@ -69,7 +69,7 @@ edges = [[0, 2], [1, 3], [1, 2]]
 
 ---
 
-### Constraints 🔒
+### Constraints
 
 - Firstly, let $$ 1 \leq n \leq 100 $$  
 - Let $$ m $$ be the number of edges ($$ m = \text{edges.length} $$):  
@@ -87,7 +87,7 @@ edges = [[0, 2], [1, 3], [1, 2]]
 
 ---
 
-### Edge Cases 🌟
+### Edge Cases
 
 1. **Single team**:  
    Input: `n = 1`, `edges = []`  
@@ -108,7 +108,7 @@ edges = [[0, 2], [1, 3], [1, 2]]
 ---
 
 
-### Algorithm Behind the Solution 🔍
+### Algorithm Behind the Solution
 
 1. **What is a DAG?**  
    A **Directed Acyclic Graph (DAG)** is a directed graph with no cycles.  
@@ -125,7 +125,7 @@ edges = [[0, 2], [1, 3], [1, 2]]
 
 ---
 
-### Algorithm to Identify the Champion 🏆
+### Algorithm to Identify the Champion
 
 The goal is to process the DAG and identify whether there’s a unique node (team) with in-degree `0`. This node will be the champion if it’s unique. Let’s break the process into logical steps.
 
@@ -193,7 +193,7 @@ Here’s a more detailed breakdown of the algorithm in pseudo-code format:
 
 ---
 
-### Why Does This Algorithm Work? 🧠
+### Why Does This Algorithm Work?
 
 The correctness of this algorithm relies on key properties of DAGs and in-degrees:
 
@@ -208,7 +208,7 @@ The correctness of this algorithm relies on key properties of DAGs and in-degree
 
 ---
 
-### Example: Algorithm in Action 🚀
+### Example: Algorithm in Action
 
 Let’s walk through the algorithm with a complex example:  
 
@@ -260,7 +260,7 @@ Output: 0
 
 ---
 
-### Python Implementation 🐍
+### Python Implementation
 
 ```python
 def find_champion(n, edges):
@@ -280,7 +280,7 @@ def find_champion(n, edges):
 
 ---
 
-### Example Walkthrough: Large Input 🔍
+### Example Walkthrough: Large Input
 
 #### Input:
 ```python
@@ -310,7 +310,7 @@ edges = [[0, 1], [1, 2], [2, 3], [4, 5], [5, 6], [6, 7]]
 
 ---
 
-### Edge Cases 🔍
+### Edge Cases
 
 1. **Single Node**:  
    Input:  
@@ -336,7 +336,7 @@ edges = [[0, 1], [1, 2], [2, 3], [4, 5], [5, 6], [6, 7]]
 
 ---
 
-### Time and Space Complexity Analysis 🕒
+### Time and Space Complexity Analysis
 
 1. **Time Complexity:**  
    - Calculating in-degrees involves processing all `m` edges, which takes $$O(m)$$.  
@@ -358,6 +358,6 @@ edges = [[0, 1], [1, 2], [2, 3], [4, 5], [5, 6], [6, 7]]
 
 ---
 
-### Conclusion 🌟
+### Conclusion
 
-This problem is a fantastic exercise in understanding graph properties and leveraging the unique characteristics of DAGs. It showcases the power of **in-degree analysis** and efficient traversals. Always remember to consider edge cases, especially for disconnected nodes or ambiguous scenarios. 🏆
+This problem is a fantastic exercise in understanding graph properties and leveraging the unique characteristics of DAGs. It showcases the power of **in-degree analysis** and efficient traversals. Always remember to consider edge cases, especially for disconnected nodes or ambiguous scenarios.

@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#68 0️⃣0️⃣1️⃣0️⃣ 1829. Maximum XOR for Each Query 🧠🚀"   
+title: "#68 00101829. Maximum XOR for Each Query "   
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Bit Manipulation, Prefix Sum]
 ---
 
-Hey, coding enthusiasts! 😃 Let's dive into a unique problem that brings together **bitwise manipulation** and **array queries**. XOR operations are at the core of this challenge, and with a little understanding of binary numbers, we can quickly see how to solve it effectively. This post will not only explain the problem but will also show you the power of bitwise tricks in competitive programming. Let's get started!
+Hey, coding enthusiasts! Let's dive into a unique problem that brings together **bitwise manipulation** and **array queries**. XOR operations are at the core of this challenge, and with a little understanding of binary numbers, we can quickly see how to solve it effectively. This post will not only explain the problem but will also show you the power of bitwise tricks in competitive programming. Let's get started!
 
 ---
 
-## 📝 Problem Statement Recap
+## Problem Statement Recap
 
 You're given a **sorted array `nums`** of `n` non-negative integers and a value called `maximumBit`. You need to answer `n` queries, each involving a different subset of the array, where the subset changes by **removing the last element** from the array with each query.
 
@@ -27,11 +27,11 @@ For each query, you need to find an integer `k` that maximizes the XOR result wh
 
 ---
 
-## 🛠 Key Insights to Solve the Problem
+## Key Insights to Solve the Problem
 
 To solve this problem, we’ll need to make use of binary representations and properties of the XOR operation.
 
-### 🔍 Insight #1: Maximizing XOR with `k`
+### Insight #1: Maximizing XOR with `k`
 
 For any XOR operation, the result is maximized when the two operands have opposite bits. To maximize the XOR result, we should XOR our cumulative XOR value with a binary number that has **all bits set to 1** within the limit of `maximumBit`.
 
@@ -46,7 +46,7 @@ Let’s call this number `max_xor`.
 
 By XORing our cumulative XOR with `max_xor`, we “flip” all bits, maximizing the result for each query.
 
-### 🔍 Insight #2: Cumulative XOR of the Array
+### Insight #2: Cumulative XOR of the Array
 
 Rather than recalculating the XOR from scratch in each query, we can use a **cumulative XOR** approach:
 1. Start with the full array and compute the XOR of all elements.
@@ -55,7 +55,7 @@ Rather than recalculating the XOR from scratch in each query, we can use a **cum
 
 ---
 
-## 📚 Step-by-Step Solution with Binary Explanation
+## Step-by-Step Solution with Binary Explanation
 
 Let’s walk through the solution, incorporating binary representations to help clarify each step.
 
@@ -74,7 +74,7 @@ Let’s walk through the solution, incorporating binary representations to help 
 
 ---
 
-## 🧑‍💻 Code Implementation with Explanation
+## Code Implementation with Explanation
 
 Here’s the code for this approach with detailed comments to clarify each step:
 
@@ -103,7 +103,7 @@ def getMaximumXor(nums, maximumBit):
 
 ---
 
-## 🔢 Example Walkthrough in Binary
+## Example Walkthrough in Binary
 
 Let’s work through an example using binary representations to visualize the XOR calculations.
 
@@ -156,7 +156,7 @@ Final output: `[5, 2, 6, 5]`
 
 ---
 
-## 🧪 Edge Cases to Consider
+## Edge Cases to Consider
 
 1. **Single Element Array**: If `nums` contains only one element, the solution should handle it without recalculating multiple XORs.
 2. **All Zeros in `nums`**: If every element is `0`, the `cumulative_xor` remains zero.
@@ -164,8 +164,8 @@ Final output: `[5, 2, 6, 5]`
 
 ---
 
-## 🎉 Conclusion
+## Conclusion
 
 This problem showcases the power of XOR in algorithm design. By leveraging cumulative XOR and binary manipulation, we efficiently solved each query while maintaining optimal performance. Bitwise operations might seem intimidating, but as we've seen, they can often provide elegant solutions.
 
-Happy coding, and may you XOR your way to success! 🎉👩‍💻👨‍💻
+Happy coding, and may you XOR your way to success!

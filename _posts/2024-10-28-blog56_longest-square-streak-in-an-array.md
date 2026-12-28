@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#56 2501. Longest Square Streak in an Array 🧠🚀" 
+title: "#56 2501. Longest Square Streak in an Array " 
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, HashTable, Binary Search, Dynamic Programming, Sorting]
@@ -8,11 +8,11 @@ tags: [Array, HashTable, Binary Search, Dynamic Programming, Sorting]
 
 
 
-In this problem, we’re hunting for streaks of squares within a sequence of numbers! Imagine a magical sequence where each number is the square of the one before it—our task is to find the **longest such sequence** (or confirm if no such streak exists). Let’s dive into the details and explore a step-by-step approach to tackle it! 🧩
+In this problem, we’re hunting for streaks of squares within a sequence of numbers! Imagine a magical sequence where each number is the square of the one before it—our task is to find the **longest such sequence** (or confirm if no such streak exists). Let’s dive into the details and explore a step-by-step approach to tackle it!
 
 ---
 
-### 📝 Problem Statement
+### Problem Statement
 You are given an integer array `nums`. A subsequence of `nums` is called a *square streak* if:
 1. The length of the subsequence is at least 2, and
 2. After sorting the subsequence, each element (except the first one) is the square of the previous number.
@@ -23,7 +23,7 @@ A *subsequence* is an array derived from another array by deleting some or no el
 
 ---
 
-### 📚 Examples
+### Examples
 
 #### Example 1
 - **Input**: `nums = [4,3,6,16,8,2]`
@@ -42,11 +42,11 @@ A *subsequence* is an array derived from another array by deleting some or no el
 
 ---
 
-### 🧩 Approach
+### Approach
 
 **Goal**: Identify the longest square streak in the array `nums`, where each element (except the first) is the square of its predecessor after sorting.
 
-### 🛠️ Solution Plan
+### Solution Plan
 
 Given the constraints, we need an efficient way to check if elements follow a square-streak pattern. Here’s a structured plan:
 
@@ -54,11 +54,11 @@ Given the constraints, we need an efficient way to check if elements follow a sq
 2. **Use a Set for Fast Lookups**: Converting `nums` to a set allows quick checks to verify if a square (or root) of a number exists in `nums`.
 3. **Track Longest Streak**: For each number, check if it starts a square streak, and if so, count its length. Track the longest streak found.
 
-This strategy balances efficiency with readability, making the problem manageable even for larger input sizes. Let’s look at our basic solution in action. 🌟
+This strategy balances efficiency with readability, making the problem manageable even for larger input sizes. Let’s look at our basic solution in action.
 
 ---
 
-### 💡 Basic Solution
+### Basic Solution
 
 Our basic solution follows the approach above, using sorting and a set for fast square checks. We iterate over each element to try forming a square streak and keep track of the longest one.
 
@@ -94,11 +94,11 @@ def longestSquareStreak(nums):
 
 ---
 
-### 🏎 Optimized Solution
+### Optimized Solution
 
 In this case, our basic solution is already optimized, using a set and sorting to keep operations manageable. Therefore, we’ll proceed with the same logic in our optimized solution.
 
-### 🧩 Example Walkthrough with Higher Numbers
+### Example Walkthrough with Higher Numbers
 
 Let’s use a larger, detailed example to see how the function finds a square streak:
 
@@ -129,7 +129,7 @@ Let’s use a larger, detailed example to see how the function finds a square st
 
 ---
 
-### 📊 Conclusion
+### Conclusion
 
 In this problem, the set and sorting approach lets us efficiently check square sequences without unnecessary recalculations, achieving an optimal solution with minimal complexity. Here’s a recap of the strategy:
 
@@ -139,5 +139,5 @@ In this problem, the set and sorting approach lets us efficiently check square s
 
 ---
 
-### 🎉 Final Thoughts
-This problem elegantly combines **sequence analysis** with **efficient data structures**. From sorting to utilizing sets, we leverage multiple techniques to handle larger inputs effectively. With some persistence and logical checks, square streaks reveal themselves, and you’re on your way to the longest streak! Happy coding, and may your algorithms be efficient and streaks be long! 🌟
+### Final Thoughts
+This problem elegantly combines **sequence analysis** with **efficient data structures**. From sorting to utilizing sets, we leverage multiple techniques to handle larger inputs effectively. With some persistence and logical checks, square streaks reveal themselves, and you’re on your way to the longest streak! Happy coding, and may your algorithms be efficient and streaks be long!

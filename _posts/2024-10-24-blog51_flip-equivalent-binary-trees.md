@@ -1,18 +1,18 @@
 ---
 layout: post  
-title: "#51 🌳 951. Flip Equivalent Binary Trees 🧠🚀"
+title: "#51 951. Flip Equivalent Binary Trees"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Tree, Depth-First Search, Binary Tree]
 ---
 
-Welcome back, coders! 👨‍💻👩‍💻 Today, we're going to dive deep into a fascinating problem that involves binary trees, recursion, and some nifty tree manipulations – specifically, **flip operations**! 🌲🔀🌲 In this post, we'll learn how to check if two binary trees are **flip equivalent**, meaning that by flipping some nodes' children, we can make one tree look like the other. 🌀
+Welcome back, coders! Today, we're going to dive deep into a fascinating problem that involves binary trees, recursion, and some nifty tree manipulations – specifically, **flip operations**! In this post, we'll learn how to check if two binary trees are **flip equivalent**, meaning that by flipping some nodes' children, we can make one tree look like the other.
 
-Get ready to explore this problem 😄
+Get ready to explore this problem
 
 ---
 
-## Problem Statement 📝
+## Problem Statement
 
 Given two binary trees `root1` and `root2`, we want to determine if they are **flip equivalent**. A binary tree is flip equivalent to another if we can make them identical by flipping (swapping the left and right child subtrees) at some nodes. A flip operation can be done any number of times, and it can be performed at any node in the tree.
 
@@ -43,7 +43,7 @@ Output: false
 
 ---
 
-## 🌟 Basic Solution 🌟
+## Basic Solution
 
 The problem is essentially about comparing the structure of two binary trees while allowing for **flips**. This is a natural candidate for recursion because each node comparison depends on the outcome of its child nodes. Here’s how we can break it down:
 
@@ -59,7 +59,7 @@ The problem is essentially about comparing the structure of two binary trees whi
 
 If either condition holds, then the trees are flip equivalent!
 
-### Python Code 🐍
+### Python Code
 
 ```python
 class TreeNode:
@@ -93,7 +93,7 @@ def flip_equiv(root1: TreeNode, root2: TreeNode) -> bool:
 
 ---
 
-## ⏱️ Time Complexity of Basic Solution ⏱️
+## Time Complexity of Basic Solution
 
 The time complexity of this solution is **O(min(N1, N2))**, where `N1` and `N2` are the number of nodes in the two trees.
 
@@ -102,7 +102,7 @@ The time complexity of this solution is **O(min(N1, N2))**, where `N1` and `N2` 
 
 ---
 
-## 🌟 Optimized Solution 🌟
+## Optimized Solution
 
 Since the basic solution already efficiently solves the problem using recursion, no further optimization is necessary. The recursion explores all possible ways of flipping the child nodes and ensures that each node is visited exactly once.
 
@@ -112,7 +112,7 @@ Since the time complexity remains **O(min(N1, N2))**, we can conclude that the r
 
 ---
 
-## 🧑‍🏫 Example Walkthrough with Higher Numbers 🧑‍🏫
+## Example Walkthrough with Higher Numbers
 
 Let’s walk through an example to understand the solution better. We’ll use a larger example to illustrate how the recursion works in more depth.
 
@@ -153,7 +153,7 @@ At each level of the tree, the recursive approach checks if a flip operation is 
 
 ---
 
-## 🏁 Conclusion 🏁
+## Conclusion
 
 The **Flip Equivalent Binary Trees** problem demonstrates the power of recursion in solving problems involving hierarchical data structures like trees. By using recursion, we can systematically explore all possible flip operations and determine whether two trees are equivalent.
 
@@ -162,4 +162,4 @@ We learned that:
 - The recursive approach efficiently handles the comparison by exploring both direct and flipped possibilities.
 - The time complexity of the solution is **O(min(N1, N2))**, making it optimal.
 
-In the end, understanding how to manipulate binary trees and apply recursive thinking will make you a stronger problem solver in many areas of computer science! 💡🌳
+In the end, understanding how to manipulate binary trees and apply recursive thinking will make you a stronger problem solver in many areas of computer science!

@@ -1,12 +1,12 @@
 ---
 layout: post  
-title: "#103 📈 1792. Maximum Average Pass Ratio 🚀🧠"
+title: "#103 1792. Maximum Average Pass Ratio"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Greedy, Heap (Priority Queue)]
 ---
 
-Imagine you're in charge of a school with several classes preparing for final exams. You have a group of extra brilliant students ready to boost any class's pass rate. The challenge? Assign them strategically to maximize the average pass ratio. Let's dive into this problem and solve it using a mix of greedy and heap-based techniques! 🕵️✨
+Imagine you're in charge of a school with several classes preparing for final exams. You have a group of extra brilliant students ready to boost any class's pass rate. The challenge? Assign them strategically to maximize the average pass ratio. Let's dive into this problem and solve it using a mix of greedy and heap-based techniques!
 
 ---
 
@@ -85,7 +85,7 @@ The average pass ratio is:
 
 ---
 
-### Insights and Strategy 🤯
+### Insights and Strategy
 
 #### Key Observations:
 1. **Diminishing Returns Principle**:
@@ -140,7 +140,7 @@ The greedy approach ensures that we maximize the overall average pass ratio by f
 
 ---
 
-### Solution and Walkthrough 🔬
+### Solution and Walkthrough
 
 #### Optimized Solution:
 We'll use a **heap-based greedy approach** to tackle the problem efficiently.
@@ -197,7 +197,7 @@ class Solution:
 
 ---
 
-### Example Walkthrough 🎨
+### Example Walkthrough
 
 
 Let’s dive into **Example 2** and see how we arrive at the output step by step! We'll carefully go through the process to understand the solution.
@@ -212,7 +212,7 @@ Let’s dive into **Example 2** and see how we arrive at the output step by step
 
 ---
 
-### **Step 1: Initial Pass Ratios** 🧮
+### **Step 1: Initial Pass Ratios**
 We calculate the pass ratio for each class:
 $$
 \text{Pass Ratio} = \frac{\text{pass}}{\text{total}}
@@ -240,7 +240,7 @@ $$
 
 ---
 
-### **Step 2: Potential Improvement (Δ)** 🌟
+### **Step 2: Potential Improvement (Δ)**
 Next, we calculate the improvement in pass ratio if we add **one student** to each class. The formula for the improvement is:
 
 $$
@@ -270,7 +270,7 @@ $$
 
 ---
 
-### **Step 3: Max-Heap Initialization** 📊
+### **Step 3: Max-Heap Initialization**
 To allocate the extra students, we use a **max-heap**. The heap will store each class based on its potential improvement ($$\Delta$$) in descending order.  
 We use negative values for $$\Delta$$ because Python's `heapq` implements a min-heap by default.
 
@@ -281,7 +281,7 @@ $$
 
 ---
 
-### **Step 4: Allocate Extra Students** 👩‍🏫👨‍🎓
+### **Step 4: Allocate Extra Students**
 Now, we allocate the `4` extra students one by one to the class with the highest $$\Delta$$ (most improvement in pass ratio).
 
 ---
@@ -362,7 +362,7 @@ $$
 
 ---
 
-### **Step 5: Compute Final Average Pass Ratio** 📈
+### **Step 5: Compute Final Average Pass Ratio**
 After all extra students are allocated, the updated classes are:
 1. `[4, 6]`: Pass ratio = $$\frac{4}{6} = 0.6667$$  
 2. `[4, 10]`: Pass ratio = $$\frac{4}{10} = 0.4$$  
@@ -384,7 +384,7 @@ $$
 
 ---
 
-### Edge Cases 🚫
+### Edge Cases
 1. **All Pass Ratios Already 1:**
    - Input: `[[1, 1], [2, 2]], extraStudents = 3`
    - Output: `1.0`
@@ -397,6 +397,6 @@ $$
 
 ---
 
-### Conclusion 🙌
-This problem is a fantastic example of using greedy strategies with data structures like heaps to optimize results efficiently. The diminishing returns property simplifies decision-making, ensuring every additional student is allocated where they make the most impact. With the heap, this process remains scalable for large inputs. Happy coding! 🎉
+### Conclusion
+This problem is a fantastic example of using greedy strategies with data structures like heaps to optimize results efficiently. The diminishing returns property simplifies decision-making, ensuring every additional student is allocated where they make the most impact. With the heap, this process remains scalable for large inputs. Happy coding!
 

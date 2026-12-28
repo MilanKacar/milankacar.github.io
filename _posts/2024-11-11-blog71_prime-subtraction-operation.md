@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#84 🔄 1861. Rotating the Box 🧠🚀"  
+title: "#84 1861. Rotating the Box "  
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Math, Binary Search, Greedy, Number Theory]
 ---
 
-Imagine you’re given an array of numbers, and you need to make it strictly increasing by subtracting prime numbers from each element. Sounds like a math puzzle, right? 🤔 Let’s dive into how we can achieve this efficiently using an optimized approach with prime numbers! 🌟
+Imagine you’re given an array of numbers, and you need to make it strictly increasing by subtracting prime numbers from each element. Sounds like a math puzzle, right? Let’s dive into how we can achieve this efficiently using an optimized approach with prime numbers!
 
 ---
 
-### 📝 Problem Statement
+### Problem Statement
 Given a 0-indexed integer array `nums` of length `n`, you can perform the following operation multiple times:
 
 1. Pick an index `i` that hasn’t been picked before.
@@ -22,7 +22,7 @@ The goal is to make `nums` a **strictly increasing array**. Return `True` if thi
 #### A Strictly Increasing Array:
 An array is strictly increasing if every element is greater than its previous element.
 
-### 🔍 Examples
+### Examples
 
 #### Example 1
 - **Input:** `nums = [4, 9, 6, 10]`
@@ -45,7 +45,7 @@ An array is strictly increasing if every element is greater than its previous el
 
 ---
 
-### 🔍 Edge Cases
+### Edge Cases
 - **Single Element Array:** `nums = [x]` – No operation is required; return `True`.
 - **Already Sorted Array:** Arrays like `[2, 5, 7]` – The function should detect this and return `True` without any modifications.
 - **All Elements Equal:** `nums = [7, 7, 7]` – It is impossible to make it strictly increasing; return `False`.
@@ -53,7 +53,7 @@ An array is strictly increasing if every element is greater than its previous el
 
 ---
 
-## 💡 Approach 1: Basic Solution
+## Approach 1: Basic Solution
 
 The naive approach to solving this problem would involve:
 1. **Generate All Possible Primes**: Create a list of primes that are strictly less than the largest element in `nums`.
@@ -61,7 +61,7 @@ The naive approach to solving this problem would involve:
 
 However, this brute-force method would be inefficient for larger arrays, as it requires recalculating primes multiple times and does not optimize for minimal operations.
 
-### 🕰️ Time Complexity of Basic Solution
+### Time Complexity of Basic Solution
 - **Prime Generation:** If we generate primes up to the maximum of `nums`, this can take `O(N^2)` in the worst case.
 - **Checking Strict Order:** Each element may require an operation, resulting in an additional `O(N)` complexity.
 
@@ -69,7 +69,7 @@ This leads to an overall complexity of about **O(N^2)**, which may be too slow f
 
 ---
 
-## 💡 Optimized Solution: Using Precomputed Primes and Binary Search 🧑‍💻
+## Optimized Solution: Using Precomputed Primes and Binary Search
 
 The optimized solution leverages a few key strategies:
 1. **Precompute Primes**: We first generate a list of primes up to the largest element in `nums` using a prime-checking algorithm (like the Sieve of Eratosthenes).
@@ -80,7 +80,7 @@ This approach is efficient because:
 - **Binary Search**: Finding the appropriate prime for each element can be done in `O(log P)` where `P` is the number of primes, reducing unnecessary checks.
 - **Single Pass**: We process each element once, making this solution very efficient.
 
-### 🚀 Optimized Solution Code
+### Optimized Solution Code
 
 ```python
 from bisect import bisect_right
@@ -112,7 +112,7 @@ class Solution:
 
 ---
 
-### 🕰️ Time Complexity Analysis
+### Time Complexity Analysis
 
 **Prime Generation**: Generating primes up to `max(nums)` requires `O(N log log N)` using the Sieve of Eratosthenes.
 
@@ -122,7 +122,7 @@ class Solution:
 
 ---
 
-## 🧮 Example Walkthrough with Higher Numbers
+## Example Walkthrough with Higher Numbers
 
 Let’s take a closer look with an example that has larger values to understand how the solution operates efficiently.
 
@@ -144,8 +144,8 @@ After these adjustments, `nums = [20, 25, 25, 40]` is strictly increasing, so we
 
 ---
 
-## 🔚 Conclusion
+## Conclusion
 
 This problem demonstrates a powerful combination of binary search and precomputed primes to solve a constraint-heavy problem efficiently. By leveraging **prime subtraction**, we can convert an unsorted array into a strictly increasing sequence, given that the conditions allow. This approach can be valuable in mathematical programming scenarios, emphasizing optimization through **binary search** and **sieve algorithms**.
 
-With this in mind, **prime subtraction operation** provides a unique way to enforce ordering on arrays without traditional sorting, offering a neat mix of number theory and algorithmic efficiency! 🎉
+With this in mind, **prime subtraction operation** provides a unique way to enforce ordering on arrays without traditional sorting, offering a neat mix of number theory and algorithmic efficiency!

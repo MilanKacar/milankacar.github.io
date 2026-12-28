@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#37 2406. Divide Intervals Into Minimum Number of Groups 🧠🚀"
+title: "#37 2406. Divide Intervals Into Minimum Number of Groups"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum]
@@ -10,7 +10,7 @@ In this problem, we are tasked with dividing a set of intervals into groups such
 
 Understanding how to approach this problem can be useful in various real-world scenarios, such as scheduling tasks, organizing events, or managing resource allocation where different intervals represent tasks that need exclusive time slots.
 
-### 📝 Problem Statement
+### Problem Statement
 You are given a 2D integer array `intervals`, where each element `intervals[i] = [lefti, righti]` represents an inclusive interval `[lefti, righti]`. The challenge is to divide the intervals into one or more groups so that no intervals within the same group overlap.
 
 Two intervals overlap if they share at least one number. For example, intervals `[1, 5]` and `[5, 8]` overlap because they intersect at `5`.
@@ -33,7 +33,7 @@ It can be proven that it's impossible to divide the intervals into fewer than 3 
 **Output**: `1`  
 **Explanation**: None of the intervals overlap with each other, so all of them can be grouped together.
 
-### 🛠️ Solution
+### Solution
 
 To solve this problem, we can break it down into several key steps:
 
@@ -47,13 +47,13 @@ To solve this problem, we can break it down into several key steps:
 3. **Tracking overlapping intervals**: 
    - As we process the sorted events, we maintain a running count of the number of overlapping intervals. The maximum number of overlapping intervals at any point tells us how many groups we need.
 
-### 💡 Key Insight:
+### Key Insight:
 The key insight here is that the minimum number of groups required is equal to the maximum number of overlapping intervals at any given time. If multiple intervals overlap at a single point in time, they all need to be in separate groups.
 
-### ⏳ Time Complexity (for both basic and optimized solutions)
+### Time Complexity (for both basic and optimized solutions)
 Since we need to sort the events and then process them, the time complexity is dominated by the sorting step. Therefore, the time complexity is **O(n log n)**, where `n` is the number of intervals. This is efficient enough for the problem's constraint of up to 100,000 intervals.
 
-### 🧑‍💻 Python Code
+### Python Code
 
 Here is the Python code implementing the optimized solution.
 
@@ -81,7 +81,7 @@ def minGroups(intervals):
     return groups
 ```
 
-### 🔍 Example Walkthrough
+### Example Walkthrough
 
 Let’s walk through the first example step by step:
 
@@ -108,7 +108,7 @@ Let’s walk through the first example step by step:
 
 **Output**: The minimum number of groups required is `3`.
 
-### 🔚 Conclusion
+### Conclusion
 
 In this problem, we used an event-based approach to efficiently track the number of overlapping intervals. By converting each interval into start and end events and sorting them, we were able to calculate the maximum overlap at any point in time. This value directly tells us how many groups are necessary.
 

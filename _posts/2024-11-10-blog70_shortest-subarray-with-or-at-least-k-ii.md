@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#70 0️⃣0️⃣1️⃣0️⃣ 3097. Shortest Subarray With OR at Least K II 🧠🚀"  
+title: "#70 00103097. Shortest Subarray With OR at Least K II "  
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Bit Manipulation, Sliding Window]
@@ -8,11 +8,11 @@ tags: [Array, Bit Manipulation, Sliding Window]
 
 Given an array of non-negative integers, we aim to find the smallest subarray where the bitwise OR of all elements is at least a given integer `k`. This problem involves bit manipulation and sliding window techniques, which are essential for efficient solutions! 
 
-Let’s dive in to understand the problem, explore a basic solution, optimize it, and walk through examples with emojis along the way! 🚀
+Let’s dive in to understand the problem, explore a basic solution, optimize it, and walk through examples with emojis along the way!
 
 ---
 
-### 📝 Problem Statement
+### Problem Statement
 
 We are given:
 
@@ -28,7 +28,7 @@ A subarray is called **special** if the bitwise OR of all elements in the subarr
 
 ---
 
-### 🔍 Examples
+### Examples
 
 #### Example 1:
 - **Input**: `nums = [1, 2, 3]`, `k = 2`
@@ -47,13 +47,13 @@ A subarray is called **special** if the bitwise OR of all elements in the subarr
 
 ---
 
-### 🧠 Solution Approach
+### Solution Approach
 
 To solve this problem, we can use a **sliding window approach** paired with **bitwise operations**.
 
 ---
 
-### 🚀 Basic Solution and Intuition
+### Basic Solution and Intuition
 
 #### Key Observations:
 1. **Bitwise OR**: The OR operation between numbers keeps the bits set in both numbers, but also sets any bits that are `1` in either number. This property means that once a bit is set, it will remain set, making the OR value non-decreasing within a window.
@@ -66,7 +66,7 @@ To solve this problem, we can use a **sliding window approach** paired with **bi
 
 ---
 
-### 🔍 Bitwise Walkthrough Example: `nums = [2, 1, 8]`, `k = 10`
+### Bitwise Walkthrough Example: `nums = [2, 1, 8]`, `k = 10`
 
 #### Initial Setup
 - **Goal**: Find the shortest subarray where the OR of elements is at least `10` (binary `1010`).
@@ -123,7 +123,7 @@ Let’s keep a **bitwise OR** tracker `s` (initially `0`) and update it as we ex
 
 ---
 
-### 🧩 Additional Example with Bits: `nums = [5, 1, 4, 2, 8]`, `k = 7`
+### Additional Example with Bits: `nums = [5, 1, 4, 2, 8]`, `k = 7`
 
 #### Initial Setup
 - **Goal**: Find the shortest subarray where the OR is at least `7` (binary `0111`).
@@ -187,7 +187,7 @@ Final result for this example is `3`, the length of `[1, 4, 2]`, the shortest su
 ---
 
 
-### ✨ Optimized Solution
+### Optimized Solution
 
 The provided solution leverages a **sliding window with bitwise tracking**. We maintain a bit counter to track set bits within the window and modify the OR result dynamically. This allows efficient updates when expanding or shrinking the window.
 
@@ -224,13 +224,13 @@ def shortest_subarray_with_or_at_least_k(nums, k):
 
 ---
 
-### ⏱️ Time Complexity
+### Time Complexity
 
 This solution has a time complexity of **O(n)** because each element is processed once for expansion and once for contraction in the sliding window. This efficiency is essential for large inputs!
 
 ---
 
-### 🧐 Example Walkthrough (Detailed)
+### Example Walkthrough (Detailed)
 
 Let’s go through **Example 2** in detail to understand the process step-by-step.
 
@@ -270,7 +270,7 @@ Let’s go through **Example 2** in detail to understand the process step-by-ste
 
 ---
 
-### 🪖 Edge Cases
+### Edge Cases
 
 1. **No Solution**:
    - If `k` is very large, e.g., `nums = [1, 2, 4]` and `k = 1000`, there may be no subarray where OR reaches `k`. The function should return `-1`.
@@ -283,7 +283,7 @@ Let’s go through **Example 2** in detail to understand the process step-by-ste
 
 ---
 
-### 🔚 Conclusion
+### Conclusion
 
 This problem showcases the importance of bitwise operations and sliding window techniques in handling subarray conditions efficiently. The optimized solution ensures that we meet the problem constraints without excessive time complexity.
 

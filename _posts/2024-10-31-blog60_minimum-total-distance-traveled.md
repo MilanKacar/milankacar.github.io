@@ -1,14 +1,14 @@
 ---
 layout: post  
-title: "#60 🏁 2463. Minimum Total Distance Traveled 🧠🚀"
+title: "#60 2463. Minimum Total Distance Traveled"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Array, Dynamic Programming, Sorting]
 ---
 
-Imagine you’re managing a repair line where broken robots 🛠️ keep moving along a straight road to reach their assigned factories 🏭. The goal? To minimize the total distance that all the robots need to travel to get repaired! This problem is challenging, but by breaking it down, you can use Dynamic Programming (DP) to achieve an optimal solution. Let’s get into it! 🧑‍💻👇
+Imagine you’re managing a repair line where broken robots keep moving along a straight road to reach their assigned factories . The goal? To minimize the total distance that all the robots need to travel to get repaired! This problem is challenging, but by breaking it down, you can use Dynamic Programming (DP) to achieve an optimal solution. Let’s get into it!
 
-## 📜 Problem Statement
+## Problem Statement
 
 There are several **robots** and **factories** positioned along a one-dimensional **X-axis**. Each robot begins in a unique position, as does each factory. All robots are broken and need repair. You are given:
 
@@ -26,7 +26,7 @@ The objective is to **return the minimum total distance traveled** by all robots
 
 ---
 
-## 🧩 Example 1
+## Example 1
 
 ```plaintext
 Input: robot = [0, 4, 6], factory = [[2, 2], [6, 2]]
@@ -41,7 +41,7 @@ Total minimum distance = 4.
 
 ---
 
-## 🧩 Example 2
+## Example 2
 
 ```plaintext
 Input: robot = [1, -1], factory = [[-2, 1], [2, 1]]
@@ -55,7 +55,7 @@ Total minimum distance = 2.
 
 ---
 
-## 🚀 Approach to Solution
+## Approach to Solution
 
 ### Step-by-Step Breakdown
 
@@ -73,7 +73,7 @@ Total minimum distance = 2.
 4. **Combining Results Using Minimum**:
    - For each robot-factory pair, we choose the option that minimizes the distance traveled.
 
-### 🚧 Edge Cases to Consider
+### Edge Cases to Consider
 
 1. **Exact Fit of Robots to Factories**: When the number of robots exactly matches the sum of all factory limits.
 2. **Robots Positioned Closely Together**: Testing scenarios where robots are clustered near one or more factories.
@@ -82,7 +82,7 @@ Total minimum distance = 2.
 
 ---
 
-## 🔑 Solution Code
+## Solution Code
 
 Let’s implement this using Python. We’ll start by sorting `robot` and `factory` lists and then create our recursive DP function with memoization.
 
@@ -125,7 +125,7 @@ def minimum_total_distance(robot, factory):
 
 ---
 
-## 📈 Time Complexity Analysis
+## Time Complexity Analysis
 
 ### Explanation of Complexity:
 
@@ -136,7 +136,7 @@ The final complexity is **O(n \times m \times max(limit))**, making this approac
 
 ---
 
-## 🔍 Example Walkthrough with Larger Numbers
+## Example Walkthrough with Larger Numbers
 
 Imagine we have `robot = [100, 300, 500, 700]` and `factory = [[200, 2], [600, 2]]`. Here's how it works:
 
@@ -155,7 +155,7 @@ Imagine we have `robot = [100, 300, 500, 700]` and `factory = [[200, 2], [600, 2
 
 ---
 
-## 🧪 Edge Cases Explored
+## Edge Cases Explored
 
 1. **One Robot and Multiple Factories**:
    - `robot = [0]`, `factory = [[-100, 1], [100, 1]]`
@@ -169,6 +169,6 @@ Imagine we have `robot = [100, 300, 500, 700]` and `factory = [[200, 2], [600, 2
 
 ---
 
-## ✨ Conclusion
+## Conclusion
 
 This approach leverages sorting, dynamic programming, and memoization to solve a complex pathfinding and assignment problem in minimal time. By breaking down the steps, we minimize each robot's travel based on available capacity. This solution scales effectively to handle the upper bounds of input constraints and is optimal for scenarios requiring resource allocation with travel cost minimization.

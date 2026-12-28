@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#98 2554. Maximum Number of Integers to Choose From a Range I 🚀🧠"
+title: "#98 2554. Maximum Number of Integers to Choose From a Range I"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, HashTable, Binary Search, Greedy, Sorting]
 ---
 
-In this blog post, we're tackling a fun and challenging problem: selecting integers while respecting some tricky rules. It’s like solving a puzzle where every piece must fit perfectly. 🤓 Let’s dive in and break it down step by step! 💪
+In this blog post, we're tackling a fun and challenging problem: selecting integers while respecting some tricky rules. It’s like solving a puzzle where every piece must fit perfectly. Let’s dive in and break it down step by step!
 
 ---
 
-### 📝 Problem Statement 📋
+### Problem Statement
 
 You are given an integer array `banned`, and two integers `n` and `maxSum`. Your task is to choose integers from the range `[1, n]` such that:
 
@@ -22,7 +22,7 @@ Your goal is to **maximize the number of integers you can choose** while followi
 
 ---
 
-#### 🔍 Examples 🔗
+#### Examples
 
 **Example 1:**
 ```plaintext
@@ -47,7 +47,7 @@ Explanation: All integers from 1 to 7 can be chosen, as their sum is 28, which i
 
 ---
 
-### 🛠️ Constraints 📐
+### Constraints
 
 - $$ 1 \leq \text{banned.length} \leq 10^4 $$
 - $$ 1 \leq \text{banned[i]}, n \leq 10^4 $$
@@ -55,13 +55,13 @@ Explanation: All integers from 1 to 7 can be chosen, as their sum is 28, which i
 
 ---
 
-### 🧠 Approach and Solutions 🧩
+### Approach and Solutions
 
 Understanding the problem and its nuances is key to crafting an efficient solution. Here's a more detailed breakdown of how we approach this problem and arrive at the optimal solution.
 
 ---
 
-#### 🧩 Step 1: Analyze the Problem
+#### Step 1: Analyze the Problem
 
 We aim to maximize the count of integers selected from the range `[1, n]` while adhering to three constraints:
 
@@ -76,7 +76,7 @@ We aim to maximize the count of integers selected from the range `[1, n]` while 
 
 ---
 
-#### 🛠️ Step 2: Outline the Solution
+#### Step 2: Outline the Solution
 
 1. **Filter the Banned Numbers**:
    - Use a set to store banned numbers. This ensures constant-time lookups, critical for keeping our solution efficient.
@@ -95,7 +95,7 @@ We aim to maximize the count of integers selected from the range `[1, n]` while 
 
 ---
 
-#### 📋 Pseudocode for Clarity
+#### Pseudocode for Clarity
 
 Here’s the pseudocode that captures the above logic:
 
@@ -111,7 +111,7 @@ Here’s the pseudocode that captures the above logic:
 
 ---
 
-#### 💡 Why Greedy Works Here
+#### Why Greedy Works Here
 
 The greedy approach works because:
 - **Smaller numbers**: Selecting numbers from smallest to largest ensures we can pick the maximum count without breaching `maxSum`.
@@ -119,7 +119,7 @@ The greedy approach works because:
 
 ---
 
-### 🔍 Alternative Approaches: Why Not Use Them?
+### Alternative Approaches: Why Not Use Them?
 
 It’s worth exploring other potential solutions to understand why the greedy approach is optimal.
 
@@ -144,7 +144,7 @@ We could think about this as a subset-sum problem and try solving it with dynami
 
 ---
 
-### 🔑 Detailed Steps in Greedy Approach
+### Detailed Steps in Greedy Approach
 
 Let’s break down each part of the greedy approach for clarity.
 
@@ -180,9 +180,9 @@ count += 1
 
 ---
 
-### 🛠️ Space and Time Complexity Analysis
+### Space and Time Complexity Analysis
 
-#### 🕒 Time Complexity
+#### Time Complexity
 1. **Creating the Banned Set**:
    - Takes $$ O(b) $$, where $$ b $$ is the length of the `banned` array.
    
@@ -191,7 +191,7 @@ count += 1
 
 Overall: $$ O(n + b) $$, which is highly efficient.
 
-#### 💾 Space Complexity
+#### Space Complexity
 1. **Banned Set**:
    - Requires $$ O(b) $$ additional space for storing banned numbers.
 
@@ -199,7 +199,7 @@ Overall: $$ O(b) $$.
 
 ---
 
-### 🔍 Edge Cases 🧩
+### Edge Cases
 
 Here are additional edge cases to consider:
 
@@ -239,7 +239,7 @@ Output: 4
 
 ---
 
-#### 🔑 Key Insights
+#### Key Insights
 
 1. **Filter banned numbers**: Create a set of banned numbers for quick lookup.
 2. **Iterate through valid numbers**: Loop through numbers $$ 1 $$ to $$ n $$ and skip the banned ones.
@@ -248,11 +248,11 @@ Output: 4
 
 ---
 
-### 🛠️ Implementation: One Optimal Solution 🚀
+### Implementation: One Optimal Solution
 
 Since both the **basic** and **optimized** solutions have the same time complexity, we'll focus on the single optimal approach.
 
-#### Optimal Solution 💡
+#### Optimal Solution
 
 **Steps:**
 1. Add all banned numbers to a set for $$ O(1) $$ lookup.
@@ -266,7 +266,7 @@ Since both the **basic** and **optimized** solutions have the same time complexi
 
 ---
 
-### 🐍 Python Code 🖥️
+### Python Code
 
 ```python
 def maxCount(banned, n, maxSum):
@@ -289,7 +289,7 @@ def maxCount(banned, n, maxSum):
 
 ---
 
-### 📊 Example Walkthrough: Large Case 🔍
+### Example Walkthrough: Large Case
 
 Let’s walk through a larger example step-by-step to solidify the understanding:
 
@@ -325,7 +325,7 @@ maxSum = 50
 
 ---
 
-### 🔍 Edge Cases 🧩
+### Edge Cases
 
 1. **All numbers are banned**:
    ```plaintext
@@ -357,14 +357,14 @@ maxSum = 50
 
 ---
 
-### 🏁 Conclusion 🎯
+### Conclusion
 
 This problem demonstrates the power of a **greedy approach** and the importance of efficiently managing constraints. By leveraging sets for fast lookups and iterating systematically, we maximize the number of integers while respecting all the rules.
 
 ---
 
-### ⭐ Final Thoughts 🌟
+### Final Thoughts
 
-Problems like this are great for honing your skills in **algorithmic thinking** and **constraint management**. Whether you're prepping for interviews or sharpening your problem-solving abilities, tackling these challenges will make you a better programmer. 🚀
+Problems like this are great for honing your skills in **algorithmic thinking** and **constraint management**. Whether you're prepping for interviews or sharpening your problem-solving abilities, tackling these challenges will make you a better programmer.
 
-Ready for the next challenge? Let’s keep coding! 💻
+Ready for the next challenge? Let’s keep coding!

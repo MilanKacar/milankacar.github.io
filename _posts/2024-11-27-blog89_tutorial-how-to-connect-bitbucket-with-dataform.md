@@ -1,18 +1,18 @@
 ---
 layout: post  
-title: "#89 🔗 Connect Bitbucket to Dataform 🚀🧠"
+title: "#89 Connect Bitbucket to Dataform"
 categories: [Tutorial, Programming]
 difficulty: Easy
 tags: [GCP]
 ---
 
-Are you ready to streamline your data workflows by connecting **Bitbucket** with **Dataform**? Let's dive into this guide and make your data integration journey smoother than ever. 🚀  
+Are you ready to streamline your data workflows by connecting **Bitbucket** with **Dataform**? Let's dive into this guide and make your data integration journey smoother than ever.  
 
-Dataform empowers you to orchestrate and manage your SQL-based workflows, and by linking it with Bitbucket, you can version-control your data projects like a pro! 💾 But here's the catch: **Dataform only supports SSH for connecting with Bitbucket repositories**. No worries—we'll cover everything you need to set this up step by step. 😊  
+Dataform empowers you to orchestrate and manage your SQL-based workflows, and by linking it with Bitbucket, you can version-control your data projects like a pro! But here's the catch: **Dataform only supports SSH for connecting with Bitbucket repositories**. No worries—we'll cover everything you need to set this up step by step.  
 
 ---
 
-## 🛠️ **Prerequisites**  
+## **Prerequisites**  
 Before we dive into the setup, make sure you have the following ready:  
 
 1. A **Bitbucket** repository to store your Dataform project.  
@@ -22,10 +22,10 @@ Before we dive into the setup, make sure you have the following ready:
 
 ---
 
-## 📋 **Step 1: Generate SSH Keys**  
+## **Step 1: Generate SSH Keys**  
 To connect Dataform to Bitbucket via SSH, you need an SSH key pair.  
 
-### 🔑 **Generating an SSH Key Pair**  
+### **Generating an SSH Key Pair**  
 1. Open a terminal (Linux/Mac) or Git Bash (Windows).  
 2. Run the following command to generate your SSH key pair:  
 
@@ -41,7 +41,7 @@ To connect Dataform to Bitbucket via SSH, you need an SSH key pair.
 
 ---
 
-## 🔗 **Step 2: Add Your SSH Key to Bitbucket**  
+## **Step 2: Add Your SSH Key to Bitbucket**  
 Now that you have your SSH keys, let's add the public key to Bitbucket.  
 
 1. **Log in to your Bitbucket account**.  
@@ -57,7 +57,7 @@ Now that you have your SSH keys, let's add the public key to Bitbucket.
 
 ---
 
-## 🖥️ **Step 3: Configure Your Dataform Project**  
+## **Step 3: Configure Your Dataform Project**  
 Now, let's connect your Bitbucket repository with your Dataform workspace.  
 
 ### **Add the SSH Key to Dataform**  
@@ -69,7 +69,7 @@ Now, let's connect your Bitbucket repository with your Dataform workspace.
 6. In new tab in GCP - go to `Secret Manager` and there go to `CREATE SECRET` 
 7. Upload your **private SSH key** (`id_rsa`) you generated earlier.  
 
-   > ⚠️ **Important:** Ensure the private key file does not have a passphrase. If it does, remove it using:  
+   > **Important:** Ensure the private key file does not have a passphrase. If it does, remove it using:  
    > ```bash
    > ssh-keygen -p -f ~/.ssh/id_rsa
    > ```  
@@ -87,10 +87,10 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDQeJzhupRu0u0cdegZIa8e86EG2qOCsIsD1Xw0xSei
 ![Dataform connected to the bitbucket]({{ site.baseurl }}/images/dataform_bitbucket.png)
 ---
 
-## 🎉 **Conclusion**  
-Congratulations! 🎊 You've successfully connected Bitbucket with Dataform using SSH. With this setup, you can now manage your Dataform projects like a Git pro—track changes, collaborate efficiently, and automate workflows.  
+## **Conclusion**  
+Congratulations! You've successfully connected Bitbucket with Dataform using SSH. With this setup, you can now manage your Dataform projects like a Git pro—track changes, collaborate efficiently, and automate workflows.  
 
-Happy coding! 💻✨  
+Happy coding!  
 
-If you have any questions or face any hiccups, drop a comment below. Let's build something amazing together! 🌟
+If you have any questions or face any hiccups, drop a comment below. Let's build something amazing together!
 

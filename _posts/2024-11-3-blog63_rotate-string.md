@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#63 🔄 796. Rotate String 🧠🚀"
+title: "#63 796. Rotate String"
 categories: [LeetCode, Programming]
 difficulty: Easy
 tags: [String, String Matching]
 ---
 
-Imagine you have two strings, `s` and `goal`, and you want to know if you can rotate `s` some number of times so it matches `goal`. Let's dive into how to solve this with some cool insights and a clean algorithm! 🌐✨
+Imagine you have two strings, `s` and `goal`, and you want to know if you can rotate `s` some number of times so it matches `goal`. Let's dive into how to solve this with some cool insights and a clean algorithm!
 
 ---
 
-## 📜 Problem Statement
+## Problem Statement
 
 Given two strings `s` and `goal`, your task is to check if `s` can be rotated to become `goal`. A rotation (or shift) moves the first character of `s` to the last position. If we perform enough rotations on `s`, we may or may not match `goal`.
 
@@ -21,7 +21,7 @@ Given two strings `s` and `goal`, your task is to check if `s` can be rotated to
 
 ---
 
-## 🧩 Example Scenarios
+## Example Scenarios
 
 ### Example 1
 **Input**:  
@@ -45,9 +45,9 @@ No amount of rotation on `s` can turn it into `goal`.
 
 ---
 
-## 🛠️ Solution Approaches
+## Solution Approaches
 
-### 👶 Basic Solution (Intuitive Approach)
+### Basic Solution (Intuitive Approach)
 
 The most intuitive way to solve this is by rotating the string `s` manually and checking if it ever matches `goal`.
 
@@ -57,7 +57,7 @@ The most intuitive way to solve this is by rotating the string `s` manually and 
 
 This approach is straightforward, but it may not be optimal for larger strings. Let’s analyze its time complexity.
 
-#### 🕒 Time Complexity of Basic Solution
+#### Time Complexity of Basic Solution
 
 For each rotation, we compare `s` with `goal`, which takes `O(n)` time. If we perform `n` rotations, the overall time complexity becomes `O(n^2)`.
 
@@ -78,7 +78,7 @@ def rotate_string(s: str, goal: str) -> bool:
 
 ---
 
-### 🚀 Optimized Solution (Concatenate Trick)
+### Optimized Solution (Concatenate Trick)
 
 Let’s optimize our approach with a clever trick! Instead of rotating `s` multiple times, consider the **concatenation of `s` with itself**. When `s` is doubled (i.e., `s + s`), it contains all possible rotations of `s` as its substrings. For example:
 
@@ -91,7 +91,7 @@ With this trick, our solution simplifies to just checking if `goal` is a substri
 2. **Concatenate `s` with itself**: Create a new string `doubled_s = s + s`.
 3. **Check if `goal` is a substring of `doubled_s`**: If it is, then `s` can be rotated to match `goal`.
 
-#### 🕒 Time Complexity of Optimized Solution
+#### Time Complexity of Optimized Solution
 
 This approach takes `O(n)` to create `doubled_s` and `O(n)` to check if `goal` is a substring of `doubled_s`, so the overall complexity is `O(n)`.
 
@@ -107,7 +107,7 @@ def rotate_string(s: str, goal: str) -> bool:
 
 ---
 
-## 🔍 Example Walkthrough
+## Example Walkthrough
 
 Let’s go through an example to see this solution in action.
 
@@ -129,7 +129,7 @@ Let’s go through an example to see this solution in action.
 
 ---
 
-## 🧪 Edge Cases
+## Edge Cases
 
 1. **Different Lengths**: If `s` and `goal` have different lengths, return `False`.
 2. **Identical Strings**: If `s` and `goal` are already the same, return `True`.
@@ -138,7 +138,7 @@ Let’s go through an example to see this solution in action.
 
 ---
 
-## 💡 Conclusion
+## Conclusion
 
 In this problem, we explored two different approaches to determine if a string can be rotated to match another string:
 
@@ -149,6 +149,6 @@ The concatenation method is clearly the more efficient solution. This technique 
 
 ---
 
-### 🎉 Summary
+### Summary
 
-This problem highlights the beauty of **thinking creatively** in coding—by realizing that every possible rotation of `s` is hidden within `s + s`, we unlock an optimized solution that’s both elegant and efficient. Try applying this trick to other rotation problems, and see the magic! ✨
+This problem highlights the beauty of **thinking creatively** in coding—by realizing that every possible rotation of `s` is hidden within `s + s`, we unlock an optimized solution that’s both elegant and efficient. Try applying this trick to other rotation problems, and see the magic!

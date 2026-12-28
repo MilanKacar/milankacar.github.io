@@ -1,15 +1,15 @@
 ---
 layout: post
-title: "#6 # Eigenvectors in Finance: Unlocking Hidden Insights 💼💡"
+title: "#6 # Eigenvectors in Finance: Unlocking Hidden Insights"
 categories: Finance
 difficulty: Medium
 ---
 
-In a previous [post](https://milankacar.github.io/math/finance/post1-linear-algebra-I/), I introduced the fundamental concepts of eigenvalues and eigenvectors. Today, we’re going to dive deeper into how these mathematical tools are applied in finance, particularly for portfolio optimization, risk management, and stress testing. Eigenvectors help us uncover hidden relationships between assets and risks that are otherwise difficult to see using traditional methods. We’ll illustrate this with real-world data, mathematical rigor, and a focus on practical applications. Let’s begin our journey into eigenvectors and financial analysis! 📊
+In a previous [post](https://milankacar.github.io/math/finance/post1-linear-algebra-I/), I introduced the fundamental concepts of eigenvalues and eigenvectors. Today, we’re going to dive deeper into how these mathematical tools are applied in finance, particularly for portfolio optimization, risk management, and stress testing. Eigenvectors help us uncover hidden relationships between assets and risks that are otherwise difficult to see using traditional methods. We’ll illustrate this with real-world data, mathematical rigor, and a focus on practical applications. Let’s begin our journey into eigenvectors and financial analysis!
 
 ---
 
-## 1. What Are Eigenvectors in Finance? 🤔
+## 1. What Are Eigenvectors in Finance?
 
 Eigenvectors and eigenvalues are crucial in understanding financial systems, particularly when analyzing covariance matrices. A covariance matrix shows the relationships between different assets and how their returns move together, capturing both their individual volatilities and how they interact. 
 
@@ -34,7 +34,7 @@ $$
 - The **diagonal elements** represent the **variance** of each stock’s returns. For example, 0.025 represents the variance of Apple’s returns.
 - The **off-diagonal elements** represent the **covariances** between different stock pairs. For example, 0.015 is the covariance between Apple and Tesla, indicating how their prices move together.
 
-### Eigenvector and Eigenvalue Calculation 🧮
+### Eigenvector and Eigenvalue Calculation
 
 Next, we calculate the **eigenvalues** and **eigenvectors** of this covariance matrix to gain insights into the underlying risk structure. Eigenvalues represent the total variance explained by each eigenvector, while eigenvectors reveal how assets within the portfolio contribute to the risk.
 
@@ -71,17 +71,17 @@ $$
 - **Eigenvector v₂**: Suggests that **Tesla** has a stronger influence relative to the other two stocks but in the opposite direction of Apple and Amazon.
 - **Eigenvector v₃**: Reflects a more specific factor where **Amazon** behaves oppositely to the others.
 
-### Deeper Analysis 🔍
+### Deeper Analysis
 
 The eigenvalue **λ₁** represents 60% of the total portfolio risk, which shows that the portfolio’s risk is predominantly driven by common movements in the **technology sector**. Eigenvector **v₁** highlights that all three stocks are positively correlated, which poses a significant risk if the sector experiences a downturn.
 
-### Portfolio Optimization Insight 📈
+### Portfolio Optimization Insight
 
 Investors using eigenvector analysis may choose to mitigate this risk by diversifying into **low-correlation assets**. For instance, adding stocks from **energy** or **consumer staples** sectors, like **ExxonMobil (XOM)** or **Coca-Cola (KO)**, can reduce exposure to technology-specific risk and lessen reliance on the dominant eigenvector.
 
 ---
 
-## 2. Principal Component Analysis (PCA): Simplifying Complex Portfolios 🧩
+## 2. Principal Component Analysis (PCA): Simplifying Complex Portfolios
 
 As portfolios grow larger, analyzing every covariance becomes increasingly difficult. This is where **Principal Component Analysis (PCA)**, which relies on eigenvectors, is highly valuable. PCA reduces the complexity of large portfolios by identifying the **principal components**—the most important factors driving risk—and allowing analysts to focus on the key drivers of variance.
 
@@ -114,7 +114,7 @@ PCA helps us reduce the dimensionality of our data, allowing us to express the e
 
 ---
 
-## 3. Stress Testing Portfolios: Eigenvectors During Market Shocks 🌪️
+## 3. Stress Testing Portfolios: Eigenvectors During Market Shocks
 
 Eigenvectors also have critical applications in **stress testing** portfolios. By understanding how eigenvectors change under different stress scenarios, investors can anticipate how their portfolios might behave during crises.
 
@@ -152,7 +152,7 @@ Understanding these shifts allows portfolio managers to design **stress scenario
 
 ---
 
-## 4. Hedging Systemic Risks with Eigenvectors 🎯
+## 4. Hedging Systemic Risks with Eigenvectors
 
 Eigenvectors provide powerful insights into the risk structure of portfolios, helping investors identify the major sources of risk and design effective **hedging strategies**. By analyzing eigenvectors, investors can create **hedge portfolios** that offset specific risk factors.
 
@@ -170,8 +170,8 @@ By identifying the most influential eigenvectors, investors can take precise act
 
 ---
 
-## Conclusion: Eigenvectors as a Key Tool for Advanced Financial Analysis 🔑
+## Conclusion: Eigenvectors as a Key Tool for Advanced Financial Analysis
 
 Eigenvectors and eigenvalues go beyond simple mathematical abstractions; they are essential tools for modern finance. By uncovering hidden relationships in covariance matrices, eigenvectors allow us to optimize portfolios, manage risk, and prepare for crises. Whether it's reducing complexity through **PCA**, protecting against market-wide collapses with **stress testing**, or **hedging** against specific risk factors, eigenvectors help us navigate the intricate dynamics of financial markets with precision.
 
-From the **2008 financial crisis** to the rapidly evolving markets of today, eigenvectors continue to provide critical insights that lead to smarter investment decisions. 🔍
+From the **2008 financial crisis** to the rapidly evolving markets of today, eigenvectors continue to provide critical insights that lead to smarter investment decisions.

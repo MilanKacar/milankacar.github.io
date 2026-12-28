@@ -1,7 +1,7 @@
 ---
 
 layout: post
-title: "#126 Breaking Down Byte Pair Encoding: The Mathematics of Subword Tokenization 🧮"
+title: "#126 Breaking Down Byte Pair Encoding: The Mathematics of Subword Tokenization"
 categories: [AI, Software Engineering, Mathematics]
 tags: [LLM, NLP, Algorithms, Machine Learning, Data Science]
 difficulty: High

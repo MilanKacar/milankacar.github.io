@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#49 🔍🌳 1106. Parsing A Boolean Expression 🧠🚀"
+title: "#49 1106. Parsing A Boolean Expression"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [String, Stack, Recursion]
 ---
 
-In this post, we'll tackle an exciting problem: finding the **Kth largest level sum** in a binary tree. 🌲 Each level of a binary tree contains nodes with specific values, and our goal is to compute the sum of these nodes for every level, then pick out the Kth largest sum. Whether you're into **BFS**, **DFS**, or both, you'll love diving deep into this one! 😎
+In this post, we'll tackle an exciting problem: finding the **Kth largest level sum** in a binary tree. Each level of a binary tree contains nodes with specific values, and our goal is to compute the sum of these nodes for every level, then pick out the Kth largest sum. Whether you're into **BFS**, **DFS**, or both, you'll love diving deep into this one!
 
 ---
 
-### 📝 Problem Statement
+### Problem Statement
 You are given the root of a binary tree and a positive integer `k`. The **level sum** is defined as the sum of values of all nodes at the same level in the tree. The task is to find the **Kth largest level sum**. If there are fewer levels than `k`, return `-1`.
 
 Two nodes are considered on the same level if they have the same distance from the root node.
@@ -25,7 +25,7 @@ Two nodes are considered on the same level if they have the same distance from t
 
 ---
 
-### 💡 Example 1:
+### Example 1:
 
 **Input:**
 ```plaintext
@@ -46,7 +46,7 @@ The level sums are:
 
 The **2nd largest level sum** is `13`.
 
-### 💡 Example 2:
+### Example 2:
 
 **Input:**
 ```plaintext
@@ -68,7 +68,7 @@ The **largest level sum** is `3`.
 
 ---
 
-### 💻 Basic Solution — BFS Approach 🎒
+### Basic Solution — BFS Approach
 
 To solve this problem, we need to compute the sum of all nodes at each level of the binary tree and then extract the **Kth largest sum**. A simple way to traverse a tree level-by-level is through **Breadth-First Search (BFS)**.
 
@@ -77,7 +77,7 @@ To solve this problem, we need to compute the sum of all nodes at each level of 
 2. Store all the sums in a list or priority queue (heap).
 3. Sort the sums in **descending order** and return the Kth largest sum. If there are fewer than `k` levels, return `-1`.
 
-#### 🧑‍💻 Python Code:
+#### Python Code:
 ```python
 from collections import deque
 
@@ -113,13 +113,13 @@ def kthLargestLevelSum(root, k):
     return level_sums[k-1] if k <= len(level_sums) else -1
 ```
 
-### ⏱️ Time Complexity of Basic Solution:
+### Time Complexity of Basic Solution:
 - **Time Complexity**: `O(n log n)` where `n` is the number of nodes. The BFS traversal takes `O(n)` time, and sorting the list of level sums takes `O(n log n)`.
 - **Space Complexity**: `O(n)` for storing the sums of each level.
 
 ---
 
-### ⚡ Optimized Solution — Max Heap Approach 🛠️
+### Optimized Solution — Max Heap Approach
 
 To avoid the costly sorting step, we can optimize this solution by using a **max heap**. The idea is to maintain the `k` largest level sums during the BFS traversal.
 
@@ -129,7 +129,7 @@ To avoid the costly sorting step, we can optimize this solution by using a **max
 3. Once the heap contains `k` sums, compare the current level sum to the smallest element in the heap. If the current sum is larger, remove the smallest element from the heap and insert the current sum.
 4. If there are fewer than `k` levels, return `-1`.
 
-#### 🧑‍💻 Python Code:
+#### Python Code:
 ```python
 import heapq
 from collections import deque
@@ -163,13 +163,13 @@ def kthLargestLevelSum(root, k):
     return min_heap[0] if len(min_heap) == k else -1
 ```
 
-### ⏱️ Time Complexity of Optimized Solution:
+### Time Complexity of Optimized Solution:
 - **Time Complexity**: `O(n log k)` because we maintain a heap of size `k`. Inserting and deleting from the heap takes `O(log k)`, and we perform these operations `n` times for each level sum.
 - **Space Complexity**: `O(k)` for the heap, which stores the top `k` largest sums.
 
 ---
 
-### 🔍 Example Walkthrough with Higher Numbers 💪
+### Example Walkthrough with Higher Numbers
 
 Let’s walk through an example with larger numbers to see how both the basic and optimized solutions work.
 
@@ -205,7 +205,7 @@ The level sums are `[20, 45, 75, 13]`. The **3rd largest sum** is `20`.
 
 ---
 
-### ✨ Conclusion
+### Conclusion
 
 In this post, we explored how to solve the problem of finding the **Kth largest level sum** in a binary tree. We discussed two approaches:
 - **Basic Solution** using **BFS** and sorting the level sums.
@@ -213,4 +213,4 @@ In this post, we explored how to solve the problem of finding the **Kth largest 
 
 We showed that the optimized approach is more efficient for large trees when `k` is small, as it avoids the need to sort all level sums. This solution gives a time complexity of `O(n log k)` rather than `O(n log n)`.
 
-Now, you have the tools to tackle this problem in an interview or on your own coding journey! Happy coding! 😄🌲
+Now, you have the tools to tackle this problem in an interview or on your own coding journey! Happy coding!

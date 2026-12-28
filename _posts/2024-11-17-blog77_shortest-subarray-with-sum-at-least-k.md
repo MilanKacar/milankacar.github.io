@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#77 🔢📏 862. Shortest Subarray with Sum at Least K 🧠🚀"    
+title: "#77 862. Shortest Subarray with Sum at Least K "    
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Array, Binary Search, Queue, Sliding Window, Heap (Priority Queue), Prefix Sum, Monotonic Queue]
 ---
 
-Finding the shortest subarray with a sum of at least $$ k $$ is a tricky but highly rewarding challenge. This problem merges concepts like prefix sums, sliding windows, and deques, making it an absolute gem for algorithm enthusiasts! Let’s solve it step by step while keeping it fun and engaging with loads of examples and insights! 🌟
+Finding the shortest subarray with a sum of at least $$ k $$ is a tricky but highly rewarding challenge. This problem merges concepts like prefix sums, sliding windows, and deques, making it an absolute gem for algorithm enthusiasts! Let’s solve it step by step while keeping it fun and engaging with loads of examples and insights!
 
 ---
 
-### Problem Statement 📜
+### Problem Statement
 
 You are given:
 - An integer array `nums`
@@ -23,7 +23,7 @@ A **subarray** is a contiguous part of an array.
 
 ---
 
-### Examples 📊
+### Examples
 
 #### Example 1:
 **Input**:  
@@ -51,7 +51,7 @@ The entire array `[2, -1, 2]` has a sum of $$ 3 $$, which satisfies the conditio
 
 ---
 
-### Constraints 🔐
+### Constraints
 
 - $$ 1 \leq \text{nums.length} \leq 10^5 $$
 - $$ -10^5 \leq \text{nums[i]} \leq 10^5 $$
@@ -59,7 +59,7 @@ The entire array `[2, -1, 2]` has a sum of $$ 3 $$, which satisfies the conditio
 
 ---
 
-### 🧩 Edge Cases to Consider:
+### Edge Cases to Consider:
 1. **Array with one element**:
    - If the element is $$ \geq k $$, return 1. Otherwise, return -1.
 2. **All elements negative**:
@@ -73,7 +73,7 @@ The entire array `[2, -1, 2]` has a sum of $$ 3 $$, which satisfies the conditio
 
 ---
 
-### Brute-Force Solution 🛠️
+### Brute-Force Solution
 
 The brute-force approach is simple to understand:
 1. Try every possible subarray.
@@ -104,14 +104,14 @@ def shortestSubarray_bruteforce(nums, k):
 #### Time Complexity:
 - **Outer Loop**: Runs $$ n $$ times.
 - **Inner Loop**: Runs up to $$ n $$ times for each iteration.
-- **Total**: $$ O(n^2) $$. Too slow for large inputs. 🚨
+- **Total**: $$ O(n^2) $$. Too slow for large inputs.
 
 #### Space Complexity:
 - **Memory**: $$ O(1) $$.
 
 ---
 
-### Optimized Solution 💡
+### Optimized Solution
 
 The brute-force solution is too slow for large arrays. We need an efficient approach that combines **prefix sums** and a **deque**.
 
@@ -170,14 +170,14 @@ class Solution:
 #### Time Complexity:
 - **Prefix Sums**: $$ O(n) $$
 - **Deque Operations**: Each index is added/removed once $$ O(n) $$.
-- **Total**: $$ O(n) $$. 🎉
+- **Total**: $$ O(n) $$.
 
 #### Space Complexity:
 - $$ O(n) $$ for prefix sums and deque.
 
 ---
 
-### Walkthrough Example 🔍
+### Walkthrough Example
 
 #### Input:
 `nums = [2, -1, 2], k = 3`
@@ -197,7 +197,7 @@ class Solution:
 
 ---
 
-### Edge Case Walkthrough 🌟
+### Edge Case Walkthrough
 
 #### Input:
 `nums = [-5, -4, -3], k = 1`
@@ -209,10 +209,10 @@ class Solution:
 
 ---
 
-### Conclusion ✨
+### Conclusion
 
 This problem showcases how combining **prefix sums** with a **deque** can optimize sliding-window-like challenges.  
 - **Brute-Force Approach**: Simple but inefficient ($$ O(n^2) $$).
 - **Optimized Approach**: Elegant and efficient ($$ O(n) $$).
 
-Mastering this technique will empower you to tackle similar hard-level problems in arrays. Happy coding! 😊
+Mastering this technique will empower you to tackle similar hard-level problems in arrays. Happy coding!

@@ -1,14 +1,14 @@
 ---
 layout: post  
-title: "#17 1381. Design a Stack With Increment Operation 🚀"  
+title: "#17 1381. Design a Stack With Increment Operation "  
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Stack, Design]
 ---
 
-Hey 😄 Today, we'll be solving an interesting stack problem: designing a stack that supports **increment operations** in addition to the usual `push` and `pop`. Ready? Let’s dive in!
+Hey Today, we'll be solving an interesting stack problem: designing a stack that supports **increment operations** in addition to the usual `push` and `pop`. Ready? Let’s dive in!
 
-### Problem Statement 📝
+### Problem Statement
 
 We need to implement a **CustomStack** class with the following features:
 
@@ -17,7 +17,7 @@ We need to implement a **CustomStack** class with the following features:
 3. **int pop()**: Removes and returns the top element of the stack. Returns `-1` if the stack is empty.
 4. **void inc(int k, int val)**: Increments the bottom `k` elements by `val`. If the stack has fewer than `k` elements, increment all elements.
 
-### Example 🧐
+### Example
 
 ```plaintext
 Input
@@ -42,7 +42,7 @@ Output
   - `pop()`: Returns `201`, stack becomes `[]`.
   - `pop()`: Returns `-1` (stack is empty).
 
-### 🛠️ Basic Python Solution
+### Basic Python Solution
 
 Let’s start by implementing a **simple solution** using a list. For the `push`, `pop`, and `increment` operations, we will perform actions directly on the stack list.
 
@@ -67,18 +67,18 @@ class CustomStack:
             self.stack[i] += val
 ```
 
-### Explanation 🧑‍🏫
+### Explanation
 
 - **push(x)**: We check if the current stack size is less than `maxSize` and append `x` if it’s not full.
 - **pop()**: If the stack is non-empty, we remove and return the top element. If it’s empty, return `-1`.
 - **increment(k, val)**: We loop over the bottom `k` elements (or all elements if `k > len(stack)`) and add `val` to each of them.
 
-### Time Complexity ⏳
+### Time Complexity
 
 - **Push/Pop**: Both operations take **O(1)** time since we either append or pop an element from the stack.
 - **Increment**: This operation can take **O(k)** in the worst case when `k` is close to the size of the stack, as we iterate over the bottom `k` elements.
 
-### 🏎️ Optimized Python Solution
+### Optimized Python Solution
 
 The basic solution works, but we can **optimize the increment operation** to make it faster. Instead of incrementing every element during each call to `increment`, we can use a lazy increment approach. We maintain an extra list to record pending increments.
 
@@ -109,21 +109,21 @@ class CustomStack:
             self.incrementArr[limit - 1] += val
 ```
 
-### Explanation of the Optimized Solution 🚀
+### Explanation of the Optimized Solution
 
 - **Lazy Increment**: We keep a separate `incrementArr` array to track pending increments for each element. Instead of incrementing the elements directly, we add the increment values lazily. The increment is only applied when an element is popped.
 - **pop()**: When popping an element, we check its pending increment (from `incrementArr`) and adjust the next element’s increment.
   
-### Time Complexity ⏱️
+### Time Complexity
 
 - **Push/Pop**: Still takes **O(1)** time since appending or popping elements, and updating the lazy increment array happens in constant time.
 - **Increment**: Now takes **O(1)** time because we only modify the increment array instead of iterating through the stack elements.
 
-### Conclusion 🎯
+### Conclusion
 
 The optimized solution improves the **increment** operation from **O(k)** to **O(1)** using a lazy increment technique. All operations are now performed in constant time, making the solution efficient and scalable for larger inputs.
 
 - **Basic Solution**: Works with **O(k)** time for the `increment` function.
 - **Optimized Solution**: Improves the `increment` function to **O(1)** using lazy updates.
 
-That’s it for this problem! Feel free to try both approaches and see how they perform in practice. Happy coding! 💻🎉
+That’s it for this problem! Feel free to try both approaches and see how they perform in practice. Happy coding!

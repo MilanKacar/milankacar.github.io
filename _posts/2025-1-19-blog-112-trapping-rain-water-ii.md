@@ -1,18 +1,18 @@
 ---
 layout: post  
-title: "#112 💧 407. Trapping Rain Water II 🚀🧠"
+title: "#112 407. Trapping Rain Water II"
 categories: [LeetCode, Programming]
 difficulty: Hard
 tags: [Array, Breadth-First Search, Heap (Priority Queue), Matrix]
 ---
 
-Welcome to another thrilling coding adventure! 🚀 Today, we’re tackling **LeetCode Problem #407: Trapping Rain Water II**, a mind-bending challenge that’ll have you imagining rainwater collecting in valleys of a 2D elevation map. 🌄 
+Welcome to another thrilling coding adventure! Today, we’re tackling **LeetCode Problem #407: Trapping Rain Water II**, a mind-bending challenge that’ll have you imagining rainwater collecting in valleys of a 2D elevation map. 
 
-💡 Before we get started, let’s set the scene. Imagine you're surveying a landscape after a rainstorm. The elevation varies, and you're curious about how much water gets trapped between the heights. Well, that's exactly what this problem is about—only this time, we’re calculating it programmatically! 🧑‍💻 Let’s jump in! 
+Before we get started, let’s set the scene. Imagine you're surveying a landscape after a rainstorm. The elevation varies, and you're curious about how much water gets trapped between the heights. Well, that's exactly what this problem is about—only this time, we’re calculating it programmatically! Let’s jump in! 
 
 ---
 
-## 📜 Problem Statement
+## Problem Statement
 
 Given an `m x n` integer matrix `heightMap`, where each value represents the height of a unit cell in a 2D elevation map, return the total volume of water trapped after raining. Water cannot flow out of the outermost boundaries of the map, and it is always trapped according to the heights of the neighboring cells.
 
@@ -24,7 +24,7 @@ Given an `m x n` integer matrix `heightMap`, where each value represents the hei
 
 ---
 
-## 🛠️ Example Walkthrough
+## Example Walkthrough
 
 ### Example 1:
 
@@ -68,17 +68,17 @@ heightMap = [
 
 **Explanation:** 
 
-Here, the outermost boundary blocks water flow, trapping **10 units** of water in the inner valleys. 🌊
+Here, the outermost boundary blocks water flow, trapping **10 units** of water in the inner valleys.
 
 ---
 
-### Solution Approach for Trapping Rain Water II 🏞️💧
+### Solution Approach for Trapping Rain Water II
 
 The problem of calculating the volume of water that can be trapped after raining over a 2D elevation map is a classic example of utilizing **data structures** like a **priority queue (min-heap)** in conjunction with **matrix traversal techniques**. Here's an in-depth explanation of the solution approach, broken into manageable steps for clarity.
 
 ---
 
-#### Step 1: Visualizing the Problem 🌄
+#### Step 1: Visualizing the Problem
 
 The first step in understanding this problem is to think about how water behaves in a 2D landscape. Water always flows towards lower elevations and gets trapped in areas surrounded by higher barriers. The goal is to simulate this behavior programmatically and calculate the total trapped water volume.
 
@@ -87,7 +87,7 @@ The first step in understanding this problem is to think about how water behaves
 
 ---
 
-#### Step 2: Leveraging the Min-Heap for Efficiency 🧮
+#### Step 2: Leveraging the Min-Heap for Efficiency
 
 A **min-heap** is instrumental in solving this problem efficiently. Why? Because it allows us to process cells with the smallest heights first, ensuring that we consider lower barriers before higher ones. 
 
@@ -96,7 +96,7 @@ A **min-heap** is instrumental in solving this problem efficiently. Why? Because
 
 ---
 
-#### Step 3: Simulating the Water Flow 🚰
+#### Step 3: Simulating the Water Flow
 
 With the boundaries initialized, the next task is to simulate how water flows inward, cell by cell:
 
@@ -110,7 +110,7 @@ This method ensures that water flows are calculated in an orderly manner, starti
 
 ---
 
-#### Step 4: Handling Edge Cases 🔍
+#### Step 4: Handling Edge Cases
 
 When working with a 2D matrix, edge cases often arise. Let’s consider some critical scenarios:
 
@@ -130,7 +130,7 @@ When working with a 2D matrix, edge cases often arise. Let’s consider some cri
 
 ---
 
-#### Step 5: Time Complexity Analysis ⏳
+#### Step 5: Time Complexity Analysis
 
 The efficiency of the algorithm is paramount, given the constraints (`1 <= m, n <= 200`). Let’s break down the time complexity:
 
@@ -142,7 +142,7 @@ This efficiency is acceptable for the input limits and allows the algorithm to h
 
 ---
 
-#### Step 6: Space Complexity Analysis 📦
+#### Step 6: Space Complexity Analysis
 
 The space complexity includes the following components:
 
@@ -154,7 +154,7 @@ Thus, the total space complexity is $$O(m \cdot n)$$, making the solution scalab
 
 ---
 
-#### Step 7: Understanding the Core Idea with an Example 📊
+#### Step 7: Understanding the Core Idea with an Example
 
 Let’s revisit the example:
 
@@ -183,13 +183,13 @@ By the end of the process, the total water trapped is `4`.
 
 ---
 
-#### Step 8: Why This Approach Works 🧠
+#### Step 8: Why This Approach Works
 
 This method works because it mimics how water naturally behaves. The priority queue ensures that lower barriers are processed first, allowing water to flow naturally into depressions. By keeping track of visited cells and dynamically adjusting the barrier heights, the algorithm ensures accurate volume calculations without redundant checks.
 
 ---
 
-### 🧑‍💻 Python Code
+### Python Code
 
 Here’s the Python implementation:
 
@@ -234,7 +234,7 @@ class Solution:
 
 ---
 
-### 🌟 Example Walkthrough (Higher Numbers)
+### Example Walkthrough (Higher Numbers)
 
 Let’s revisit the **second example** with more detail:
 
@@ -266,7 +266,7 @@ heightMap = [
 
 ---
 
-## 🔑 Key Takeaways
+## Key Takeaways
 
 1. **Priority Queue:** Efficiently manage the smallest boundary height.  
 2. **Boundary First Approach:** Ensures no water escapes the outer edges.  
@@ -274,6 +274,6 @@ heightMap = [
 
 ---
 
-### ✨ Conclusion
+### Conclusion
 
 This approach to solving the Trapping Rain Water II problem is both elegant and efficient, combining **heap-based traversal** with **matrix manipulation techniques**. It ensures that the solution is scalable, handles edge cases gracefully, and adheres to the constraints effectively. By breaking the problem into logical steps and leveraging key data structures, we achieve an optimal balance of clarity and performance.

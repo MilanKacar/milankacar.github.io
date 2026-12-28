@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "#36 MyGPT Building and Deploying a Large Language Model (LLM) with Python 🛠️💻"
+title: "#36 MyGPT Building and Deploying a Large Language Model (LLM) with Python"
 categories: [AI, LLM]
 difficulty: Hard
 ---
@@ -255,6 +255,6 @@ With this complete pipeline, you now have a fully functioning **LLM**. While we 
 
 ### **Conclusion**
 
-Congratulations! 🎉 You've now successfully built a **Large Language Model** using the **Transformer architecture** from scratch. You learned how to train the model, generate text, and save/load it for future use. This framework can be extended for **real-world applications** like chatbots, text generation systems, and more sophisticated NLP tasks.
+Congratulations! You've now successfully built a **Large Language Model** using the **Transformer architecture** from scratch. You learned how to train the model, generate text, and save/load it for future use. This framework can be extended for **real-world applications** like chatbots, text generation systems, and more sophisticated NLP tasks.
 
-Next steps? You can scale this model to larger datasets, experiment with different architectures, or fine-tune a pretrained model like GPT for even more powerful performance. 🚀
+Next steps? You can scale this model to larger datasets, experiment with different architectures, or fine-tune a pretrained model like GPT for even more powerful performance.

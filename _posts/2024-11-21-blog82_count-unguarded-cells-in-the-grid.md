@@ -1,68 +1,68 @@
 ---
 layout: post  
-title: "#82 🛡️ 2257. Count Unguarded Cells in the Grid 🧠🚀"  
+title: "#82 2257. Count Unguarded Cells in the Grid "  
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Matrix, Simulation]
 ---
 
-Have you ever wondered how to ensure maximum coverage with minimal resources, like setting up surveillance cameras in a building or guarding the boundaries of a field? 🏢🔍 While it might seem like a logistics puzzle, problems like these often have practical solutions grounded in computational thinking. One such fascinating challenge is **LeetCode Problem #2257: Count Unguarded Cells in the Grid**. 🧩👀
+Have you ever wondered how to ensure maximum coverage with minimal resources, like setting up surveillance cameras in a building or guarding the boundaries of a field? While it might seem like a logistics puzzle, problems like these often have practical solutions grounded in computational thinking. One such fascinating challenge is **LeetCode Problem #2257: Count Unguarded Cells in the Grid**.
 
-Imagine a grid 📏 representing a room, with **guards** 👮 stationed to monitor the area and **walls** 🧱 creating obstacles. Each guard can "see" in all four cardinal directions—north, south, east, and west—until their line of sight is blocked. Your task? Figure out how many cells remain **unguarded and unblocked** after accounting for all the guards' visibility. 
+Imagine a grid representing a room, with **guards** stationed to monitor the area and **walls** creating obstacles. Each guard can "see" in all four cardinal directions—north, south, east, and west—until their line of sight is blocked. Your task? Figure out how many cells remain **unguarded and unblocked** after accounting for all the guards' visibility. 
 
-This problem combines elements of **grid simulation**, **spatial traversal**, and efficient **line-of-sight calculations**. While it might sound complex at first, breaking it down step by step makes it surprisingly approachable! ✨ 
+This problem combines elements of **grid simulation**, **spatial traversal**, and efficient **line-of-sight calculations**. While it might sound complex at first, breaking it down step by step makes it surprisingly approachable! 
 
 In this blog post, we’ll:
-- Unpack the problem’s requirements 🔍,
-- Simulate guard visibility step by step 👁️‍🗨️,
-- Solve the problem with a clean Python implementation 🐍,
-- Analyze the solution’s performance to ensure efficiency 🏎️.
+- Unpack the problem’s requirements ,
+- Simulate guard visibility step by step ,
+- Solve the problem with a clean Python implementation ,
+- Analyze the solution’s performance to ensure efficiency .
 
-By the end, you’ll have a crystal-clear understanding of how to tackle grid-based problems using computational strategies. Ready to dive in? Let’s get started! 🚀
+By the end, you’ll have a crystal-clear understanding of how to tackle grid-based problems using computational strategies. Ready to dive in? Let’s get started!
 
-### Problem Statement 🚀
+### Problem Statement
 
-In this exciting 🧩 **medium-level challenge**, you're tasked with calculating how many unoccupied cells 🟦 are neither **guarded** nor **blocked by walls** in an `m x n` grid. Here's the setup:
+In this exciting **medium-level challenge**, you're tasked with calculating how many unoccupied cells are neither **guarded** nor **blocked by walls** in an `m x n` grid. Here's the setup:
 
-- **Guards** 👮 and **walls** 🧱 occupy specific grid cells.
+- **Guards** and **walls** occupy specific grid cells.
 - Each **guard** can see (and guard) all cells in the **four cardinal directions**—north, south, east, and west—until their view is blocked by a wall or another guard.
-- Your mission is to count all **unguarded cells** 🟦 while considering guards' views and obstacles.
+- Your mission is to count all **unguarded cells** while considering guards' views and obstacles.
 
-### ✨ Key Intuition
+### Key Intuition
 The solution to this problem involves **simulating** the guards' lines of sight in all four directions. Here's how we approach it:
 
-1. **Mark the grid**: Walls 🧱 and guards 👮 occupy some cells, so we first mark these in our grid.
+1. **Mark the grid**: Walls and guards occupy some cells, so we first mark these in our grid.
 2. **Simulate guards' visibility**: For each guard, simulate the cells they can "see" in the four directions until blocked by a wall or another guard.
-3. **Count the leftovers**: Any cell still unmarked after processing all guards is **unguarded** 🟦.
+3. **Count the leftovers**: Any cell still unmarked after processing all guards is **unguarded** .
 
-This approach uses **basic simulation** and **grid traversal**, which keeps it simple and efficient. Let's break it down! 🧑‍💻
+This approach uses **basic simulation** and **grid traversal**, which keeps it simple and efficient. Let's break it down!
 
 ---
 
-### 🖍️ Solution Approach
+### Solution Approach
 
 #### Step-by-Step Breakdown
-1. **Initialize the Grid** 🗂️: Create a grid `g` of size `m x n` with all cells initialized to `0` 🟦, representing **unguarded and empty cells**.
+1. **Initialize the Grid** : Create a grid `g` of size `m x n` with all cells initialized to `0` , representing **unguarded and empty cells**.
 
-2. **Mark Guards and Walls** 🚧: Loop through the lists of guards 👮 and walls 🧱 to mark their positions with `2` in the grid.
+2. **Mark Guards and Walls** : Loop through the lists of guards and walls to mark their positions with `2` in the grid.
 
-3. **Simulate Guard Visibility** 👀:
+3. **Simulate Guard Visibility** :
    - For each guard, simulate visibility in all four directions using simple movement vectors.
-   - Stop marking cells as guarded when you encounter a wall 🧱, another guard 👮, or reach the boundary of the grid.
+   - Stop marking cells as guarded when you encounter a wall , another guard , or reach the boundary of the grid.
 
-4. **Count Unguarded Cells** 🔢: Finally, iterate through the grid and count all cells still marked as `0` 🟦.
+4. **Count Unguarded Cells** : Finally, iterate through the grid and count all cells still marked as `0` .
 
 ---
 
-### 🌟 Example Walkthrough
+### Example Walkthrough
 
 Let’s take an example grid of size `4 x 4` with the following inputs:
 
 #### Input:
-- `guards = [[1, 1], [2, 3]]` 👮
-- `walls = [[0, 2], [2, 1]]` 🧱
+- `guards = [[1, 1], [2, 3]]`
+- `walls = [[0, 2], [2, 1]]`
 
-#### 🟦 Initial Grid:
+#### Initial Grid:
 ```
 [ ][ ][ ][ ]
 [ ][ ][ ][ ]
@@ -70,9 +70,9 @@ Let’s take an example grid of size `4 x 4` with the following inputs:
 [ ][ ][ ][ ]
 ```
 
-#### 📋 Step 1: Mark Guards and Walls
-- Place guards 👮 at `(1, 1)` and `(2, 3)`.
-- Place walls 🧱 at `(0, 2)` and `(2, 1)`.
+#### Step 1: Mark Guards and Walls
+- Place guards at `(1, 1)` and `(2, 3)`.
+- Place walls at `(0, 2)` and `(2, 1)`.
 
 ```
 [ ][ ][W][ ]
@@ -81,7 +81,7 @@ Let’s take an example grid of size `4 x 4` with the following inputs:
 [ ][ ][ ][ ]
 ```
 
-#### 👀 Step 2: Simulate Guard Visibility
+#### Step 2: Simulate Guard Visibility
 Let’s process each guard one by one:
 
 1. **Guard at `(1, 1)`**:
@@ -110,7 +110,7 @@ Let’s process each guard one by one:
 [ ][ ][ ][1]
 ```
 
-#### 🔢 Step 3: Count Unguarded Cells
+#### Step 3: Count Unguarded Cells
 After processing all guards, the grid looks like this:
 
 ```
@@ -120,12 +120,12 @@ After processing all guards, the grid looks like this:
 [ ][ ][ ][1]
 ```
 
-Count the number of `0`s 🟦 (unguarded and unoccupied cells):
+Count the number of `0`s (unguarded and unoccupied cells):
 - **Answer**: 5 unguarded cells.
 
 ---
 
-### 🐍 Python Implementation
+### Python Implementation
 
 Here’s the Python code for the solution:
 
@@ -160,7 +160,7 @@ class Solution:
 
 ---
 
-### 📈 Complexity Analysis
+### Complexity Analysis
 
 #### **Time Complexity**:
 1. **Grid Initialization**: $$O(m \times n)$$
@@ -174,6 +174,6 @@ class Solution:
 
 ---
 
-### 🏁 Conclusion
+### Conclusion
 
-In this problem, we’ve explored how to simulate guards' lines of sight effectively using a grid-based approach. By marking walls and guards, simulating visibility, and counting leftover cells, we arrive at a clean and efficient solution. 🚀
+In this problem, we’ve explored how to simulate guards' lines of sight effectively using a grid-based approach. By marking walls and guards, simulating visibility, and counting leftover cells, we arrive at a clean and efficient solution.

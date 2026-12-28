@@ -1,27 +1,27 @@
 ---
 layout: post  
-title: "#84 🔄 1861. Rotating the Box 🧠🚀"  
+title: "#84 1861. Rotating the Box "  
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Two Pointers, Matrix]
 ---
 
-Are you ready to tackle a **fun matrix problem** that combines the effects of **gravity** and **rotation**? This problem is a mix of geometry and simulation, guaranteed to get your problem-solving gears turning! Imagine stones falling through empty spaces, obstacles blocking their path, and the whole box spinning 90° clockwise. Let’s dive into this visual and engaging challenge! 🚀  
+Are you ready to tackle a **fun matrix problem** that combines the effects of **gravity** and **rotation**? This problem is a mix of geometry and simulation, guaranteed to get your problem-solving gears turning! Imagine stones falling through empty spaces, obstacles blocking their path, and the whole box spinning 90° clockwise. Let’s dive into this visual and engaging challenge!  
 
 ---
 
-## Problem Statement 📜  
+## Problem Statement  
 
 You are given an `m x n` matrix called **`box`**, representing the **side-view of a box**. Each cell in the box can contain one of the following:  
-- `"#"`: A **stone** 💎. Stones fall under the effect of gravity.  
-- `"*"`: A **stationary obstacle** 🧱. Obstacles block falling stones.  
-- `"."`: An **empty space** 🌌. Stones can fall through these spaces.  
+- `"#"`: A **stone** . Stones fall under the effect of gravity.  
+- `"*"`: A **stationary obstacle** . Obstacles block falling stones.  
+- `"."`: An **empty space** . Stones can fall through these spaces.  
 
 After all the stones have "fallen," the box is **rotated 90° clockwise**. Your task is to return the new configuration of the box after this transformation.  
 
 ---
 
-### Rules of the Game 🛠️  
+### Rules of the Game  
 1. Stones fall vertically within their rows until blocked by obstacles, other stones, or the bottom of the box.  
 2. Obstacles remain fixed and unaffected by gravity.  
 3. The entire box is rotated **90° clockwise**, so rows become columns!  
@@ -29,7 +29,7 @@ After all the stones have "fallen," the box is **rotated 90° clockwise**. Your 
 
 ---
 
-## Example Scenarios 🌟  
+## Example Scenarios  
 
 Let’s explore a few examples to better understand the problem.  
 
@@ -138,7 +138,7 @@ box = [
 
 ---
 
-## Edge Cases 🧩  
+## Edge Cases  
 
 When solving problems, always consider edge cases!  
 
@@ -186,22 +186,22 @@ box = [
 
 ---
 
-## Step-by-Step Solution 🛠️  
+## Step-by-Step Solution  
 
-### 1️⃣ Basic Idea: Gravity + Rotation  
+### 1Basic Idea: Gravity + Rotation  
 
-#### Step 1: Simulating Gravity 🎢  
+#### Step 1: Simulating Gravity  
 In this step, we simulate stones falling downward in each row. Starting from the **rightmost column**, we:  
 1. Track the position of the **last empty space**.  
 2. When encountering a stone (`#`), move it to the **last empty space**, then update the empty space's position.  
 3. Reset the pointer when encountering an obstacle (`*`).  
 
-#### Step 2: Rotating the Matrix 🔄  
+#### Step 2: Rotating the Matrix  
 For a 90° clockwise rotation, the cell `(i, j)` in the rotated box corresponds to the cell `(m - 1 - j, i)` in the original box.  
 
 ---
 
-## Python Implementation 🐍  
+## Python Implementation  
 
 Here’s the full solution:  
 
@@ -230,7 +230,7 @@ def rotateTheBox(box):
 
 ---
 
-## Time Complexity ⏱️  
+## Time Complexity  
 
 The time complexity of this solution is **O(m * n)**:  
 - **Simulating gravity**: Each cell is visited once, so it takes **O(m * n)**.  
@@ -241,7 +241,7 @@ The time complexity of this solution is **O(m * n)**:
 
 ---
 
-## Detailed Example Walkthrough 🖼️  
+## Detailed Example Walkthrough  
 
 Let’s revisit **Example 3** and dive deeper into the steps.  
 
@@ -254,7 +254,7 @@ box = [
 ]
 ```  
 
-### Step 1: Apply Gravity 🎢  
+### Step 1: Apply Gravity  
 **Row 1**:  
 - Start from the rightmost cell:  
   - Move the stone at position 0 to position 1.  
@@ -269,7 +269,7 @@ box = [
 ]
 ```  
 
-### Step 2: Rotate the Box 🔄  
+### Step 2: Rotate the Box  
 We apply the rotation rule for each cell. The output is:  
 ```
 [
@@ -284,7 +284,7 @@ We apply the rotation rule for each cell. The output is:
 
 ---
 
-## Conclusion 🎉  
+## Conclusion  
 
 This problem combines **matrix transformations** and **simulation** in a unique way. By breaking it into two clear steps—simulating gravity and rotating the matrix—we can efficiently solve the problem.  
 
@@ -293,4 +293,4 @@ This problem combines **matrix transformations** and **simulation** in a unique 
 2. Use mathematical formulas for transformations like rotations.  
 3. Optimize by avoiding redundant operations.  
 
-Keep practicing, and you’ll master these techniques in no time! Happy coding! 🎈
+Keep practicing, and you’ll master these techniques in no time! Happy coding!

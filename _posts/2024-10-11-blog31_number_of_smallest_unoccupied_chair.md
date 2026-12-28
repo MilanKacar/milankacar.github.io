@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#31 1942. The Number of the Smallest Unoccupied Chair 🪑 🧠🚀"
+title: "#31 1942. The Number of the Smallest Unoccupied Chair"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, HashTable, Heap (Priority Queue)]
@@ -10,7 +10,7 @@ Ever wondered how to find a seat at a party, especially when it’s a race for t
 
 ---
 
-### Problem Statement 📝
+### Problem Statement
 
 We are given `n` friends attending a party, and they sit on the smallest unoccupied chair when they arrive. The arrival and leaving times of each friend are provided in a 2D array called `times`, and all arrival times are distinct. The task is to determine which chair the `targetFriend` will sit on.
 
@@ -23,7 +23,7 @@ We are given `n` friends attending a party, and they sit on the smallest unoccup
 
 ---
 
-### Example 🧑‍🤝‍🧑
+### Example
 
 #### Example 1:
 ```
@@ -47,7 +47,7 @@ Output: 2
 
 ---
 
-### Naive Solution 🔧
+### Naive Solution
 
 The simplest approach involves simulating the process step by step. We sort the friends by their arrival times, keep track of available chairs, and assign each friend the smallest available chair. As soon as a friend leaves, their chair becomes available again.
 
@@ -58,7 +58,7 @@ Steps:
    - Assign it to the arriving friend.
    - Mark the chair as available when they leave.
 
-#### Python Code 🐍
+#### Python Code
 ```python
 import heapq
 
@@ -96,7 +96,7 @@ def smallestChair(times, targetFriend):
             heapq.heappush(available_chairs, chair_assignment[friend])
 ```
 
-#### Time Complexity ⏳
+#### Time Complexity
 - Sorting friends by their arrival times takes **O(n log n)**.
 - Each chair assignment or release operation takes **O(log n)** due to the heap structure.
 
@@ -104,13 +104,13 @@ Thus, the overall time complexity is **O(n log n)**.
 
 ---
 
-### Optimized Solution 🚀
+### Optimized Solution
 
 The naive solution is already optimized since we use heaps to manage available chairs efficiently. The use of heaps allows us to always grab the smallest unoccupied chair and return it back when a friend leaves.
 
 ---
 
-### Example Walkthrough 🚶‍♂️
+### Example Walkthrough
 
 Let’s walk through an example to better understand the process:
 
@@ -125,6 +125,6 @@ For `times = [[1,4], [2,3], [4,6]]` and `targetFriend = 1`:
 
 ---
 
-### Conclusion 🏁
+### Conclusion
 
 This problem demonstrates a fun application of heaps to efficiently manage available resources (in this case, chairs). The solution can scale well for larger inputs, and the heap operations allow us to always return the smallest available option at any time.

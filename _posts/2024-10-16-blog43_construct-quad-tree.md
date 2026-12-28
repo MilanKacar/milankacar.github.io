@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#43 🌳 427. Construct Quad Tree 🧠🚀"
+title: "#43 427. Construct Quad Tree"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Divide and Conquer, Tree, Matrix]
@@ -8,7 +8,7 @@ tags: [Array, Divide and Conquer, Tree, Matrix]
 
 In this post, we're going to explore how to construct a **Quad-Tree** from a given `n x n` grid filled with 0's and 1's. A Quad-Tree is a tree data structure that is particularly useful for partitioning a two-dimensional space.
 
-### Problem Statement 💡
+### Problem Statement
 
 We are given an `n x n` grid of `0`s and `1`s. The goal is to represent this grid using a **Quad-Tree**.
 
@@ -51,7 +51,7 @@ grid = [
 
 ---
 
-### Approach 1: Recursive Quad-Tree Construction 🧠
+### Approach 1: Recursive Quad-Tree Construction
 
 #### Key Idea:
 The basic approach is to **recursively divide** the grid into four sub-grids and check if all elements in each sub-grid are the same:
@@ -59,7 +59,7 @@ The basic approach is to **recursively divide** the grid into four sub-grids and
 2. If they are not the same, create an **internal node** and divide the grid into four smaller grids.
 3. Recursively build the Quad-Tree for each of the four sub-grids.
 
-#### Python Code 🐍
+#### Python Code
 
 ```python
 # Definition for a QuadTree node.
@@ -101,7 +101,7 @@ def construct(grid):
     return build(0, 0, len(grid))
 ```
 
-### Walkthrough 🛣️
+### Walkthrough
 
 Let's dive deeper with a more complex example and represent the Quad-Tree graphically using Markdown to illustrate the structure of nodes and their connections.
 
@@ -316,13 +316,13 @@ root = Node(val=True, isLeaf=False,
 
 This structure mirrors the graphical tree shown earlier.
 
-### Time Complexity Analysis ⏱️
+### Time Complexity Analysis
 
 - **Time Complexity**: \(O(n^2 \log n)\), where \(n\) is the size of the grid. The reason is that in the worst case, the grid will need to be subdivided into smaller grids until each contains only one element, and for each subdivision, we inspect each element in the grid to see if it’s uniform.
 - **Space Complexity**: \(O(n^2)\), since we create a node for each grid cell in the worst case.
 
 
-### Conclusion 🏁
+### Conclusion
 
 This problem gives us an opportunity to explore **Quad-Trees**, a useful data structure for efficiently representing two-dimensional space. The recursive approach breaks the problem down into manageable sub-problems and constructs the Quad-Tree by dividing the grid into smaller sections.
 

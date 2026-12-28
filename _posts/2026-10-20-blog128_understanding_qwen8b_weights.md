@@ -573,7 +573,7 @@ renderFrame()}
 function renderFrame(){
 $("lqB-stage").innerHTML=R[cur](t);
 $("lqB-t").value=Math.round(t*1000);
-$("lqB-play").textContent=playing?"⏸ Pause":(cur===N-1&&t>=1?"↺ Replay":"▶ Play")}
+$("lqB-play").textContent=playing?"Pause":(cur===N-1&&t>=1?"↺ Replay":"▶ Play")}
 function goStep(i){cur=Math.max(0,Math.min(N-1,i));t=0;hold=0.7;renderAll()}
 function loop(ts){
 if(!playing){last=0;return}

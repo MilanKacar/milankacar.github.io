@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#97 🧩 2337. Move Pieces to Obtain a String 🚀🧠"
+title: "#97 2337. Move Pieces to Obtain a String"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Two Pointers, String]
 ---
 
-Transforming one string into another through clever moves is a fascinating challenge. In this problem, we deal with moving characters `L` and `R` on a grid filled with blanks `_` while adhering to strict movement rules. Can we turn the string `start` into `target`? Let’s find out! 🚀
+Transforming one string into another through clever moves is a fascinating challenge. In this problem, we deal with moving characters `L` and `R` on a grid filled with blanks `_` while adhering to strict movement rules. Can we turn the string `start` into `target`? Let’s find out!
 
 ---
 
-### 📜 **Problem Statement**
+### **Problem Statement**
 
 You are given two strings, `start` and `target`, each of length `n`. Both strings consist of the characters `L`, `R`, and `_`:
 
@@ -22,7 +22,7 @@ Your task is to determine if it is possible to transform the string `start` into
 
 ---
 
-### 🔍 **Examples**
+### **Examples**
 
 #### Example 1:
 **Input:**  
@@ -68,7 +68,7 @@ The `R` can only move to the right, so it cannot match the position in `target`.
 
 ---
 
-### 🛠️ **Constraints**
+### **Constraints**
 
 - `n == start.length == target.length`
 - \(1 \leq n \leq 10^5\)
@@ -76,7 +76,7 @@ The `R` can only move to the right, so it cannot match the position in `target`.
 
 ---
 
-### 💡 **Key Observations**
+### **Key Observations**
 
 1. **Matching Positions:**  
    The relative order of the pieces `L` and `R` must remain the same in both strings. We cannot "swap" the positions of these characters during any moves.
@@ -93,7 +93,7 @@ The `R` can only move to the right, so it cannot match the position in `target`.
 
 ---
 
-### ✨ **Plan**
+### **Plan**
 
 To solve the problem efficiently and correctly, we need a structured plan that breaks down the requirements into logical steps. Here's an in-depth explanation of each step:
 
@@ -134,9 +134,9 @@ Next, we compare the corresponding characters and their positions in `start_posi
 For example:  
 - Start: `start_positions = [('L', 1), ('R', 4), ('R', 7)]`  
 - Target: `target_positions = [('L', 0), ('R', 6), ('R', 7)]`  
-  - `'L', 1` → `'L', 0`: ✅ Valid, as `L` moves left.  
-  - `'R', 4` → `'R', 6`: ✅ Valid, as `R` moves right.  
-  - `'R', 7` → `'R', 7`: ✅ Valid, no movement required.
+  - `'L', 1` → `'L', 0`: Valid, as `L` moves left.  
+  - `'R', 4` → `'R', 6`: Valid, as `R` moves right.  
+  - `'R', 7` → `'R', 7`: Valid, no movement required.
 
 ---
 
@@ -170,7 +170,7 @@ This step-by-step approach ensures that we handle all scenarios while maintainin
 
 ---
 
-### 🧠 **Solution**
+### **Solution**
 
 #### Python Code
 
@@ -198,7 +198,7 @@ def canTransform(start: str, target: str) -> bool:
 
 ---
 
-### ⏱ **Time Complexity**
+### **Time Complexity**
 
 - **Filtering Pieces:** \(O(n)\), where \(n\) is the length of the string.
 - **Comparing Pieces:** \(O(n)\) in the worst case when all characters are non-blanks.
@@ -208,7 +208,7 @@ Space complexity: **\(O(n)\)** for storing non-blank positions.
 
 ---
 
-### 🛠️ **Example Walkthrough**
+### **Example Walkthrough**
 
 Let’s go step-by-step with the example:
 
@@ -221,19 +221,19 @@ Let’s go step-by-step with the example:
 - `target_pieces = [('R', 2), ('L', 3), ('L', 4)]`  
 
 **Step 2: Validate Character Order**  
-- Both sequences contain `['R', 'L', 'L']`. ✅  
+- Both sequences contain `['R', 'L', 'L']`.  
 
 **Step 3: Validate Movement Rules**  
-- `('R', 0)` → `('R', 2)`: ✅ (Right movement is allowed.)  
-- `('L', 3)` → `('L', 3)`: ✅ (No movement needed.)  
-- `('L', 6)` → `('L', 4)`: ❌ (Cannot move `L` to the right.)  
+- `('R', 0)` → `('R', 2)`: (Right movement is allowed.)  
+- `('L', 3)` → `('L', 3)`: (No movement needed.)  
+- `('L', 6)` → `('L', 4)`: (Cannot move `L` to the right.)  
 
 **Output:**  
 `false`
 
 ---
 
-### 🧐 **Edge Cases**
+### **Edge Cases**
 
 1. **All Blanks:**  
    `start = "_____", target = "_____"`  
@@ -253,6 +253,6 @@ Let’s go step-by-step with the example:
 
 ---
 
-### 🏆 **Conclusion**
+### **Conclusion**
 
-This problem emphasizes **character order** and **movement constraints**. By filtering out blanks and verifying movement feasibility, we efficiently determine the transformation's possibility. The linear complexity ensures scalability for larger inputs. Happy coding! 😊
+This problem emphasizes **character order** and **movement constraints**. By filtering out blanks and verifying movement feasibility, we efficiently determine the transformation's possibility. The linear complexity ensures scalability for larger inputs. Happy coding!

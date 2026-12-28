@@ -1,16 +1,16 @@
 ---
 layout: post  
-title: "#96 📝 2825. Make String a Subsequence Using Cyclic Increments 🚀🧠"
+title: "#96 2825. Make String a Subsequence Using Cyclic Increments"
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Two Pointers, String]
 ---
 
-When you're handed a couple of strings and a bit of magic in the form of cyclic increments, **can you make one a subsequence of the other?** This problem combines creativity, pointer tricks, and some smart thinking, and it’s bound to test your problem-solving skills. Let’s break it down in this in-depth guide! 🎉
+When you're handed a couple of strings and a bit of magic in the form of cyclic increments, **can you make one a subsequence of the other?** This problem combines creativity, pointer tricks, and some smart thinking, and it’s bound to test your problem-solving skills. Let’s break it down in this in-depth guide!
 
 ---
 
-## 📝 Problem Statement
+## Problem Statement
 
 You are given two **0-indexed strings**, `str1` and `str2`.
 
@@ -26,13 +26,13 @@ Return `True` if it is possible to make `str2` a **subsequence** of `str1` by pe
 
 ---
 
-### 🔍 Key Definitions
+### Key Definitions
 
 - A **subsequence** is a new string formed by deleting some (possibly none) characters from the original string, **without changing the relative order of the remaining characters**.
 
 ---
 
-### 💡 Examples to Warm Up
+### Examples to Warm Up
 
 #### Example 1:
 **Input:**
@@ -87,18 +87,18 @@ Even with one cyclic increment operation, `str2` cannot be formed as a subsequen
 
 ---
 
-### 🔐 Constraints
+### Constraints
 - `1 <= str1.length <= 10⁵`
 - `1 <= str2.length <= 10⁵`
 - `str1` and `str2` consist of only lowercase English letters.
 
 ---
 
-## 🌟 Solution Walkthrough  
+## Solution Walkthrough  
 
 This problem is **pointer-friendly**! We’ll use the **two-pointer technique** to traverse both strings efficiently. Here’s the thought process:
 
-### 🔧 Observations:
+### Observations:
 1. **Cyclic Increment:**  
    A character in `str1` can cyclically increment to **exactly one character** (`'z' → 'a'` wraps back).
    
@@ -110,9 +110,9 @@ This problem is **pointer-friendly**! We’ll use the **two-pointer technique** 
 
 ---
 
-### 🧠 Plan
+### Plan
 
-The plan for solving this problem focuses on **efficiency and simplicity** using the two-pointer approach. Let’s expand on each part of the plan, diving deeper into the logic and ensuring you understand **why** each step is necessary. 🧐
+The plan for solving this problem focuses on **efficiency and simplicity** using the two-pointer approach. Let’s expand on each part of the plan, diving deeper into the logic and ensuring you understand **why** each step is necessary.
 
 ---
 
@@ -186,13 +186,13 @@ The two-pointer method ensures we efficiently handle most scenarios, but we must
 
 ---
 
-This expanded plan provides a clear roadmap to solving the problem effectively. By leveraging these insights and the two-pointer technique, you can confidently handle any input, no matter how complex! 🎯
+This expanded plan provides a clear roadmap to solving the problem effectively. By leveraging these insights and the two-pointer technique, you can confidently handle any input, no matter how complex!
 
 ---
 
-### 🐍 Python Code
+### Python Code
 
-Let’s break the solution into **logical sections** so you can understand every part of the code and how it works. The goal is not just to solve the problem but to write clean, modular, and well-documented code! 🧑‍💻✨
+Let’s break the solution into **logical sections** so you can understand every part of the code and how it works. The goal is not just to solve the problem but to write clean, modular, and well-documented code!
 
 ---
 
@@ -220,9 +220,9 @@ def canMakeSubsequence(str1: str, str2: str) -> bool:
 
 ---
 
-### 🛠 Functionality of Each Part  
+### Functionality of Each Part  
 
-#### 1️⃣ **Function Signature**  
+#### 1**Function Signature**  
 ```python
 def canMakeSubsequence(str1: str, str2: str) -> bool:
 ```
@@ -231,7 +231,7 @@ def canMakeSubsequence(str1: str, str2: str) -> bool:
 
 ---
 
-#### 2️⃣ **Initialization of Pointers**  
+#### 2**Initialization of Pointers**  
 ```python
 i, j = 0, 0
 ```
@@ -242,7 +242,7 @@ These pointers help simulate the two-string traversal efficiently.
 
 ---
 
-#### 3️⃣ **While Loop for Traversal**  
+#### 3**While Loop for Traversal**  
 ```python
 while i < len(str1) and j < len(str2):
 ```
@@ -251,7 +251,7 @@ while i < len(str1) and j < len(str2):
 
 ---
 
-#### 4️⃣ **Direct Match Check**  
+#### 4**Direct Match Check**  
 ```python
 if str1[i] == str2[j]:
     j += 1  # Move pointer in str2 as the current character matches
@@ -261,7 +261,7 @@ if str1[i] == str2[j]:
 
 ---
 
-#### 5️⃣ **Cyclic Increment Match Check**  
+#### 5**Cyclic Increment Match Check**  
 ```python
 elif chr((ord(str1[i]) - ord('a') + 1) % 26 + ord('a')) == str2[j]:
     j += 1  # Move pointer in str2 since the transformed character matches
@@ -285,7 +285,7 @@ elif chr((ord(str1[i]) - ord('a') + 1) % 26 + ord('a')) == str2[j]:
 
 ---
 
-#### 6️⃣ **Move Pointer in `str1`**  
+#### 6**Move Pointer in `str1`**  
 ```python
 i += 1
 ```
@@ -293,7 +293,7 @@ i += 1
 
 ---
 
-#### 7️⃣ **Final Check for Completion**  
+#### 7**Final Check for Completion**  
 ```python
 return j == len(str2)
 ```
@@ -302,7 +302,7 @@ return j == len(str2)
 
 ---
 
-### 🖋️ Expanded Example Walkthrough  
+### Expanded Example Walkthrough  
 
 Let’s debug the code with a larger example:
 
@@ -336,7 +336,7 @@ str2 = "bad"
 
 ---
 
-### 🔥 Modular Approach for Reusability  
+### Modular Approach for Reusability  
 
 If you want to reuse the cyclic increment functionality in other contexts, modularize it:
 
@@ -351,11 +351,11 @@ def get_next_char(ch: str) -> str:
 elif get_next_char(str1[i]) == str2[j]:
 ```
 
-This improves readability and makes the code cleaner. 🚀
+This improves readability and makes the code cleaner.
 
 ---
 
-### 📏 Edge Case Coverage  
+### Edge Case Coverage  
 
 Here’s how the code handles edge cases:  
 1. **Empty `str2`:**  
@@ -378,7 +378,7 @@ Here’s how the code handles edge cases:
 
 ---
 
-### ⏱️ Time Complexity
+### Time Complexity
 
 - **Traversing `str1` and `str2`:**  
   Each pointer moves at most once through its respective string.  
@@ -390,7 +390,7 @@ Here’s how the code handles edge cases:
 
 ---
 
-## 🔥 Edge Cases
+## Edge Cases
 
 1. **Small Strings:**  
    - `str1 = "a"`, `str2 = "z"`: False, as no cyclic increment makes `'a'` → `'z'` in one step.
@@ -406,11 +406,11 @@ Here’s how the code handles edge cases:
 
 ---
 
-### 💡 Conclusion
+### Conclusion
 
 This problem showcases the elegance of combining cyclic transformations with the two-pointer technique. **Efficient traversal and smart matching** ensure we solve the problem in optimal time.
 
 - Use cyclic increments wisely to simulate character transitions.
 - Maintain pointers for efficient subsequence matching.
 
-In the end, this approach demonstrates the power of logical reasoning combined with efficient coding! 🚀
+In the end, this approach demonstrates the power of logical reasoning combined with efficient coding!

@@ -1,6 +1,6 @@
 ---
 layout: post  
-title: "#72 💎 2070. Most Beautiful Item for Each Query 🧠🚀"  
+title: "#72 2070. Most Beautiful Item for Each Query "  
 categories: [LeetCode, Programming]
 difficulty: Medium
 tags: [Array, Binary Search, Sorting]
@@ -8,7 +8,7 @@ tags: [Array, Binary Search, Sorting]
 
 Imagine you're in a store filled with beautiful items, each with a price and a beauty score. You have a limited budget for each shopping trip, and you want to get the most beautiful item that your money can buy! This problem is all about finding the maximum beauty within a price constraint for each query. Let’s explore how we can efficiently solve this with Python!
 
-### 📝 Problem Statement
+### Problem Statement
 
 Given:
 - `items`: A 2D list where `items[i] = [price_i, beauty_i]` represents the price and beauty of an item.
@@ -16,7 +16,7 @@ Given:
 
 Return an array `answer`, where `answer[j]` is the solution for `queries[j]`.
 
-### 📊 Example
+### Example
 
 **Input**:  
 ```python
@@ -37,13 +37,13 @@ queries = [1, 2, 3, 4, 5, 6]
 
 ---
 
-### 🧐 Approach
+### Approach
 
 We'll explore two solutions:
 1. **Naive Solution**: Checking each item for each query.
 2. **Optimized Solution**: Using sorting and prefix maximums for efficiency.
 
-### 💡 Basic Solution (Brute Force) 💡
+### Basic Solution (Brute Force)
 
 #### Steps
 For each query:
@@ -51,12 +51,12 @@ For each query:
 2. For each item that fits within the budget, track the maximum beauty.
 3. Append the result to the answer list.
 
-#### 🕰️ Time Complexity
+#### Time Complexity
 
 - **Worst-case Time Complexity**: $$O(n \times m)$$, where $$n$$ is the length of `queries` and $$m$$ is the length of `items`.
 - This is inefficient for large inputs as it involves re-checking each item for every query.
 
-#### 🔥 Code Implementation (Brute Force)
+#### Code Implementation (Brute Force)
 
 ```python
 def mostBeautifulItemBruteForce(items, queries):
@@ -70,7 +70,7 @@ def mostBeautifulItemBruteForce(items, queries):
     return answer
 ```
 
-### ⚙️ Optimized Solution ⚙️
+### Optimized Solution
 
 To improve efficiency, let's leverage sorting and prefix maximums.
 
@@ -83,14 +83,14 @@ To improve efficiency, let's leverage sorting and prefix maximums.
    - Store the maximum beauty from `prefix` that can be bought with the query budget.
 4. **Restore** the original order of queries.
 
-#### 🕰️ Time Complexity
+#### Time Complexity
 
 - **Optimized Time Complexity**: $$O(m \log m + n \log n)$$, where $$m$$ and $$n$$ are the lengths of `items` and `queries`, respectively.
 - This is feasible for large input sizes due to reduced re-checks by leveraging sorted data.
 
 ---
 
-#### 🚀 Code Implementation (Optimized Solution)
+#### Code Implementation (Optimized Solution)
 
 ```python
 def mostBeautifulItemOptimized(items, queries):
@@ -115,7 +115,7 @@ def mostBeautifulItemOptimized(items, queries):
     return answer
 ```
 
-### 🔍 Example Walkthrough
+### Example Walkthrough
 
 Using the **optimized solution** with `items = [[1,2],[3,2],[2,4],[5,6],[3,5]]` and `queries = [1,2,3,4,5,6]`.
 
@@ -139,13 +139,13 @@ The result is `[2, 4, 5, 5, 6, 6]`.
 
 ---
 
-### 🧩 Edge Cases
+### Edge Cases
 
 1. **No items within budget**: If `queries` has a value smaller than the lowest item price, return `0` for those queries.
 2. **All items have the same price and beauty**: Should correctly return the maximum beauty for all queries.
 3. **Single item**: Should handle cases where `items` has only one element.
 4. **Single query**: Should handle cases with only one query.
 
-### 🎯 Conclusion
+### Conclusion
 
 In this post, we covered an efficient approach to answer multiple queries on finding the most beautiful item within budget constraints. By sorting both `items` and `queries`, and using a prefix maximum for beauty, we avoid redundant comparisons, achieving much faster performance. This problem highlights how sorting and prefix arrays can greatly reduce time complexity in range-query problems.
