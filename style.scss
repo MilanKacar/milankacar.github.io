@@ -647,14 +647,18 @@ html[data-theme="dark"] {
   --nav-bg: rgba(10, 10, 10, 0.78);
 }
 
+html { background: var(--bg) !important; }
+body {
+  background: linear-gradient(135deg, var(--bg) 0%, var(--bg2) 100%) !important;
+  min-height: 100vh;
+}
 html, body {
-  background: linear-gradient(135deg, var(--bg) 0%, var(--bg2) 100%) fixed !important;
   color: var(--text) !important;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
   font-size: 17px;
   line-height: 1.65;
 }
-body div:not(#privacy-modal):not(#privacy-modal > div), body article, body header, body footer, body section, body nav {
+body div:not(#privacy-modal):not(#privacy-modal > div), body article:not(#_), body header:not(#_), body footer:not(#_), body section:not(#_), body nav:not(#_) {
   background: transparent !important;
 }
 body, p, li, td, th, .entry, .post, .page {
@@ -792,3 +796,16 @@ footer a:hover i { color: var(--text) !important; }
 .cookie-btn:hover { background: var(--card) !important; }
 .cookie-btn-accept { background: var(--mk-grad) !important; border-color: transparent !important; color: #fff !important; }
 #privacy-modal > div { background: var(--bg) !important; color: var(--text) !important; border: 1px solid var(--card-border); border-radius: 18px; }
+
+/* the article panel itself: a soft card on the gradient, same as the CV cards */
+body article.page:not(#_), body #main > article.post:not(#_) {
+  background: var(--card) !important;
+  border: 1px solid var(--card-border);
+  border-radius: 22px;
+  padding: 8px 34px 34px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+}
+@media screen and (max-width: 640px) {
+  body article.page:not(#_), body #main > article.post:not(#_) { padding: 4px 18px 24px; border-radius: 18px; }
+}
+@media screen and (max-width: 640px) { .feature { padding: 18px 16px; margin: 22px 0; } }
